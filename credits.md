@@ -512,3 +512,16 @@
 - First banknote of independent India, one rupee, 1949 by Government of India (Public domain)
 - Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
 - Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+
+## 36-rajesh-khanna-gulabi-gaadi.mp4
+
+- 1965 Chevrolet Impala (11364158913) by Riley (CC BY 2.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- Lipstick- My top 5! - 18697835891 by Vanilla and lace (CC BY 2.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
+- Heritage Bungalow in Bandra. by Rudolph.A.Furtado (CC0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- Marine Drive in Mumbai 23 by Pinakpani (CC BY-SA 4.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Bush TV62 television set, UK, 1956 by electromechanic812291 (CC BY 2.0)
