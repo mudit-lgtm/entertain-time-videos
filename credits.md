@@ -605,3 +605,19 @@
 - Marine Drive in Mumbai 23 by Pinakpani (CC BY-SA 4.0)
 - Mumbai-rains by Rakesh Krishna Kumar (CC BY-SA 2.0)
 - Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+
+## 42-gabbar-pehli-pasand-danny.mp4
+
+- Rare view of flame by Waleedtariq711 (CC BY-SA 4.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Great Himalaya view from Kufri, Shimla by Sharan.robinson (CC BY-SA 4.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- International Labour Day Edit-a-Thon - vintage microphone - KDKA radio station by Fourandsixty (CC BY-SA 4.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- International Labour Day Edit-a-Thon - vintage microphone - WUOM radio station by Fourandsixty (CC BY-SA 4.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Closeup of raging flames in a large bonfire. - Flickr - shixart1985 by Nenad Stojkovic (CC BY 2.0)
+- Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
