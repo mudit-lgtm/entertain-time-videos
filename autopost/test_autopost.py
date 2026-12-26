@@ -12,6 +12,8 @@ import pytest
 import yaml
 
 import autopost
+import connect
+import logins
 
 NOW = datetime(2026, 12, 27, 2, 37, tzinfo=timezone.utc)  # 08:07 in India
 
@@ -21,6 +23,7 @@ class Fake:
 
     def __init__(self):
         self.videos, self.playlist, self.sessions = [], [], {}
+        self.pending, self.channel_id = 2, "UC1"
         self.login_ok, self.break_puts, self.refuse_upload = True, 0, None
 
     def add(self, title, status):
@@ -63,7 +66,7 @@ def yt(monkeypatch):
                 self.wfile.write(data)
             elif url.path == "/channels":
                 item = {
-                    "id": "UC1",
+                    "id": fake.channel_id,
                     "snippet": {"title": "Test"},
                     "contentDetails": {"relatedPlaylists": {"uploads": "UU1"}},
                 }
@@ -83,10 +86,19 @@ def yt(monkeypatch):
         def do_POST(self):
             url, body = urlparse(self.path), self.read()
             if url.path == "/token":
-                if fake.login_ok:
+                if b"device_code" in body and fake.pending:
+                    fake.pending -= 1
+                    self.reply(428, {"error": "authorization_pending"})
+                elif b"device_code" in body and fake.login_ok:
+                    self.reply(200, {"access_token": "good", "refresh_token": "secret-refresh"})
+                elif fake.login_ok:
                     self.reply(200, {"access_token": "good"})
                 else:
                     self.reply(400, {"error": "invalid_grant", "error_description": "expired"})
+                return
+            if url.path == "/device":
+                code = {"device_code": "dev", "user_code": "ABC-DEF", "expires_in": 60}
+                self.reply(200, {**code, "interval": 0, "verification_url": "https://google.com/device"})
                 return
             assert self.headers["Authorization"] == "Bearer good"
             if url.path == "/playlistItems":
@@ -127,18 +139,17 @@ def yt(monkeypatch):
     monkeypatch.delenv("GITHUB_STEP_SUMMARY", raising=False)
     monkeypatch.setattr(autopost, "TOKEN_URL", f"{base}/token")
     monkeypatch.setattr(autopost, "API", base)
+    monkeypatch.setattr(connect, "CODE_URL", f"{base}/device")
     monkeypatch.setattr(autopost, "UPLOAD", f"{base}/upload")
     monkeypatch.setattr(autopost, "RETRY_WAIT", 0)
     monkeypatch.setattr(autopost, "CHUNK", 256 * 1024)
-    for name in ("GOOGLE_CLIENT_ID", "GOOGLE_CLIENT_SECRET", "T1"):
+    for name in ("GOOGLE_CLIENT_ID", "GOOGLE_CLIENT_SECRET"):
         monkeypatch.setenv(name, "x")
     yield fake
     server.shutdown()
 
 
 CHANNEL = {
-    "token": "T1",
-    "channel_id": "UC1",
     "enabled": True,
     "folder": "one",
     "queue": "one/queue.json",
@@ -169,7 +180,7 @@ def go(yt, tmp_path, monkeypatch, capsys):
 
     monkeypatch.setattr(autopost.requests, "get", get)
 
-    def run(mode="run", now=NOW, more=None, queue=None, **changes):
+    def run(mode="run", now=NOW, more=None, queue=None, login="UC1", **changes):
         channels = {"one": {**copy.deepcopy(CHANNEL), **changes}, **(more or {})}
         for name, c in channels.items():
             c = dict(c)
@@ -178,10 +189,14 @@ def go(yt, tmp_path, monkeypatch, capsys):
             folder.mkdir(exist_ok=True)
             (folder / "queue.json").write_text(queue if queue and name == "one" else text)
             (settings / f"{name}.yml").write_text(yaml.safe_dump(c))
+            if login:
+                logins.add(tmp_path / "logins.json", name, login, "Test", "refresh", "x")
         args = [mode, "--root", str(tmp_path), "--state", str(tmp_path / "state.json")]
+        args += ["--logins", str(tmp_path / "logins.json")]
         code = autopost.main(args, now=now)
         return code, capsys.readouterr().out
 
+    run.root = tmp_path
     run.state = tmp_path / "state.json"
     return run
 
@@ -304,19 +319,26 @@ def test_empty_queue_is_reported(yt, go):
     assert code == 1 and "वीडियो खत्म" in out and len(yt.videos) == 2
 
 
-def test_skip_and_not_connected_and_one_channel_does_not_stop_another(yt, go, monkeypatch):
+def test_held_video_waits_and_one_channel_does_not_stop_another(yt, go):
     videos = [{**CHANNEL["videos"][0], "status": "hold"}, *CHANNEL["videos"][1:]]
-    monkeypatch.setenv("T2", "x")
-    broken = other("a", token="T2", channel_id="UC_other")
-    unconnected = other("b", token="T_MISSING", channel_id="UC_b")
-    code, out = go(videos=videos, more={"a": broken, "b": unconnected})
-    assert code == 1 and "अभी जुड़ा नहीं" in out
-    assert times(yt)[0][0] == "Video 1" and len(yt.videos) == 4
+    code, out = go(videos=videos, more={"a": other("a", channel_id="UC_other")})
+    assert code == 1 and times(yt)[0][0] == "Video 1" and len(yt.videos) == 4
 
 
-def test_not_connected_yet_is_not_an_error(go, monkeypatch):
-    monkeypatch.delenv("T1")
-    assert go()[0] == 0
+def test_not_connected_yet_is_not_an_error(yt, go):
+    code, out = go(login=None)
+    assert code == 0 and "अभी जुड़ा नहीं" in out and not yt.videos
+
+
+def test_login_of_another_channel_uploads_nothing(yt, go):
+    code, _ = go(login="UC_other")
+    assert code == 1 and not yt.videos
+
+
+def test_changed_google_client_is_explained(yt, go, monkeypatch):
+    monkeypatch.setenv("GOOGLE_CLIENT_SECRET", "new")
+    code, out = go()
+    assert code == 1 and "दोबारा जोड़ें" in out
 
 
 @pytest.mark.parametrize(
@@ -380,11 +402,9 @@ def test_queue_goes_up_by_number_even_when_written_out_of_order(yt, go):
 
 
 @pytest.mark.parametrize("queue", ["[oops", "text", '["text"]', "5", "{}"])
-def test_broken_queue_stops_only_its_own_channel(yt, go, monkeypatch, queue):
-    monkeypatch.setenv("T2", "x")
-    code, out = go(queue=queue, channel_id="UC_x", more={"b": other("b", token="T2")})
-    assert code == 1 and "UC_x" in out
-    code, out = go(queue=queue, channel_id="", more={"b": other("b", token="T2")}, mode="plan")
+def test_broken_queue_stops_only_its_own_channel(yt, go, queue):
+    code, out = go("plan", queue=queue, more={"b": other("b")})
+    assert code == 1
     assert "queue.json" in out and "## b" in out and "Queue में बाकी" in out
 
 
@@ -393,16 +413,10 @@ def test_same_number_twice_uploads_nothing(yt, go):
     assert code == 1 and "used twice" in out and not yt.videos
 
 
-def test_no_upload_until_the_channel_id_is_written_down(yt, go):
-    code, out = go(channel_id="")
-    assert code == 1 and "UC1" in out and not yt.videos
-    assert go("plan", channel_id="")[0] == 0
-
-
-@pytest.mark.parametrize("same", [{"token": "T1"}, {"channel_id": "UC1"}, {"folder": "one"}, {"queue": "one/queue.json"}])
+@pytest.mark.parametrize("same", [{"channel_id": "UC1"}, {"folder": "one"}, {"queue": "one/queue.json"}])
 def test_two_channels_can_never_share_anything(yt, go, same):
-    two = {**other("b", token="T2", channel_id="UC2"), **same}
-    code, out = go(more={"b": two})
+    two = {**other("b", channel_id="UC2"), **same}
+    code, out = go(channel_id="UC1", more={"b": two})
     assert code == 1 and "have the same" in out and not yt.videos
 
 
@@ -417,3 +431,53 @@ def test_channel_that_is_off_uploads_nothing_but_can_be_planned(yt, go):
     assert code == 0 and not yt.videos
     code, out = go("plan", enabled=False)
     assert code == 0 and "Video 0" in out and not yt.videos
+
+
+@pytest.fixture
+def join(yt, go, capsys):
+    (go.root / "autopost" / "channels").mkdir(parents=True, exist_ok=True)
+
+    def run(name):
+        rest = ["--root", str(go.root), "--logins", str(go.root / "logins.json")]
+        rest += ["--code-file", str(go.root / "code.json")]
+        code = connect.main(["code", name, *rest]) or connect.main(["wait", name, *rest])
+        return code, capsys.readouterr().out
+
+    return run
+
+
+def test_connecting_a_new_channel_makes_everything_it_needs(yt, go, join):
+    code, out = join(" My New Channel ")
+    assert code == 0 and "ABC-DEF" in out and "secret-refresh" not in out
+    saved = (go.root / "logins.json").read_text()
+    assert "secret-refresh" not in saved
+    login = json.loads(saved)["my-new-channel"]
+    assert login["channel_id"] == "UC1" and logins.token_of(login, "x") == "secret-refresh"
+    settings = dict(autopost.load_channels(go.root / "autopost" / "channels"))["my-new-channel"]
+    assert autopost.check_settings("n", settings) == [] and settings["enabled"] is False
+    assert autopost.with_videos("n", settings, go.root)["videos"] == []
+
+
+def test_one_youtube_channel_cannot_get_two_names(yt, join):
+    assert join("hacked")[0] == 0
+    assert join("tongue-twister")[0] == 1
+
+
+def test_a_name_cannot_move_to_another_youtube_channel(yt, go, join):
+    assert join("hacked")[0] == 0
+    yt.channel_id = "UC2"
+    before = (go.root / "logins.json").read_text()
+    assert join("hacked")[0] == 1 and (go.root / "logins.json").read_text() == before
+
+
+def test_entertain_time_refuses_any_other_channel(yt, go, join):
+    real_file = autopost.HERE / "channels" / "entertain-time.yml"
+    (go.root / "autopost" / "channels" / "entertain-time.yml").write_text(real_file.read_text())
+    assert join("entertain-time")[0] == 1 and not (go.root / "logins.json").exists()
+    yt.channel_id = "UChh9Wvx6RdkfbbWqqSG72bA"
+    assert join("entertain-time")[0] == 0
+
+
+@pytest.mark.parametrize("name", ["", "हैक्ड", "../..", "videos"])
+def test_bad_names(join, name):
+    assert join(name)[0] == 1

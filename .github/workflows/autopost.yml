@@ -23,7 +23,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
-      STATE_BRANCH: autopost-state
       MODE: ${{ inputs.mode || 'run' }}
     steps:
       - uses: actions/checkout@v4
@@ -37,36 +36,15 @@ jobs:
         with:
           python-version: "3.13"
       - run: pip install --quiet -r autopost/requirements.txt
-      - name: Open the list of uploaded videos
-        run: |
-          code=0
-          git ls-remote --exit-code --heads origin "$STATE_BRANCH" >/dev/null || code=$?
-          if [ "$code" = 0 ]; then
-            git fetch --depth 1 origin "$STATE_BRANCH"
-            git worktree add --detach "$RUNNER_TEMP/state" FETCH_HEAD
-          elif [ "$code" = 2 ]; then # 2 = the branch does not exist yet
-            git worktree add --detach "$RUNNER_TEMP/state"
-            git -C "$RUNNER_TEMP/state" checkout --quiet --orphan "$STATE_BRANCH"
-            git -C "$RUNNER_TEMP/state" rm -rfq .
-          else
-            exit "$code"
-          fi
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          autopost/state.sh open
       - name: Post
         env:
           GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
-          YT_REFRESH_TOKEN_1: ${{ secrets.YT_REFRESH_TOKEN_1 }}
-          YT_REFRESH_TOKEN_2: ${{ secrets.YT_REFRESH_TOKEN_2 }}
-          YT_REFRESH_TOKEN_3: ${{ secrets.YT_REFRESH_TOKEN_3 }}
-        run: python autopost/autopost.py "$MODE" --state "$RUNNER_TEMP/state/state.json"
+        run: python autopost/autopost.py "$MODE" --state "$RUNNER_TEMP/state/state.json" --logins "$RUNNER_TEMP/state/logins.json"
       - name: Save the list of uploaded videos
         if: always()
-        run: |
-          cd "$RUNNER_TEMP/state" || exit 0
-          [ -f state.json ] || exit 0
-          git add state.json
-          git diff --cached --quiet && exit 0
-          git -c user.name="github-actions[bot]" \
-            -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit --quiet -m "Update uploaded videos"
-          git push origin "HEAD:refs/heads/$STATE_BRANCH"
+        run: autopost/state.sh save
