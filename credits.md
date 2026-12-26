@@ -731,3 +731,16 @@
 - Rain drops night by Harmandeep13 (CC BY-SA 4.0)
 - Chai in a Glass by Jamie (CC BY 2.0)
 - Sarangi (North India. before 1972), Tambura (Jaipur, India. before 1975), Harmonium (Varanasi, India. 19th C.), Tabla (pair of drums. North India. before 1963) - MIM Brussels (2018-05-26 10.41.36 by Miguel Discart @Flickr 31384771057) by Miguel Discart (CC BY-SA 2.0)
+
+## 50-raj-kapoor-moscow-taxi.mp4
+
+- Howrah Bridge Evening by Pradip paswan (CC0)
+- Russia-2007-Moscow-Kremlin Senate at night by Godot13 (CC BY-SA 4.0)
+- Moscow Kremlin and Bolshoy Kamenny Bridge late evening 01 by Andrey Korzun (CC BY-SA 4.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+- Vintage Astatic Silver Eagle Microphone (14763565067) by Joe Haupt (CC BY-SA 2.0)
+- Fountain pen writing (literacy) by Petar Milošević (CC BY-SA 4.0)
+- Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
