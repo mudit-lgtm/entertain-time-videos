@@ -82,6 +82,31 @@ F={
 "farm":("Farming India (202929337).jpeg",2048,"Ramkumar Radhakrishnan","CC0"),
 "plough":("Bullock ploughing sowing groundnut blackeyed peas Raichur Karnataka India.jp.jpg",6000,"Nanditha Gogate, WELL Labs","CC BY-SA 4.0"),
 "denim":("Blue Denim Fabric Texture Free Creative Commons (6816223272).jpg",5616,"Pink Sherbet Photography","CC BY 2.0"),
+"impala":("1965 Chevrolet Impala (11364158913).jpg",3072,"Riley","CC BY 2.0"),
+"kufri":("Snow-Kufri hills.jpg",4608,"Jeyasree S.B","CC BY-SA 4.0"),
+"himal":("Great Himalaya view from Kufri, Shimla.jpg",4000,"Sharan.robinson","CC BY-SA 4.0"),
+"chai":("Hand holding a cutting glass of Indian masala chai at a roadside tea stall in India.jpg",2252,"Dev Jadiya","CC BY-SA 4.0"),
+"chai2":("Chai in a Glass.jpg",1944,"Jamie","CC BY 2.0"),
+"type":("Vintage Imperial Typewriter The Good Companion Close Up.jpg",8192,"Bhullargraphic","CC BY-SA 4.0"),
+"type2":("Numerical Keys on a Vintage Typewriter.jpg",3965,"Mathieu Landretti","CC BY-SA 4.0"),
+"parvo":("Parvo 0673.jpg",3832,"Runner1616","CC BY-SA 4.0"),
+"parvo2":("Parvo 0678.jpg",3288,"Runner1616","CC BY-SA 4.0"),
+"redford":("Redford Theatre auditorium 1.jpg",4000,"Saul Vielmetti","CC BY-SA 4.0"),
+"lips":("Lipstick- My top 5! - 18697835891.jpg",1500,"Vanilla and lace","CC BY 2.0"),
+"paan":("Banarasi pan.jpg",1840,"Sadhikapandey","CC BY-SA 4.0"),
+"kreml":("Russia-2007-Moscow-Kremlin Senate at night.jpg",4288,"Godot13","CC BY-SA 4.0"),
+"kreml2":("Moscow Kremlin and Bolshoy Kamenny Bridge late evening 01.JPG",6000,"Andrey Korzun","CC BY-SA 4.0"),
+"spoon":("Turkish tea with sugar and spoon.jpg",2868,"Sandstein","CC BY 3.0"),
+"glass":("Milk tea and a glass of water.jpg",3024,"Gaurav Dhwaj Khadka","CC BY-SA 4.0"),
+"comb":("Scissors and comb placed on a wooden surface in a grooming area in a salon during the day.jpg",6016,"Shixart1985","CC BY 2.0"),
+"bells":("India - Varanasi temple bells - 2405.jpg",3504,"Jorge Royan","CC BY-SA 3.0"),
+"bells2":("Bells hanging on a tree at Tilinga Mandir, Tinisukia.jpg",3264,"Hiranmoy Boruah","CC BY-SA 3.0"),
+"brush":("Brush-makeup-make-up-brushes (24244266921).jpg",5472,"www.Pixel.la Free Stock Photos","CC0"),
+"brush2":("Blush - A selection of makeup brushes.jpg",1984,"Kandance","CC BY-SA 2.0 TW"),
+"bottle":("Dornbirn-Glass bottles-01ASD.jpg",2428,"Asurnipal","CC BY-SA 4.0"),
+"bottle2":("Clear empty glass bottle.jpg",3648,"Santeri Viinamäki","CC BY-SA 4.0"),
+"track":("Railway Track India.jpg",1536,"Dr. Chinchu C.","CC BY-SA 4.0"),
+"imam3":("The long balcony suited for an evening walk of the nawabs after a tiring day , imambara.JPG",2304,"Amritamitraghosh","CC BY-SA 3.0"),
 }
 if __name__=="__main__":
     for k,(n,w,by,l) in F.items():
@@ -98,7 +123,7 @@ if __name__=="__main__":
                 if e.code!=429: break
                 time.sleep(int(e.headers.get("Retry-After") or 15)+2)
         time.sleep(4)
-    ks=[k for k in list(F)[70:] if os.path.exists(f"lib/{k}.jpg")]
+    ks=[k for k in list(F)[93:] if os.path.exists(f"lib/{k}.jpg")]
     S=Image.new("RGB",(8*240,4*330))
     from PIL import ImageDraw
     for i,k in enumerate(ks):
