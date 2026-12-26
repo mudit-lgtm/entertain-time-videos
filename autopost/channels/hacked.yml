@@ -1,0 +1,18 @@
+# Hacked चैनल। अभी बंद है: चैनल बनने और जुड़ने के बाद enabled: true करें।
+# इसके वीडियो hacked/queue.json में हैं।
+
+enabled: false
+token: YT_REFRESH_TOKEN_2
+channel_id: ""              # "plan" चलाने पर दिखती है। इसके बिना upload नहीं होगा।
+
+# इस चैनल पर सिर्फ इसी folder और इसी सूची के वीडियो जाते हैं।
+folder: hacked
+queue: hacked/queue.json
+
+# समय और भाषा चालू करने से पहले तय करने हैं।
+timezone: Asia/Kolkata
+times: ["13:00", "19:30"]
+days_ahead: 2
+category: 27
+language: en
+made_for_kids: false

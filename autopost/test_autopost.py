@@ -1,0 +1,419 @@
+"""python -m pytest autopost     A small fake YouTube runs on this computer; nothing real is touched."""
+
+import copy
+import json
+import re
+import threading
+from datetime import datetime, timezone
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from urllib.parse import parse_qs, urlparse
+
+import pytest
+import yaml
+
+import autopost
+
+NOW = datetime(2026, 12, 27, 2, 37, tzinfo=timezone.utc)  # 08:07 in India
+
+
+class Fake:
+    """What the fake YouTube holds, and what it was told to do wrong."""
+
+    def __init__(self):
+        self.videos, self.playlist, self.sessions = [], [], {}
+        self.login_ok, self.break_puts, self.refuse_upload = True, 0, None
+
+    def add(self, title, status):
+        vid = f"vid{len(self.videos)}"
+        published = status.pop("published", "2020-01-01T00:00:00Z")
+        self.videos.append(
+            {"id": vid, "snippet": {"title": title, "publishedAt": published}, "status": status}
+        )
+        return vid
+
+
+@pytest.fixture
+def yt(monkeypatch):
+    fake = Fake()
+
+    class Handler(BaseHTTPRequestHandler):
+        def log_message(self, *a):
+            pass
+
+        def reply(self, code, body=None, headers=()):
+            data = json.dumps(body or {}).encode()
+            self.send_response(code)
+            for k, v in headers:
+                self.send_header(k, v)
+            self.send_header("Content-Length", str(len(data)))
+            self.end_headers()
+            self.wfile.write(data)
+
+        def read(self):
+            return self.rfile.read(int(self.headers.get("Content-Length") or 0))
+
+        def do_GET(self):
+            url = urlparse(self.path)
+            q = {k: v[0] for k, v in parse_qs(url.query).items()}
+            if url.path == "/video.mp4":
+                data = b"v" * 700_000
+                self.send_response(200)
+                self.send_header("Content-Length", str(len(data)))
+                self.end_headers()
+                self.wfile.write(data)
+            elif url.path == "/channels":
+                item = {
+                    "id": "UC1",
+                    "snippet": {"title": "Test"},
+                    "contentDetails": {"relatedPlaylists": {"uploads": "UU1"}},
+                }
+                self.reply(200, {"items": [item]})
+            elif url.path == "/playlistItems":  # newest first, 50 on a page
+                start = int(q.get("pageToken", 0))
+                page = fake.videos[::-1][start : start + 50]
+                body = {"items": [{"contentDetails": {"videoId": v["id"]}} for v in page]}
+                if start + 50 < len(fake.videos):
+                    body["nextPageToken"] = str(start + 50)
+                self.reply(200, body)
+            elif url.path == "/videos":
+                ids = q["id"].split(",")
+                assert len(ids) <= 50
+                self.reply(200, {"items": [v for v in fake.videos if v["id"] in ids]})
+
+        def do_POST(self):
+            url, body = urlparse(self.path), self.read()
+            if url.path == "/token":
+                if fake.login_ok:
+                    self.reply(200, {"access_token": "good"})
+                else:
+                    self.reply(400, {"error": "invalid_grant", "error_description": "expired"})
+                return
+            assert self.headers["Authorization"] == "Bearer good"
+            if url.path == "/playlistItems":
+                fake.playlist.append(json.loads(body)["snippet"]["resourceId"]["videoId"])
+                self.reply(200)
+            elif fake.refuse_upload:
+                error = {"errors": [{"reason": fake.refuse_upload}], "message": "no"}
+                self.reply(400, {"error": error})
+            else:
+                key = f"s{len(fake.sessions)}"
+                size = int(self.headers["X-Upload-Content-Length"])
+                fake.sessions[key] = {"meta": json.loads(body), "got": b"", "size": size}
+                self.reply(200, headers=[("Location", f"{base}/put/{key}")])
+
+        def do_PUT(self):
+            s, data = fake.sessions[self.path.rsplit("/", 1)[1]], self.read()
+            m = re.match(r"bytes (\d+)-", self.headers["Content-Range"])
+            if m:
+                assert int(m[1]) == len(s["got"])
+                if fake.break_puts:  # half of the piece arrives, then an error
+                    fake.break_puts -= 1
+                    s["got"] += data[: len(data) // 2]
+                    self.reply(503)
+                    return
+                s["got"] += data
+            if len(s["got"]) == s["size"]:
+                vid = fake.add(s["meta"]["snippet"]["title"], dict(s["meta"]["status"]))
+                self.reply(200, {"id": vid})
+            else:
+                arrived = [("Range", f"bytes=0-{len(s['got']) - 1}")] if s["got"] else []
+                self.reply(308, headers=arrived)
+
+    server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+    base = f"http://127.0.0.1:{server.server_port}"
+    threading.Thread(target=server.serve_forever, args=(0.01,), daemon=True).start()
+    fake.base = base
+    monkeypatch.setenv("NO_PROXY", "127.0.0.1")
+    monkeypatch.delenv("GITHUB_STEP_SUMMARY", raising=False)
+    monkeypatch.setattr(autopost, "TOKEN_URL", f"{base}/token")
+    monkeypatch.setattr(autopost, "API", base)
+    monkeypatch.setattr(autopost, "UPLOAD", f"{base}/upload")
+    monkeypatch.setattr(autopost, "RETRY_WAIT", 0)
+    monkeypatch.setattr(autopost, "CHUNK", 256 * 1024)
+    for name in ("GOOGLE_CLIENT_ID", "GOOGLE_CLIENT_SECRET", "T1"):
+        monkeypatch.setenv(name, "x")
+    yield fake
+    server.shutdown()
+
+
+CHANNEL = {
+    "token": "T1",
+    "channel_id": "UC1",
+    "enabled": True,
+    "folder": "one",
+    "queue": "one/queue.json",
+    "timezone": "Asia/Kolkata",
+    "times": ["13:00", "19:30"],
+    "days_ahead": 1,
+    "videos": [
+        {"file": f"v{n}.mp4", "title": f"Video {n}", "playlist": "PL1"} for n in range(8)
+    ],
+}
+
+
+def other(name, **changes):
+    """A second channel with its own folder."""
+    return {**CHANNEL, "folder": name, "queue": f"{name}/queue.json", **changes}
+
+
+@pytest.fixture
+def go(yt, tmp_path, monkeypatch, capsys):
+    settings = tmp_path / "autopost" / "channels"
+    settings.mkdir(parents=True)
+    real_get = autopost.requests.get
+    yt.asked = []
+
+    def get(url, **kw):
+        yt.asked.append(url.removeprefix(autopost.RAW))
+        return real_get(f"{yt.base}/video.mp4", **kw)
+
+    monkeypatch.setattr(autopost.requests, "get", get)
+
+    def run(mode="run", now=NOW, more=None, queue=None, **changes):
+        channels = {"one": {**copy.deepcopy(CHANNEL), **changes}, **(more or {})}
+        for name, c in channels.items():
+            c = dict(c)
+            text = json.dumps(c.pop("videos"))
+            folder = tmp_path / c["folder"]
+            folder.mkdir(exist_ok=True)
+            (folder / "queue.json").write_text(queue if queue and name == "one" else text)
+            (settings / f"{name}.yml").write_text(yaml.safe_dump(c))
+        args = [mode, "--root", str(tmp_path), "--state", str(tmp_path / "state.json")]
+        code = autopost.main(args, now=now)
+        return code, capsys.readouterr().out
+
+    run.state = tmp_path / "state.json"
+    return run
+
+
+def times(yt):
+    return [(v["snippet"]["title"], v["status"]["publishAt"]) for v in yt.videos]
+
+
+def test_fills_every_slot_in_order_and_sends_the_whole_file(yt, go):
+    code, _ = go()
+    assert code == 0
+    assert times(yt) == [
+        ("Video 0", "2026-12-27T07:30:00Z"),
+        ("Video 1", "2026-12-27T14:00:00Z"),
+        ("Video 2", "2026-12-28T07:30:00Z"),
+        ("Video 3", "2026-12-28T14:00:00Z"),
+    ]
+    assert all(v["status"]["privacyStatus"] == "private" for v in yt.videos)
+    assert all(s["got"] == b"v" * 700_000 for s in yt.sessions.values())
+    assert yt.playlist == ["vid0", "vid1", "vid2", "vid3"]
+    assert yt.asked == ["/one/v0.mp4", "/one/v1.mp4", "/one/v2.mp4", "/one/v3.mp4"]
+
+
+def test_second_run_adds_nothing_and_next_day_adds_one_day(yt, go):
+    go()
+    code, out = go()
+    assert (code, len(yt.videos)) == (0, 4)
+    go(now=NOW.replace(day=28))
+    assert times(yt)[4:] == [
+        ("Video 4", "2026-12-29T07:30:00Z"),
+        ("Video 5", "2026-12-29T14:00:00Z"),
+    ]
+
+
+def test_plan_uploads_nothing(yt, go):
+    code, out = go("plan")
+    assert code == 0 and "Video 0" in out
+    assert yt.videos == [] and not go.state.exists()
+
+
+def test_lost_state_does_not_upload_twice(yt, go):
+    go()
+    go.state.unlink()
+    go()
+    assert len(yt.videos) == 4
+
+
+def test_video_deleted_on_youtube_does_not_come_back(yt, go):
+    go()
+    yt.videos.pop(0)
+    go(now=NOW.replace(day=28))
+    assert "Video 0" not in [t for t, _ in times(yt)]
+
+
+def test_video_uploaded_by_hand_is_seen_even_on_an_old_page(yt, go):
+    yt.add("VIDEO  0", {"privacyStatus": "public"})
+    for n in range(120):
+        yt.add(f"Old {n}", {"privacyStatus": "public"})
+    yt.add("Mine", {"privacyStatus": "private", "publishAt": "2026-12-27T14:10:00Z"})
+    go()
+    new = times_of_new(yt, 122)
+    assert new[0] == ("Video 1", "2026-12-27T07:30:00Z")
+    assert new[1] == ("Video 2", "2026-12-28T07:30:00Z")  # 19:30 on the 27th was taken
+
+
+def times_of_new(yt, skip):
+    return [(v["snippet"]["title"], v["status"]["publishAt"]) for v in yt.videos[skip:]]
+
+
+def test_time_that_has_passed_is_skipped(yt, go):
+    go(now=NOW.replace(hour=7, minute=15))  # 12:45 in India, too close to 13:00
+    assert times(yt)[0] == ("Video 0", "2026-12-27T14:00:00Z")
+
+
+def test_broken_connection_continues_where_it_stopped(yt, go):
+    yt.break_puts = 3
+    code, _ = go()
+    assert code == 0 and len(yt.videos) == 4
+    assert all(s["got"] == b"v" * 700_000 for s in yt.sessions.values())
+
+
+def test_connection_that_never_recovers_gives_up(yt, go):
+    yt.break_puts = 10_000
+    code, out = go()
+    assert code == 1 and "रुक गया" in out
+
+
+@pytest.mark.parametrize("reason", ["uploadLimitExceeded", "quotaExceeded"])
+def test_youtube_limit_stops_with_a_clear_message(yt, go, reason):
+    yt.refuse_upload = reason
+    code, out = go()
+    assert code == 1 and autopost.HELP[reason] in out and not yt.videos
+
+
+def test_expired_token(yt, go):
+    yt.login_ok = False
+    code, out = go()
+    assert code == 1 and autopost.HELP["invalid_grant"] in out
+
+
+def test_wrong_channel_uploads_nothing(yt, go):
+    code, out = go(channel_id="UC_other")
+    assert code == 1 and not yt.videos
+
+
+def test_rejected_video_stops_posting(yt, go):
+    go()
+    yt.videos[0]["status"].update(uploadStatus="rejected", rejectionReason="copyright")
+    code, out = go(now=NOW.replace(day=28))
+    assert code == 1 and "copyright" in out and len(yt.videos) == 4
+
+
+def test_old_rejected_video_of_the_channel_does_not_stop_posting(yt, go):
+    yt.add("Old strike", {"privacyStatus": "public", "uploadStatus": "rejected"})
+    assert go()[0] == 0
+
+
+def test_empty_queue_is_reported(yt, go):
+    code, out = go(videos=CHANNEL["videos"][:2])
+    assert code == 1 and "वीडियो खत्म" in out and len(yt.videos) == 2
+
+
+def test_skip_and_not_connected_and_one_channel_does_not_stop_another(yt, go, monkeypatch):
+    videos = [{**CHANNEL["videos"][0], "status": "hold"}, *CHANNEL["videos"][1:]]
+    monkeypatch.setenv("T2", "x")
+    broken = other("a", token="T2", channel_id="UC_other")
+    unconnected = other("b", token="T_MISSING", channel_id="UC_b")
+    code, out = go(videos=videos, more={"a": broken, "b": unconnected})
+    assert code == 1 and "अभी जुड़ा नहीं" in out
+    assert times(yt)[0][0] == "Video 1" and len(yt.videos) == 4
+
+
+def test_not_connected_yet_is_not_an_error(go, monkeypatch):
+    monkeypatch.delenv("T1")
+    assert go()[0] == 0
+
+
+@pytest.mark.parametrize(
+    "change",
+    [
+        {"title": "x" * 101},
+        {"title": "a <b>"},
+        {"description": "क" * 2000},
+        {"tags": [f"long tag {n:03}" for n in range(40)]},
+        {"file": "https://other/v.mp4"},
+        {"file": "../hacked/v.mp4"},
+        {"file": "hacked/v.mp4"},
+        {"file": "v.txt"},
+        {"file": "v1.mp4"},
+        {"title": "video 1"},
+    ],
+)
+def test_bad_queue_is_refused_before_upload(yt, go, change):
+    videos = [{**CHANNEL["videos"][0], **change}, *CHANNEL["videos"][1:]]
+    assert go(videos=videos)[0] == 1 and not yt.videos
+
+
+def test_time_without_quotes_is_explained(go):
+    code, out = go(times=[1170])
+    assert code == 1 and "quotes" in out
+
+
+def real(name):
+    channels = dict(autopost.load_channels(autopost.HERE / "channels"))
+    return autopost.with_videos(name, channels[name], autopost.HERE.parent)
+
+
+def test_real_files_are_valid_and_every_video_exists(capsys):
+    assert autopost.main(["validate"]) == 0
+    for name in ("entertain-time", "hacked", "tongue-twister"):
+        c = real(name)
+        for v in c["videos"][:21]:  # newer ones are listed while they are still being made
+            assert (autopost.HERE.parent / c["folder"] / v["file"]).is_file()
+
+
+def test_entertain_time_goes_up_in_the_order_printed_on_the_videos(yt, go):
+    videos = real("entertain-time")["videos"]
+    assert [autopost.series_number(v) for v in videos] == list(range(1, len(videos) + 1))
+    # Number 1 was scheduled by hand for 27 December, 1 pm in India, before this tool existed
+    yt.add(videos[0]["title"], {"privacyStatus": "private", "publishAt": "2026-12-27T07:30:00Z"})
+    assert go(videos=videos)[0] == 0
+    assert times_of_new(yt, 1) == [
+        (videos[1]["title"], "2026-12-27T14:00:00Z"),
+        (videos[2]["title"], "2026-12-28T07:30:00Z"),
+        (videos[3]["title"], "2026-12-28T14:00:00Z"),
+    ]
+
+
+def numbered(n, **changes):
+    return {"file": f"{n:02}-x.mp4", "title": f"Story {n}", **changes}
+
+
+def test_queue_goes_up_by_number_even_when_written_out_of_order(yt, go):
+    assert go(videos=[numbered(10), numbered(2), numbered(1), numbered(3)])[0] == 0
+    assert [t for t, _ in times(yt)] == ["Story 1", "Story 2", "Story 3", "Story 10"]
+
+
+@pytest.mark.parametrize("queue", ["[oops", "text", '["text"]', "5", "{}"])
+def test_broken_queue_stops_only_its_own_channel(yt, go, monkeypatch, queue):
+    monkeypatch.setenv("T2", "x")
+    code, out = go(queue=queue, channel_id="UC_x", more={"b": other("b", token="T2")})
+    assert code == 1 and "UC_x" in out
+    code, out = go(queue=queue, channel_id="", more={"b": other("b", token="T2")}, mode="plan")
+    assert "queue.json" in out and "## b" in out and "Queue में बाकी" in out
+
+
+def test_same_number_twice_uploads_nothing(yt, go):
+    code, out = go(videos=[numbered(9), numbered(9, file="09-y.mp4", title="Other")])
+    assert code == 1 and "used twice" in out and not yt.videos
+
+
+def test_no_upload_until_the_channel_id_is_written_down(yt, go):
+    code, out = go(channel_id="")
+    assert code == 1 and "UC1" in out and not yt.videos
+    assert go("plan", channel_id="")[0] == 0
+
+
+@pytest.mark.parametrize("same", [{"token": "T1"}, {"channel_id": "UC1"}, {"folder": "one"}, {"queue": "one/queue.json"}])
+def test_two_channels_can_never_share_anything(yt, go, same):
+    two = {**other("b", token="T2", channel_id="UC2"), **same}
+    code, out = go(more={"b": two})
+    assert code == 1 and "have the same" in out and not yt.videos
+
+
+def test_video_marked_as_sent_in_the_queue_is_never_sent_again(yt, go):
+    sent = numbered(1, status="scheduled", video_id="abc", publish_at="2026-12-27T13:00:00+05:30")
+    go(videos=[sent, numbered(2, video_id="def"), *[numbered(n) for n in range(3, 8)]])
+    assert [t for t, _ in times(yt)] == ["Story 3", "Story 4", "Story 5", "Story 6"]
+
+
+def test_channel_that_is_off_uploads_nothing_but_can_be_planned(yt, go):
+    code, out = go(enabled=False)
+    assert code == 0 and not yt.videos
+    code, out = go("plan", enabled=False)
+    assert code == 0 and "Video 0" in out and not yt.videos

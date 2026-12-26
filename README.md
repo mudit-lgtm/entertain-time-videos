@@ -3,16 +3,23 @@
 Hindi storyteller Shorts about old Bollywood for the YouTube channel एंटरटेन टाइम (channel id `UChh9Wvx6RdkfbbWqqSG72bA`).
 
 - `videos/`: finished mp4 files. Public address: `https://raw.githubusercontent.com/mudit-lgtm/entertain-time-videos/main/videos/<file>`
-- `queue.json`: upload order and state. `status` is `waiting` or `scheduled`. Update `status`, `video_id` and `publish_at` after each upload, then commit and push.
+- `queue.json`: the videos with title, description and tags. `status` is `waiting`, `hold`, or `scheduled` for those sent before `autopost/` existed.
 - `credits.md`: photo credits (linked from every description). `titles.txt`: titles and credits per video.
 - `maker/`: the code that draws the videos.
 
 ## Uploading
 
-Windsor.ai `youtube` connector, account whose channel is `UChh9Wvx6RdkfbbWqqSG72bA`, action `upload_video` with `privacy_status: private`, `made_for_kids: false`, `category_id: "24"`, `publish_at`, plus title, description and tags from `queue.json`. If `playlist` is set, call `add_video_to_playlist` afterwards.
+**Do not upload to YouTube from a chat, and do not use Windsor.ai for it.** Uploads are done only by `autopost/`, which runs on GitHub once a day, takes the videos of `queue.json` in the order of the number in the file name, and schedules them. A second uploader would post videos twice. Setup and daily use: `autopost/README.md`.
 
-Publish slots: 13:00 and 19:30 IST, one video per slot. Take the earliest free slot at least 45 minutes ahead. The free Windsor plan allows 1 upload a day (resets 13:30 IST in winter); a paid plan allows up to 100.
-Never upload a file twice: check `queue.json` and the Windsor action history first.
+One folder and one queue per channel. Never put a video in another channel's folder or queue.
+
+| Channel | Videos | Queue |
+| --- | --- | --- |
+| Entertain Time | `videos/` | `queue.json` |
+| Hacked | `hacked/` | `hacked/queue.json` |
+| Tongue Twister | `tongue-twister/` | `tongue-twister/queue.json` |
+
+To add a video: push the mp4 first, then add its entry to the queue with `"status": "waiting"`. The number in the file name is the number shown in the video. To hold a video back, set `"status": "hold"`.
 
 ## Making a video
 
