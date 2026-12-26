@@ -683,3 +683,20 @@
 - Great Himalaya view from Kufri, Shimla by Sharan.robinson (CC BY-SA 4.0)
 - Marine Drive in Mumbai 23 by Pinakpani (CC BY-SA 4.0)
 - Bush TV62 television set, UK, 1956 by electromechanic812291 (CC BY 2.0)
+
+## 47-pran-naam-kisi-ne-nahi-rakha.mp4
+
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Fountain pen writing (literacy) by Petar Milošević (CC BY-SA 4.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- Banarasi pan by Sadhikapandey (CC BY-SA 4.0)
+- Vintage Imperial Typewriter The Good Companion Close Up by Bhullargraphic (CC BY-SA 4.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Parvo 0673 by Runner1616 (CC BY-SA 4.0)
+- Closeup of raging flames in a large bonfire. - Flickr - shixart1985 by Nenad Stojkovic (CC BY 2.0)
+- Numerical Keys on a Vintage Typewriter by Mathieu Landretti (CC BY-SA 4.0)
+- Farming India (202929337) by Ramkumar Radhakrishnan (CC0)
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+- Hand holding a cutting glass of Indian masala chai at a roadside tea stall in India by Dev Jadiya (CC BY-SA 4.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
