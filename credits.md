@@ -1,0 +1,311 @@
+# फ़ोटो क्रेडिट
+
+सभी फ़ोटो प्रतीकात्मक हैं, Wikimedia Commons से, काटी और रंग बदली गईं (cropped and colour-graded). हर वीडियो में भी क्रेडिट स्क्रीन पर है।
+
+## 01-rekha-amitabh-absolutely.mp4
+
+- Gold Jhumka, Dogra Culture, Jammu by SpeakingArch (CC BY-SA 4.0)
+- Vintage Astatic Silver Eagle Microphone (14763565067) by Joe Haupt (CC BY-SA 2.0)
+- Bush TV62 television set, UK, 1956 by electromechanic812291 (CC BY 2.0)
+- Silver Dogri Jhumka with glass, possibly late 19th-early 20t by SpeakingArch (CC BY-SA 4.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- 35mm negative film (6498618909) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- An evening at Dal lake srinagar by Amritsliet (CC BY-SA 4.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+
+## 02-silsila-casting.mp4
+
+- Evening View of Dal Lake by Akankshasharma584 (CC BY-SA 4.0)
+- Silver Dogri Jhumka with glass, possibly late 19th-early 20t by SpeakingArch (CC BY-SA 4.0)
+- Gold Jhumka, dogra culture, Jammu by SpeakingArch (CC BY-SA 4.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - M by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Gold Jhumka, Dogra Culture, Jammu by SpeakingArch (CC BY-SA 4.0)
+- Shaheed Island, Andamans, Night, Candle light in the dark by Vyacheslav Argenberg (CC BY 4.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2 by Chicken4War (CC BY-SA 4.0)
+- An evening at Dal lake srinagar by Amritsliet (CC BY-SA 4.0)
+
+## 03-madhubala-dilip-court.mp4
+
+- Mumbai 03-2016 40 Bombay High Court by A.Savin (FAL)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Gold Jhumka, Dogra Culture, Jammu by SpeakingArch (CC BY-SA 4.0)
+- Shaheed Island, Andamans, Night, Candle light in the dark by Vyacheslav Argenberg (CC BY 4.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - M by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Mumbai High Court Building 01 by Pinakpani (CC BY-SA 4.0)
+- Rare view of flame by Waleedtariq711 (CC BY-SA 4.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- Rain drops night by Harmandeep13 (CC BY-SA 4.0)
+- Marine Drive in Mumbai 23 by Pinakpani (CC BY-SA 4.0)
+
+## 04-mughal-e-azam-song.mp4
+
+- Sheesh Mahal, Shahi Qila, Lahore (1) by Faisalrazamalik (CC BY-SA 4.0)
+- The Intricate Mirror-Work of Sheesh Mahal (Lahore Fort) by Ahmarnadeem (CC BY-SA 3.0)
+- Mohur of Shah Jahan (r. 1628-1658) LACMA M.77.55.12 (2 of 2) by LACMA (Public domain)
+- Bharatnatym Ghungharu (1) by Suyash Dwivedi (CC BY-SA 4.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - M by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Harmonium A instrument of India by Ishaan Gupta555505 (CC BY-SA 4.0)
+- His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
+- Mirror-work in Sheesh Mahal (Lahore Fort)  by MJBrohi (CC BY-SA 3.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2 by Chicken4War (CC BY-SA 4.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+
+## 05-dev-anand-suraiya.mp4
+
+- Vintage diamond engagement ring by CatherineLewis1976 (CC BY-SA 4.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - M by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Harmonium A instrument of India by Ishaan Gupta555505 (CC BY-SA 4.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2 by Chicken4War (CC BY-SA 4.0)
+- Diamond Ring 2013 by Jeffrey Beall (CC BY-SA 2.0)
+- Shaheed Island, Andamans, Night, Candle light in the dark by Vyacheslav Argenberg (CC BY 4.0)
+- Marine Drive in Mumbai 23 by Pinakpani (CC BY-SA 4.0)
+- Diamond ring by Ernst Vikne by Ernst Vikne (CC BY-SA 2.0)
+- Rain drops night by Harmandeep13 (CC BY-SA 4.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+
+## 06-raj-kapoor-nargis.mp4
+
+- Rare view of flame by Waleedtariq711 (CC BY-SA 4.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - M by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Diamond ring by Ernst Vikne by Ernst Vikne (CC BY-SA 2.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2 by Chicken4War (CC BY-SA 4.0)
+- Closeup of raging flames in a large bonfire. - Flickr - shix by Nenad Stojkovic (CC BY 2.0)
+- Agni Utsav The Sacred Bonfire of Satpuda Holi by Kshitij Sarode (CC BY-SA 4.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Shaheed Island, Andamans, Night, Candle light in the dark by Vyacheslav Argenberg (CC BY 4.0)
+- Vintage diamond engagement ring by CatherineLewis1976 (CC BY-SA 4.0)
+- Rain drops night by Harmandeep13 (CC BY-SA 4.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+
+## 07-rajesh-khanna-bungalow.mp4
+
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- 35mm negative film (6498618909) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Marine Drive Sea View, Mumbai by Saishna96 (CC BY-SA 4.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Mohur of Shah Jahan (r. 1628-1658) LACMA M.77.55.12 (2 of 2) by LACMA (Public domain)
+- Heritage Bungalow in Bandra. by Rudolph.A.Furtado (CC0)
+- Vintage diamond engagement ring by CatherineLewis1976 (CC BY-SA 4.0)
+- Closeup of raging flames in a large bonfire. - Flickr - shix by Nenad Stojkovic (CC BY 2.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2 by Chicken4War (CC BY-SA 4.0)
+
+## 08-amitabh-coolie.mp4
+
+- Lace Up Boxing Gloves by Danielaarceo123 (CC BY-SA 4.0)
+- Bangalore Palace building by Saswata Naha (CC BY-SA 4.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - M by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Rare view of flame by Waleedtariq711 (CC BY-SA 4.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
+- 35mm negative film (6498618909) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Vintage Rank-Arena television set (Model C1210) (25065374823 by Matthew Paul Argall (CC BY 2.0)
+- Chhatrapati Shivaji Maharaj Terminus at night, Mumbai, Mahar by Deepshinde (CC BY-SA 4.0)
+
+## 09-rekha-ek-shaam-kahani.mp4
+
+- Chhatrapati Shivaji Maharaj Terminus 2 by Rajendra B. Aklekar (CC BY-SA 4.0)
+- Bush TV62 television set, UK, 1956 by electromechanic812291 (CC BY 2.0)
+- Vintage Astatic Silver Eagle Microphone (14763565067) by Joe Haupt (CC BY-SA 2.0)
+- Shaheed Island, Andamans, Night, Candle light in the dark by Vyacheslav Argenberg (CC BY 4.0)
+- An evening at Dal lake srinagar by Amritsliet (CC BY-SA 4.0)
+- Rain drops night by Harmandeep13 (CC BY-SA 4.0)
+- Silver Dogri Jhumka with glass, possibly late 19th-early 20t by SpeakingArch (CC BY-SA 4.0)
+- Gold Jhumka, Dogra Culture, Jammu by SpeakingArch (CC BY-SA 4.0)
+- 35mm negative film (6498618909) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- Marine Drive in Mumbai 23 by Pinakpani (CC BY-SA 4.0)
+- Evening View of Dal Lake by Akankshasharma584 (CC BY-SA 4.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+
+## 10-meena-kumari-pakeezah.mp4
+
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Gold Jhumka, Dogra Culture, Jammu by SpeakingArch (CC BY-SA 4.0)
+- Bharatnatym Ghungharu (1) by Suyash Dwivedi (CC BY-SA 4.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - M by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Rain drops night by Harmandeep13 (CC BY-SA 4.0)
+- 35mm negative film (6498618909) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2 by Chicken4War (CC BY-SA 4.0)
+- Sarangi (North India. before 1972), Tambura (Jaipur, India.  by Miguel Discart (CC BY-SA 2.0)
+- Mohur of Shah Jahan (r. 1628-1658) LACMA M.77.55.12 (2 of 2) by LACMA (Public domain)
+- Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
+- Marine Drive in Mumbai 23 by Pinakpani (CC BY-SA 4.0)
+- Shaheed Island, Andamans, Night, Candle light in the dark by Vyacheslav Argenberg (CC BY 4.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- Silver Dogri Jhumka with glass, possibly late 19th-early 20t by SpeakingArch (CC BY-SA 4.0)
+
+## 11-lata-rafi-khamoshi.mp4
+
+- International Labour Day Edit-a-Thon - vintage microphone -  by Fourandsixty (CC BY-SA 4.0)
+- Vintage Astatic Silver Eagle Microphone (14763565067) by Joe Haupt (CC BY-SA 2.0)
+- Harmonium A instrument of India by Ishaan Gupta555505 (CC BY-SA 4.0)
+- International Labour Day Edit-a-Thon - vintage microphone -  by Fourandsixty (CC BY-SA 4.0)
+- Neve 5316 vintage console class AB, LowSwing studio, Berlin, by Marc Wathieu (CC BY 2.0)
+- Microphones - EMI RM-1B (1930s), Neumann U47 U48, AKG - and  by Josephenus P. Riley (CC BY 2.0)
+- Mohur of Shah Jahan (r. 1628-1658) LACMA M.77.55.12 (2 of 2) by LACMA (Public domain)
+- Rain drops night by Harmandeep13 (CC BY-SA 4.0)
+- His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
+- Sarangi (North India. before 1972), Tambura (Jaipur, India.  by Miguel Discart (CC BY-SA 2.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Marine Drive Sea View, Mumbai by Saishna96 (CC BY-SA 4.0)
+
+## 12-rekha-sindoor-rishi-shaadi.mp4
+
+- Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
+- Sindoor by Masum-al-hasan (CC BY-SA 3.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - M by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
+- Gold Jhumka, Dogra Culture, Jammu by SpeakingArch (CC BY-SA 4.0)
+- Sindoor box by Savithri Singh (CC BY-SA 4.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Silver Dogri Jhumka with glass, possibly late 19th-early 20t by SpeakingArch (CC BY-SA 4.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Rain drops night by Harmandeep13 (CC BY-SA 4.0)
+- Gold Jhumka, dogra culture, Jammu by SpeakingArch (CC BY-SA 4.0)
+
+## 13-amitabh-radio-reject.mp4
+
+- International Labour Day Edit-a-Thon - vintage microphone -  by Fourandsixty (CC BY-SA 4.0)
+- Vintage Crosley Wood Table Radio, Model Number Unknown, 5 Va by Joe Haupt (CC BY-SA 2.0)
+- Chhatrapati Shivaji Maharaj Terminus at night, Mumbai, Mahar by Deepshinde (CC BY-SA 4.0)
+- Vintage Philco Wood Table Radio, Model 40-120, 6 Tubes, Made by Joe Haupt (CC BY-SA 2.0)
+- Vintage Astatic Silver Eagle Microphone (14763565067) by Joe Haupt (CC BY-SA 2.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- International Labour Day Edit-a-Thon - vintage microphone -  by Fourandsixty (CC BY-SA 4.0)
+- Entrance of an old haveli, Farrukhnagar by Ekabhishek (CC BY-SA 3.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2 by Chicken4War (CC BY-SA 4.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+
+## 14-zanjeer-paanch-inkaar.mp4
+
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- 35mm negative film (6498618909) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Closeup of raging flames in a large bonfire. - Flickr - shix by Nenad Stojkovic (CC BY 2.0)
+- His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - M by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- Heritage Bungalow in Bandra. by Rudolph.A.Furtado (CC0)
+- Shaheed Island, Andamans, Night, Candle light in the dark by Vyacheslav Argenberg (CC BY 4.0)
+- Neve 5316 vintage console class AB, LowSwing studio, Berlin, by Marc Wathieu (CC BY 2.0)
+- Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
+- Agni Utsav The Sacred Bonfire of Satpuda Holi by Kshitij Sarode (CC BY-SA 4.0)
+- Vintage Astatic Silver Eagle Microphone (14763565067) by Joe Haupt (CC BY-SA 2.0)
+
+## 15-sholay-flop-khabar.mp4
+
+- Rare view of flame by Waleedtariq711 (CC BY-SA 4.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- First banknote of independent India, one rupee, 1949 by Government of India (Public domain)
+- 35mm negative film (6498618909) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Agni Utsav The Sacred Bonfire of Satpuda Holi by Kshitij Sarode (CC BY-SA 4.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - M by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Antique Colt revolver (23277838336) by Thomas Quine (CC BY 2.0)
+- Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2 by Chicken4War (CC BY-SA 4.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+
+## 16-kishore-kumar-chowkidar.mp4
+
+- Entrance of an old haveli, Farrukhnagar by Ekabhishek (CC BY-SA 3.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Harmonium A instrument of India by Ishaan Gupta555505 (CC BY-SA 4.0)
+- Heritage Bungalow in Bandra. by Rudolph.A.Furtado (CC0)
+- First banknote of independent India, one rupee, 1949 by Government of India (Public domain)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- Train 2KP near Puruliya, India, 1987 (15224521942) by Wolfgang Gschnitzer (CC BY 2.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - M by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Sarangi (North India. before 1972), Tambura (Jaipur, India.  by Miguel Discart (CC BY-SA 2.0)
+- Marine Drive in Mumbai 23 by Pinakpani (CC BY-SA 4.0)
+- Vintage Astatic Silver Eagle Microphone (14763565067) by Joe Haupt (CC BY-SA 2.0)
+
+## 17-dharmendra-hema-secret-code.mp4
+
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - M by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- 35mm negative film (6498618909) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Rare view of flame by Waleedtariq711 (CC BY-SA 4.0)
+- Antique Colt revolver (23277838336) by Thomas Quine (CC BY 2.0)
+- Silver Dogri Jhumka with glass, possibly late 19th-early 20t by SpeakingArch (CC BY-SA 4.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2 by Chicken4War (CC BY-SA 4.0)
+- First banknote of independent India, one rupee, 1949 by Government of India (Public domain)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
+- Marine Drive in Mumbai 23 by Pinakpani (CC BY-SA 4.0)
+
+## 18-rekha-umrao-jaan-urdu.mp4
+
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Mirror-work in Sheesh Mahal (Lahore Fort)  by MJBrohi (CC BY-SA 3.0)
+- Gold Jhumka, Dogra Culture, Jammu by SpeakingArch (CC BY-SA 4.0)
+- The long balcony suited for an evening walk of the nawabs af by Amritamitraghosh (CC BY-SA 3.0)
+- Entrance of an old haveli, Farrukhnagar by Ekabhishek (CC BY-SA 3.0)
+- Shaheed Island, Andamans, Night, Candle light in the dark by Vyacheslav Argenberg (CC BY 4.0)
+- The Bada Imambara (Labyrinth) by Arpan Mahajan (CC BY-SA 4.0)
+- Gold Jhumka, dogra culture, Jammu by SpeakingArch (CC BY-SA 4.0)
+- Bharatnatym Ghungharu (1) by Suyash Dwivedi (CC BY-SA 4.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2 by Chicken4War (CC BY-SA 4.0)
+- The Intricate Mirror-Work of Sheesh Mahal (Lahore Fort) by Ahmarnadeem (CC BY-SA 3.0)
+- Silver Dogri Jhumka with glass, possibly late 19th-early 20t by SpeakingArch (CC BY-SA 4.0)
+
+## 19-amitabh-90-crore-karz.mp4
+
+- First banknote of independent India, one rupee, 1949 by Government of India (Public domain)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Neve 5316 vintage console class AB, LowSwing studio, Berlin, by Marc Wathieu (CC BY 2.0)
+- Rain drops night by Harmandeep13 (CC BY-SA 4.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- Heritage Bungalow in Bandra. by Rudolph.A.Furtado (CC0)
+- Entrance of an old haveli, Farrukhnagar by Ekabhishek (CC BY-SA 3.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2 by Chicken4War (CC BY-SA 4.0)
+- Bush TV62 television set, UK, 1956 by electromechanic812291 (CC BY 2.0)
+- Vintage Rank-Arena television set (Model C1210) (25065374823 by Matthew Paul Argall (CC BY 2.0)
+- Marine Drive in Mumbai 23 by Pinakpani (CC BY-SA 4.0)
+- Chhatrapati Shivaji Maharaj Terminus at night, Mumbai, Mahar by Deepshinde (CC BY-SA 4.0)
+
+## 20-ddlj-tom-cruise.mp4
+
+- Golden mustard fields by Tjasbee (CC BY-SA 4.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - M by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Train 2KP near Puruliya, India, 1987 (15224521942) by Wolfgang Gschnitzer (CC BY 2.0)
+- 35mm negative film (6498618909) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Closeup of raging flames in a large bonfire. - Flickr - shix by Nenad Stojkovic (CC BY 2.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2 by Chicken4War (CC BY-SA 4.0)
+- Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
+- Mustard field near Chandigarh by UnpetitproleX (CC BY-SA 4.0)
+
+## 21-rafi-aakhri-recording.mp4
+
+- Neve 5316 vintage console class AB, LowSwing studio, Berlin, by Marc Wathieu (CC BY 2.0)
+- Vintage Astatic Silver Eagle Microphone (14763565067) by Joe Haupt (CC BY-SA 2.0)
+- His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Harmonium A instrument of India by Ishaan Gupta555505 (CC BY-SA 4.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- International Labour Day Edit-a-Thon - vintage microphone -  by Fourandsixty (CC BY-SA 4.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Shaheed Island, Andamans, Night, Candle light in the dark by Vyacheslav Argenberg (CC BY 4.0)
+- Sarangi (North India. before 1972), Tambura (Jaipur, India.  by Miguel Discart (CC BY-SA 2.0)
+- Rain drops night by Harmandeep13 (CC BY-SA 4.0)
+- Mumbai-rains by Rakesh Krishna Kumar (CC BY-SA 2.0)
+- Marine Drive in Mumbai 23 by Pinakpani (CC BY-SA 4.0)
