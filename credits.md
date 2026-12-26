@@ -449,3 +449,18 @@
 - Mohur of Shah Jahan (r. 1628-1658) LACMA M.77.55.12 (2 of 2) by LACMA (Public domain)
 - Silver Dogri Jhumka with glass, possibly late 19th-early 20t by SpeakingArch (CC BY-SA 4.0)
 - Heritage Bungalow in Bandra. by Rudolph.A.Furtado (CC0)
+
+## 32-sooryavansham-rekha-ki-awaaz.mp4
+
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- International Labour Day Edit-a-Thon - vintage microphone - WUOM radio station by Fourandsixty (CC BY-SA 4.0)
+- Bush TV62 television set, UK, 1956 by electromechanic812291 (CC BY 2.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Gold Jhumka, dogra culture, Jammu by SpeakingArch (CC BY-SA 4.0)
+- Vintage Astatic Silver Eagle Microphone (14763565067) by Joe Haupt (CC BY-SA 2.0)
+- International Labour Day Edit-a-Thon - vintage microphone - KDKA radio station by Fourandsixty (CC BY-SA 4.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- Vintage Philco Wood Table Radio, Model 40-120, 6 Tubes, Made In USA, Circa 1940 (14721227298) by Joe Haupt (CC BY-SA 2.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Vintage Rank-Arena television set (Model C1210) (25065374823) by Matthew Paul Argall (CC BY 2.0)
