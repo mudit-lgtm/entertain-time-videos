@@ -14,7 +14,13 @@ title, caption, hashtags और publish time के साथ YouTube पर **s
 1. https://console.cloud.google.com पर नया project बनाएँ। Card की ज़रूरत नहीं।
 2. https://console.cloud.google.com/apis/library/youtube.googleapis.com पर **Enable** दबाएँ।
 3. https://console.cloud.google.com/auth/overview पर **Get started**: नाम `My uploader`, अपना email, **External**।
-4. **Audience** → **Publish app**, ताकि **In production** दिखे। `Testing` में login 7 दिन में बंद हो जाता है। Verification के लिए apply नहीं करना है।
+4. **Branding** में ये भरकर **Save** करें, वरना **Publish app** दबता नहीं:
+   - Home page: `https://github.com/mudit-lgtm/entertain-time-videos`
+   - Privacy policy: `https://github.com/mudit-lgtm/entertain-time-videos/blob/main/autopost/PRIVACY.md`
+   - Terms of service: `https://github.com/mudit-lgtm/entertain-time-videos/blob/main/autopost/TERMS.md`
+   - Authorized domains: `github.com`
+
+   फिर **Audience** → **Publish app**, ताकि **In production** दिखे। `Testing` में login 7 दिन में बंद हो जाता है। Verification के लिए apply नहीं करना है।
 5. https://console.cloud.google.com/auth/clients → **Create client** → type **TVs and Limited Input devices** → **Create**।
 6. https://github.com/mudit-lgtm/entertain-time-videos/settings/secrets/actions पर दो secret बनाएँ:
    `GOOGLE_CLIENT_ID` और `GOOGLE_CLIENT_SECRET`। इन्हें chat में या किसी फ़ाइल में कभी न डालें।
