@@ -1,0 +1,5 @@
+maker/audio/*
+!maker/audio/.gitkeep
+maker/out/*
+!maker/out/.gitkeep
+__pycache__/
