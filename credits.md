@@ -495,3 +495,20 @@
 - Mohur of Shah Jahan (r. 1628-1658) LACMA M.77.55.12 (2 of 2) by LACMA (Public domain)
 - Gold Jhumka, Dogra Culture, Jammu by SpeakingArch (CC BY-SA 4.0)
 - 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+
+## 35-dilip-kumar-sandwich-stall.mp4
+
+- Hand holding a cutting glass of Indian masala chai at a roadside tea stall in India by Dev Jadiya (CC BY-SA 4.0)
+- Heritage Bungalow in Bandra. by Rudolph.A.Furtado (CC0)
+- Train 2KP near Puruliya, India, 1987 (15224521942) by Wolfgang Gschnitzer (CC BY 2.0)
+- Chhatrapati Shivaji Maharaj Terminus at night, Mumbai, Maharashtra, India (2013) 1 by Deepshinde (CC BY-SA 4.0)
+- India Gate illuminated at night, New Delhi 1 by Sanjib Chaudhary (CC BY-SA 4.0)
+- Chai in a Glass by Jamie (CC BY 2.0)
+- Model of a Double-Decker bus of Mumbai 02 by Pratishkhedekar (CC BY-SA 4.0)
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+- Fountain pen writing (literacy) by Petar Milošević (CC BY-SA 4.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Mohur of Shah Jahan (r. 1628-1658) LACMA M.77.55.12 (2 of 2) by LACMA (Public domain)
+- First banknote of independent India, one rupee, 1949 by Government of India (Public domain)
+- Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
