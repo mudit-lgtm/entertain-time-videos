@@ -573,3 +573,19 @@
 - Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
 - Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
 - Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
+
+## 40-lata-ki-awaaz-patli-hai.mp4
+
+- Vintage Astatic Silver Eagle Microphone (14763565067) by Joe Haupt (CC BY-SA 2.0)
+- His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
+- International Labour Day Edit-a-Thon - vintage microphone - WUOM radio station by Fourandsixty (CC BY-SA 4.0)
+- Vintage Philco Wood Table Radio, Model 40-120, 6 Tubes, Made In USA, Circa 1940 (14721227298) by Joe Haupt (CC BY-SA 2.0)
+- Harmonium A instrument of India by Ishaan Gupta555505 (CC BY-SA 4.0)
+- International Labour Day Edit-a-Thon - vintage microphone - KDKA radio station by Fourandsixty (CC BY-SA 4.0)
+- Neve 5316 vintage console class AB, LowSwing studio, Berlin, 2011-01-23 14 43 49 by Marc Wathieu (CC BY 2.0)
+- Closeup of raging flames in a large bonfire. - Flickr - shixart1985 by Nenad Stojkovic (CC BY 2.0)
+- Howrah Bridge Evening by Pradip paswan (CC0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
