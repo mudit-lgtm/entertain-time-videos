@@ -480,3 +480,18 @@
 - Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
 - Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
 - Chai in a Glass by Jamie (CC BY 2.0)
+
+## 34-pehli-heroine-ek-aadmi-tha.mp4
+
+- Parvo 0673 by Runner1616 (CC BY-SA 4.0)
+- 35mm negative film (6498618909) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Entrance of an old haveli, Farrukhnagar by Ekabhishek (CC BY-SA 3.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Parvo 0678 by Runner1616 (CC BY-SA 4.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Chai in a Glass by Jamie (CC BY 2.0)
+- Hand holding a cutting glass of Indian masala chai at a roadside tea stall in India by Dev Jadiya (CC BY-SA 4.0)
+- Shaheed Island, Andamans, Night, Candle light in the dark by Vyacheslav Argenberg (CC BY 4.0)
+- Mohur of Shah Jahan (r. 1628-1658) LACMA M.77.55.12 (2 of 2) by LACMA (Public domain)
+- Gold Jhumka, Dogra Culture, Jammu by SpeakingArch (CC BY-SA 4.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
