@@ -555,3 +555,21 @@
 - Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
 - Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
 - Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+
+## 39-amrish-puri-mogambo-clerk.mp4
+
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Vintage Imperial Typewriter The Good Companion Close Up by Bhullargraphic (CC BY-SA 4.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- Chhatrapati Shivaji Maharaj Terminus at night, Mumbai, Maharashtra, India (2013) 1 by Deepshinde (CC BY-SA 4.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Numerical Keys on a Vintage Typewriter by Mathieu Landretti (CC BY-SA 4.0)
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+- Closeup Quarter Repeater by Jjcasalo (CC BY-SA 3.0)
+- Entrance of an old haveli, Farrukhnagar by Ekabhishek (CC BY-SA 3.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Mohur of Shah Jahan (r. 1628-1658) LACMA M.77.55.12 (2 of 2) by LACMA (Public domain)
+- 35mm negative film (6498618909) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
