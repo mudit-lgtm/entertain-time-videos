@@ -652,3 +652,19 @@
 - International Labour Day Edit-a-Thon - vintage microphone - KDKA radio station by Fourandsixty (CC BY-SA 4.0)
 - A Candle in the Dark by Leoadec (CC BY-SA 3.0)
 - Vintage Philco Wood Table Radio, Model 40-120, 6 Tubes, Made In USA, Circa 1940 (14721227298) by Joe Haupt (CC BY-SA 2.0)
+
+## 45-rekha-umrao-jaan-ke-gehne.mp4
+
+- Silver Dogri Jhumka with glass, possibly late 19th-early 20th century, Bilaspur by SpeakingArch (CC BY-SA 4.0)
+- Gold Jhumka, dogra culture, Jammu by SpeakingArch (CC BY-SA 4.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- First banknote of independent India, one rupee, 1949 by Government of India (Public domain)
+- The long balcony suited for an evening walk of the nawabs after a tiring day , imambara by Amritamitraghosh (CC BY-SA 3.0)
+- The long balcony suited for an evening walk of the nawabs after a tiring day , imambara by Amritamitraghosh (CC BY-SA 3.0)
+- Entrance of an old haveli, Farrukhnagar by Ekabhishek (CC BY-SA 3.0)
+- Gold Jhumka, Dogra Culture, Jammu by SpeakingArch (CC BY-SA 4.0)
+- Fountain pen writing (literacy) by Petar Milošević (CC BY-SA 4.0)
+- Shaheed Island, Andamans, Night, Candle light in the dark by Vyacheslav Argenberg (CC BY 4.0)
+- The Intricate Mirror-Work of Sheesh Mahal (Lahore Fort) by Ahmarnadeem (CC BY-SA 3.0)
+- Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
+- Bharatnatym Ghungharu (1) by Suyash Dwivedi (CC BY-SA 4.0)
