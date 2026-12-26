@@ -2,9 +2,8 @@
 
 # अभी बंद है। Windsor.ai से upload पूरी तरह बंद होने के बाद ही true करें, वरना दो टूल एक ही चैनल पर वीडियो डालेंगे।
 enabled: false
-token: YT_REFRESH_TOKEN_1
 
-# चैनल की असली id। Token किसी और चैनल का हुआ तो कुछ upload नहीं होगा।
+# चैनल की असली id। दूसरा चैनल जुड़ा तो कुछ upload नहीं होगा।
 channel_id: UChh9Wvx6RdkfbbWqqSG72bA
 
 # इस चैनल पर सिर्फ इसी folder और इसी सूची के वीडियो जाते हैं।

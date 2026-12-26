@@ -2,8 +2,6 @@
 # इसके वीडियो hacked/queue.json में हैं।
 
 enabled: false
-token: YT_REFRESH_TOKEN_2
-channel_id: ""              # "plan" चलाने पर दिखती है। इसके बिना upload नहीं होगा।
 
 # इस चैनल पर सिर्फ इसी folder और इसी सूची के वीडियो जाते हैं।
 folder: hacked

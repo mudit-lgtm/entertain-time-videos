@@ -27,6 +27,8 @@ from zoneinfo import ZoneInfo
 import requests
 import yaml
 
+import logins
+
 HERE = Path(__file__).resolve().parent
 RAW = "https://raw.githubusercontent.com/mudit-lgtm/entertain-time-videos/main"
 TOKEN_URL = "https://oauth2.googleapis.com/token"
@@ -38,10 +40,10 @@ LEAD = timedelta(minutes=30)  # YouTube needs time to process a video before it 
 RETRY_WAIT = 5
 
 HELP = {
-    "invalid_grant": "चैनल का token बंद हो गया है। README का स्टेप 3 दोबारा करके नया token डालें।",
+    "invalid_grant": "चैनल का login बंद हो गया है। Connect a channel से दोबारा जोड़ें।",
     "uploadLimitExceeded": "YouTube ने इस चैनल की आज की upload limit पूरी बताई है। कल अपने आप फिर कोशिश होगी।",
     "quotaExceeded": "आज का मुफ़्त API कोटा खत्म। कल अपने आप फिर कोशिश होगी।",
-    "youtubeSignupRequired": "इस Google account पर कोई YouTube चैनल नहीं है। सही account से token बनाएँ।",
+    "youtubeSignupRequired": "इस Google account पर कोई YouTube चैनल नहीं है। सही account से दोबारा जोड़ें।",
     "accessNotConfigured": "Google Cloud में YouTube Data API v3 चालू नहीं है (README स्टेप 1)।",
 }
 
@@ -73,7 +75,7 @@ def slot_times(channel):
 
 def check_settings(name, channel):
     bad = []
-    for key in ("token", "folder", "queue", "timezone", "times"):
+    for key in ("folder", "queue", "timezone", "times"):
         if not channel.get(key):
             bad.append(f"{name}: '{key}' is missing")
     if bad:
@@ -91,11 +93,11 @@ def check_settings(name, channel):
 
 
 def check_apart(channels):
-    """Two channels may never share a login, a YouTube channel, a folder or a queue."""
+    """Two channels may never share a YouTube channel, a folder or a queue."""
     bad = []
     for n, (a, one) in enumerate(channels):
         for b, two in channels[n + 1 :]:
-            for key in ("token", "channel_id", "folder", "queue"):
+            for key in ("channel_id", "folder", "queue"):
                 if one.get(key) and one.get(key) == two.get(key):
                     bad.append(f"{a} and {b} have the same {key}")
     return bad
@@ -388,20 +390,21 @@ def video_body(channel, video, slot):
 # ---------- one channel ----------
 
 
-def run_channel(name, channel, root, state, save, upload, now, say):
-    token = os.environ.get(channel["token"], "").strip()
+def run_channel(name, channel, root, login, state, save, upload, now, say):
     client = os.environ.get("GOOGLE_CLIENT_ID", "").strip()
     secret = os.environ.get("GOOGLE_CLIENT_SECRET", "").strip()
-    if not (token and client and secret):
-        say(f"⏸️ अभी जुड़ा नहीं है। README के स्टेप पूरे करें ({channel['token']})।")
+    if not (login and client and secret):
+        say("⏸️ अभी जुड़ा नहीं है। Actions में Connect a channel चलाएँ।")
         return
+    token = logins.token_of(login, secret)
+    if not token:
+        raise Problem("Google client बदल गया है। Connect a channel से चैनल दोबारा जोड़ें।")
     yt = YouTube(client, secret, token)
     channel_id, title, playlist = yt.channel()
     say(f"चैनल: **{title}** (`{channel_id}`)")
-    if upload and not channel.get("channel_id"):
-        raise Problem(f"पहले {name}.yml में channel_id: {channel_id} लिखें। तब तक कुछ upload नहीं होगा।")
-    if channel.get("channel_id") and channel["channel_id"] != channel_id:
-        raise Problem(f"Token दूसरे चैनल का है। चाहिए था {channel['channel_id']}। कुछ upload नहीं किया।")
+    for wanted in (login["channel_id"], channel.get("channel_id")):
+        if wanted and wanted != channel_id:
+            raise Problem(f"यह दूसरा चैनल है। चाहिए था {wanted}। कुछ upload नहीं किया।")
 
     channel = with_videos(name, channel, root)
     on_youtube = yt.uploads(playlist)
@@ -444,6 +447,7 @@ def main(argv=None, now=None):
     p.add_argument("mode", choices=["validate", "plan", "run"])
     p.add_argument("--root", default=HERE.parent, help="folder of this repository")
     p.add_argument("--state", default=HERE / "state.json")
+    p.add_argument("--logins", default=HERE / "logins.json")
     args = p.parse_args(argv)
 
     lines = []
@@ -475,6 +479,7 @@ def main(argv=None, now=None):
         new.write_text(json.dumps(state, indent=2, ensure_ascii=False) + "\n")
         new.replace(state_file)
 
+    saved = logins.load(args.logins)
     failed = False
     for name, channel in channels:
         say(f"\n## {name}\n")
@@ -484,7 +489,15 @@ def main(argv=None, now=None):
                 continue
         try:
             run_channel(
-                name, channel, args.root, state, save, args.mode == "run", now or datetime.now(timezone.utc), say
+                name,
+                channel,
+                args.root,
+                saved.get(name),
+                state,
+                save,
+                args.mode == "run",
+                now or datetime.now(timezone.utc),
+                say,
             )
         except Problem as e:
             failed = True
