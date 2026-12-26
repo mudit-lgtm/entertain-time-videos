@@ -375,14 +375,14 @@ def real(name):
 
 def test_real_files_are_valid_and_every_video_exists(capsys):
     assert autopost.main(["validate"]) == 0
-    for name in ("entertain-time", "hacked", "tongue-twister"):
+    for name in ("entertai-time", "hacked", "tongue-twister"):
         c = real(name)
         for v in c["videos"][:21]:  # newer ones are listed while they are still being made
             assert (autopost.HERE.parent / c["folder"] / v["file"]).is_file()
 
 
 def test_entertain_time_goes_up_in_the_order_printed_on_the_videos(yt, go):
-    videos = real("entertain-time")["videos"]
+    videos = real("entertai-time")["videos"]
     assert [autopost.series_number(v) for v in videos] == list(range(1, len(videos) + 1))
     # Number 1 was scheduled by hand for 27 December, 1 pm in India, before this tool existed
     yt.add(videos[0]["title"], {"privacyStatus": "private", "publishAt": "2026-12-27T07:30:00Z"})
@@ -473,11 +473,11 @@ def test_a_name_cannot_move_to_another_youtube_channel(yt, go, join):
 
 
 def test_entertain_time_refuses_any_other_channel(yt, go, join):
-    real_file = autopost.HERE / "channels" / "entertain-time.yml"
-    (go.root / "autopost" / "channels" / "entertain-time.yml").write_text(real_file.read_text())
-    assert join("entertain-time")[0] == 1 and not (go.root / "logins.json").exists()
+    real_file = autopost.HERE / "channels" / "entertai-time.yml"
+    (go.root / "autopost" / "channels" / "entertai-time.yml").write_text(real_file.read_text())
+    assert join("entertai-time")[0] == 1 and not (go.root / "logins.json").exists()
     yt.channel_id = "UChh9Wvx6RdkfbbWqqSG72bA"
-    assert join("entertain-time")[0] == 0
+    assert join("entertai-time")[0] == 0
 
 
 @pytest.mark.parametrize("name", ["", "हैक्ड", "../..", "videos"])
