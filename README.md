@@ -9,6 +9,8 @@ Hindi storyteller Shorts about old Bollywood for the YouTube channel एंट�
 
 ## Uploading
 
+The uploading tool is called **My uploader**. It uploads and schedules the owner's own videos on their own YouTube channels. [Privacy policy](https://github.com/mudit-lgtm/entertain-time-videos/blob/main/autopost/PRIVACY.md) · [Terms](https://github.com/mudit-lgtm/entertain-time-videos/blob/main/autopost/TERMS.md)
+
 **Do not upload to YouTube from a chat, and do not use Windsor.ai for it.** Uploads are done only by `autopost/`, which runs on GitHub once a day, takes the videos of `queue.json` in the order of the number in the file name, and schedules them. A second uploader would post videos twice. Setup and daily use: `autopost/README.md`.
 
 One folder and one queue per channel. Never put a video in another channel's folder or queue.
