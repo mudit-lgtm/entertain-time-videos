@@ -525,3 +525,17 @@
 - Marine Drive in Mumbai 23 by Pinakpani (CC BY-SA 4.0)
 - Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
 - Bush TV62 television set, UK, 1956 by electromechanic812291 (CC BY 2.0)
+
+## 37-yahoo-kisne-chillaya.mp4
+
+- Great Himalaya view from Kufri, Shimla by Sharan.robinson (CC BY-SA 4.0)
+- Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
+- Vintage Astatic Silver Eagle Microphone (14763565067) by Joe Haupt (CC BY-SA 2.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- Snow-Kufri hills by Jeyasree S.B (CC BY-SA 4.0)
+- Sarangi (North India. before 1972), Tambura (Jaipur, India. before 1975), Harmonium (Varanasi, India. 19th C.), Tabla (pair of drums. North India. before 1963) - MIM Brussels (2018-05-26 10.41.36 by Miguel Discart @Flickr 31384771057) by Miguel Discart (CC BY-SA 2.0)
+- Vintage Imperial Typewriter The Good Companion Close Up by Bhullargraphic (CC BY-SA 4.0)
+- International Labour Day Edit-a-Thon - vintage microphone - WUOM radio station by Fourandsixty (CC BY-SA 4.0)
+- His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
