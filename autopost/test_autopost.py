@@ -2,7 +2,9 @@
 
 import copy
 import json
+import os
 import re
+import subprocess
 import threading
 from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -481,3 +483,30 @@ def test_entertain_time_refuses_any_other_channel(yt, go, join):
 @pytest.mark.parametrize("name", ["", "हैक्ड", "../..", "videos"])
 def test_bad_names(join, name):
     assert join(name)[0] == 1
+
+
+def test_state_survives_between_runs_in_a_sparse_checkout(tmp_path):
+    """The list of uploaded videos is what stops double posts, so rehearse it with real git."""
+
+    def sh(command, where, **env):
+        env = {**os.environ, "GIT_CONFIG_GLOBAL": "/dev/null", **env}
+        subprocess.run(["bash", "-ec", command], cwd=where, env=env, check=True, capture_output=True)
+
+    who = "git config user.name a; git config user.email a@a;"
+    sh("git init -q --bare r.git; git init -q -b main seed", tmp_path)
+    sh(f"{who} echo x > queue.json; git add .; git commit -qm x; git push ../r.git main", tmp_path / "seed")
+    script = autopost.HERE / "state.sh"
+    for run in (1, 2, 3):
+        work, temp = tmp_path / f"work{run}", tmp_path / f"temp{run}"
+        temp.mkdir()
+        sh(f"git clone -q --no-checkout -b main r.git {work}", tmp_path)
+        sh(f"{who} git config core.sparseCheckout true; echo /queue.json > .git/info/sparse-checkout; git checkout", work)
+        sh(f"bash {script} open", work, RUNNER_TEMP=str(temp))
+        files = sorted(p.name for p in (temp / "state").iterdir())
+        assert files == [[], ["state.json"], ["logins.json", "state.json"]][run - 1]
+        if run == 2:
+            assert (temp / "state" / "state.json").read_text() == "first"
+        (temp / "state" / ["state.json", "logins.json", "state.json"][run - 1]).write_text("first")
+        sh(f"bash {script} save", work, RUNNER_TEMP=str(temp))
+    out = subprocess.check_output(["git", "rev-list", "--count", "autopost-state"], cwd=tmp_path / "r.git")
+    assert int(out) == 2  # the third run changed nothing
