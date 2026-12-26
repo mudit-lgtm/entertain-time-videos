@@ -621,3 +621,18 @@
 - Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
 - Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
 - Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+
+## 43-kishore-aadha-paisa-aadha-makeup.mp4
+
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Brush-makeup-make-up-brushes (24244266921) by www.Pixel.la Free Stock Photos (CC0)
+- Chhatrapati Shivaji Maharaj Terminus at night, Mumbai, Maharashtra, India (2013) 1 by Deepshinde (CC BY-SA 4.0)
+- Blush - A selection of makeup brushes by Kandance (CC BY-SA 2.0 TW)
+- Mohur of Shah Jahan (r. 1628-1658) LACMA M.77.55.12 (2 of 2) by LACMA (Public domain)
+- Heritage Bungalow in Bandra. by Rudolph.A.Furtado (CC0)
+- First banknote of independent India, one rupee, 1949 by Government of India (Public domain)
+- Entrance of an old haveli, Farrukhnagar by Ekabhishek (CC BY-SA 3.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- 35mm negative film (6498618909) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Hand holding a cutting glass of Indian masala chai at a roadside tea stall in India by Dev Jadiya (CC BY-SA 4.0)
