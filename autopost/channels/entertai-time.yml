@@ -1,0 +1,15 @@
+# entertai-time चैनल की settings. इसके वीडियो entertai-time/queue.json में हैं।
+
+# schedule देखकर तसल्ली होने के बाद true करें।
+enabled: false
+
+# इस चैनल पर सिर्फ इसी folder और इसी सूची के वीडियो जाते हैं।
+folder: entertai-time
+queue: entertai-time/queue.json
+
+timezone: Asia/Kolkata
+times: ["13:00", "19:30"]
+days_ahead: 2
+category: 24                # 24 = Entertainment, 27 = Education, 28 = Science & Technology
+language: hi
+made_for_kids: false
