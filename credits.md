@@ -668,3 +668,18 @@
 - The Intricate Mirror-Work of Sheesh Mahal (Lahore Fort) by Ahmarnadeem (CC BY-SA 3.0)
 - Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
 - Bharatnatym Ghungharu (1) by Suyash Dwivedi (CC BY-SA 4.0)
+
+## 46-sadhana-cut-ki-kahani.mp4
+
+- Scissors and comb placed on a wooden surface in a grooming area in a salon during the day by Shixart1985 (CC BY 2.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- Snow-Kufri hills by Jeyasree S.B (CC BY-SA 4.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Brush-makeup-make-up-brushes (24244266921) by www.Pixel.la Free Stock Photos (CC0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- Mirror-work in Sheesh Mahal (Lahore Fort)  by MJBrohi (CC BY-SA 3.0)
+- Blush - A selection of makeup brushes by Kandance (CC BY-SA 2.0 TW)
+- Great Himalaya view from Kufri, Shimla by Sharan.robinson (CC BY-SA 4.0)
+- Marine Drive in Mumbai 23 by Pinakpani (CC BY-SA 4.0)
+- Bush TV62 television set, UK, 1956 by electromechanic812291 (CC BY 2.0)
