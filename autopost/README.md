@@ -28,7 +28,7 @@ title, caption, hashtags और publish time के साथ YouTube पर **s
 ## चैनल जोड़ना (हर नए चैनल के लिए, करीब 2 मिनट)
 
 1. https://github.com/mudit-lgtm/entertain-time-videos/actions/workflows/connect.yml → **Run workflow** → चैनल का नाम लिखें
-   (`entertain-time`, `hacked`, `tongue-twister` या कोई नया नाम) → **Run workflow**।
+   (`entertai-time`, `hacked`, `tongue-twister` या कोई नया नाम) → **Run workflow**।
 2. चल रहे run को खोलें। **YOUR CODE IS HERE** में एक code दिखेगा।
 3. https://google.com/device खोलें, code डालें, **उस चैनल वाला** Google account और चैनल चुनें, **Allow** दबाएँ।
    "Google hasn't verified this app" आए तो **Advanced** → **Go to My uploader**।

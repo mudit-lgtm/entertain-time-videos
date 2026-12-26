@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       name:
-        description: "Channel name in English: entertain-time, hacked, tongue-twister or a new one"
+        description: "Channel name in English: entertai-time, hacked, tongue-twister or a new one"
         required: true
-        default: entertain-time
+        default: entertai-time
 
 permissions:
   contents: write # saves the encrypted login, and the settings of a new channel
