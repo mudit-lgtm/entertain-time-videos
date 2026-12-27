@@ -4618,3 +4618,254 @@ Named in the video: Uber, Gizmodo and The Washington Post, September 2022
 - <https://gizmodo.com/uber-google-aws-hackerone-security-breach-teen-hacker-1849543995>
 - <https://jpost.com/business-and-innovation/all-news/article-717421>
 - <https://mobilesyrup.com/2022/09/16/uber-employees-didnt-believe-a-teen-hacked-its-internal-system/>
+
+## Case 166: A Nuclear Lab Got Hacked With AC/DC
+
+File: `166-nuclear-lab-hacked-acdc.mp4`
+
+### Voice-over
+
+It's the middle of the night in a nuclear lab. And suddenly, the computers start playing rock music. As loud as they can.
+
+July, 2012. A security expert in Finland gets an email. It's from a scientist in Iran. He says, we've been hacked again. And there's this song. So what was playing? Something quiet and classical? Or AC/DC? Come on.
+
+AC/DC. Thunderstruck. In the middle of the night, at full volume. That's what he wrote. But is it true? The email really came from Iran's atomic agency. That's been checked. The rest, nobody could prove. But imagine you're the only one on the night shift. Which song would scare you the most?
+
+Follow for Case one hundred and sixty-seven.
+
+### Sources
+
+Named in the video: F-Secure, Times of Israel and Foreign Policy, July 2012
+
+- <https://archive.f-secure.com/weblog/archives/00002403>
+- <https://foreignpolicy.com/2012/07/24/iran-nuclear-scientists-reportedly-assaulted-with-acdc/>
+- <https://www.timesofisrael.com/iranian-nuclear-plants-thunderstruck-by-acdc-playing-virus/amp/>
+
+## Case 167: His Side Job Cost The Company $44 Million
+
+File: `167-side-job-cost-company-44.mp4`
+
+### Voice-over
+
+He just wanted to make a little extra money. A little side job, in the evening. And it cost his company forty-four million dollars.
+
+India, July, 2025. He works for CoinDCX, a big crypto exchange. And somebody offers him easy tasks. For good money. So what did they really want? Did they want good work? Or did they want his laptop? You know it.
+
+His laptop. Police say one of the files had a hidden program in it. At 2:37 at night, somebody tests it. With one single dollar. And in the morning, 44 million are gone. The company paid for it, not the customers. He was arrested, and he said, I didn't know. So never do a side job on your work laptop. Do you have a side job?
+
+Follow for Case one hundred and sixty-eight.
+
+### Sources
+
+Named in the video: Decrypt, The Block and Deccan Herald, July 2025
+
+- <https://decrypt.co/332903/coindcx-employee-arrested-over-44m-exchange-hack>
+- <https://www.theblock.co/news/markets/2025-07-31-coindcx-employee-arrested-police-crypto-theft-364993>
+- <https://www.deccanherald.com/india/karnataka/bengaluru/employee-arrested-in-bengaluru-after-crypto-exchange-loses-44-million-in-major-hack-3656871>
+
+## Case 168: They Read Tomorrow's News And Made $100 Million
+
+File: `168-read-tomorrows-news-made-100.mp4`
+
+### Voice-over
+
+What would you do, if you could read tomorrow's news today? Would you play the lottery? They bought stocks. And they made 100 million dollars.
+
+This is Hacked: Small Business Edition. Case one hundred and sixty-eight.
+
+New York, about ten, fifteen years ago. When a big company makes a lot of money, or loses a lot, it has to tell everybody. So it writes a little text. And it sends it to a news service. And there it waits, for a few hours, until it goes out. And where does it wait? On a computer. You see the problem, right?
+
+Hackers in Ukraine get into those computers. And they read everything, before the rest of the world. And how long does that work? Just one time? Or for five years? What do you say?
+
+For about five years. More than a hundred thousand of those texts. And the traders in America even sent them shopping lists. Please get me this company, and this one, and this one. Sometimes, they only had a few minutes. The text comes in, they read it, they buy. And then the news comes out, and the price jumps. And everybody else says, wow, he's so lucky. But nobody's that lucky. Investigators looked at who always bought just before the news. And in 2015, more than thirty people and companies were charged.
+
+And what does that mean for you? If somebody online has a secret tip for you, there are only two options. It's illegal, or it's a lie. Both times, you walk away. And if you could read one newspaper from the future, which day would you pick?
+
+Next time, a hacker finds a way to get free coffee. Forever. Follow for Case one hundred and sixty-nine.
+
+### Sources
+
+Named in the video: US Securities and Exchange Commission, PCWorld and Fortune, August 2015
+
+- <https://www.sec.gov/newsroom/press-releases/2015-163>
+- <https://www.pcworld.com/article/2970312/sec-charges-32-in-press-release-hacking-stock-trading-scheme.html>
+- <https://fortune.com/2016/02/18/insider-trading-press-releases/>
+
+## Case 169: He Hacked Free Starbucks Forever. Then He Paid.
+
+File: `169-hacked-free-starbucks-forever-paid.mp4`
+
+### Voice-over
+
+Free Starbucks. Forever. He found out how. And then he did something really strange. He paid.
+
+It's 2015. A security researcher buys three gift cards, with five dollars on each. And he moves five dollars from one card to the other. In two browsers, at exactly the same time. And what happens? Does the website crash? Or does he get the money twice? Guess.
+
+Twice. Out of fifteen dollars, he's made twenty. He goes to the store, he buys a sandwich and some drinks. And it works. Then he puts ten dollars of his own money on the card, and he tells Starbucks. And do they say thank you? He says somebody called him, and talked about fraud. They did fix it, though. So would you have told them?
+
+Follow for Case one hundred and seventy.
+
+### Sources
+
+Named in the video: SecurityWeek, The Register and GeekWire, May 2015
+
+- <https://www.securityweek.com/researcher-says-starbucks-threatened-him-over-gift-card-exploit>
+- <https://www.geekwire.com/2015/security-researcher-exploits-flaw-to-load-starbucks-gift-cards-with-free-money/>
+- <https://www.theregister.com/2015/05/22/hacker_uses_starbucks_infinite_money_for_free_chicken_sandwich/>
+
+## Case 170: One Baseball Team Hacked The Other
+
+File: `170-baseball-team-hacked-other.mp4`
+
+### Voice-over
+
+You've heard about stealing bases. But this guy stole the whole plan. From another baseball team.
+
+It's 2013. The Houston Astros have a secret database. Which players do we want? How good are they? And somebody from the St. Louis Cardinals is reading along. So how did he get in? With expensive spy tools? Or with an old password? You know this one.
+
+An old password. A colleague had moved to Houston, and he'd left his old laptop behind. With the password. And his new one was almost the same. For that, he got 46 months in prison. In baseball. So when you change your job, use a really new password. Not the old one with a one at the end. Who's your team?
+
+Follow for Case one hundred and seventy-one.
+
+### Sources
+
+Named in the video: US Department of Justice, NPR and MLB, July 2016
+
+- <https://www.justice.gov/opa/pr/former-cardinals-official-sentenced-prison-astros-computer-intrusions>
+- <https://www.npr.org/sections/thetwo-way/2016/07/18/486538276/former-cardinals-official-gets-nearly-4-years-in-prison-over-astros-hack>
+
+## Case 171: One Card Number Emptied New York's Cash Machines
+
+File: `171-card-number-emptied-new-yorks.mp4`
+
+### Voice-over
+
+One card number. In one night, it takes out money 2,904 times. Just in New York.
+
+It's February, 2013. Hackers get into a company that handles prepaid cards for a bank in Oman. And they change just one little thing. What do they change? The name on the card? Or the limit? What do you think?
+
+The limit. Now there isn't one. And in twenty-four countries, people start walking. From one cash machine to the next one. 40 million dollars, in ten hours. In New York, their backpacks got fuller and fuller. And then they took photos of themselves with the money. That's how you get caught. What would you do with a backpack full of cash?
+
+Follow for Case one hundred and seventy-two.
+
+### Sources
+
+Named in the video: US prosecutors via NBC News, CNBC and The Register, May 2013
+
+- <https://www.nbcnews.com/technolog/huge-cyber-bank-theft-spans-27-countries-1c9856390>
+- <https://www.cnbc.com/id/100724220>
+- <https://www.theregister.com/2013/05/10/atm_megaheist_arrests/>
+
+## Case 172: This Fake Warning Came From The Real FBI
+
+File: `172-fake-warning-came-real-fbi.mp4`
+
+### Voice-over
+
+You get an email from the FBI. The address is real. It really comes from their computer. And it's still fake.
+
+November, 2021, on a Saturday. More than a hundred thousand emails go out in one night. Warning, hackers are in your system. So how did he do that? Did he steal a password? Or did the FBI just have a badly made website? What do you say?
+
+A bad website. The page sent out a little email when you signed up. And you could change the text. Any text you want. The hacker told a reporter, I could've done something much worse. He wanted to show the mistake. The FBI fixed it fast. So even a real address can lie. When an email scares you, call first. Who would you call at the FBI?
+
+Follow for Case one hundred and seventy-three.
+
+### Sources
+
+Named in the video: FBI statement, KrebsOnSecurity and BleepingComputer, November 2021
+
+- <https://krebsonsecurity.com/2021/11/hoax-email-blast-abused-poor-coding-in-fbi-website/>
+
+## Case 173: The Hacker Gang Had An Employee Of The Month
+
+File: `173-hacker-gang-had-employee-month.mp4`
+
+### Voice-over
+
+They're one of the worst hacker gangs in the world. And they have an employee of the month.
+
+February, 2022. Somebody gets angry at the gang, it's called Conti. And he puts all their private chats online. Thousands of messages. And what's in there? Secret spy plans? Or normal office problems? Guess.
+
+Office problems. When do I get my money? Can I take a day off? They even had people for hiring. And some of them didn't even know that they worked for criminals. So, are you sure you know what your boss is really doing?
+
+Follow for Case one hundred and seventy-four.
+
+### Sources
+
+Named in the video: KrebsOnSecurity, CNBC and Check Point, 2022
+
+- <https://krebsonsecurity.com/2022/03/conti-ransomware-group-diaries-part-ii-the-office/>
+- <https://www.cnbc.com/2022/04/14/conti-ransomware-leak-shows-group-operates-like-normal-tech-company.html>
+- <https://blog.checkpoint.com/security/check-point-research-revels-leaks-of-conti-ransomware-group/>
+
+## Case 174: She Had 90 Laptops At Home. They Worked For North Korea.
+
+File: `174-had-90-laptops-home-worked.mp4`
+
+### Voice-over
+
+It's a normal house in Arizona. But inside, there are more than ninety laptops. And they're all on. Day and night. And not one of them is hers.
+
+This is Hacked: Small Business Edition. Case one hundred and seventy-four.
+
+It starts in the pandemic. Everybody works from home, and big American companies hire people that they never meet. They have a video call, they say, great, you're hired, and they send a laptop to his address. And the address is her house. She puts the laptop on a shelf, she puts a little note on it, and she turns it on.
+
+And then somebody logs in, from very far away, and he does the job. So who's really sitting there? Students in Canada? Or workers from North Korea? What do you think?
+
+North Korea. They used the names of almost seventy real Americans. And they got jobs at more than three hundred companies. Some of the biggest in the country. And they really did the work, and they really got paid. 17 million dollars. And a lot of that went to North Korea. And those real Americans? Some of them suddenly had tax problems, for a job they'd never had. They caught her. And in 2025, the judge gave her eight and a half years.
+
+So if you hire people online, do this. Ask him something small and normal. How's the weather at your place? Where do you get your coffee? And look at the address where the laptop goes. And your own team. Have you ever really met all of them?
+
+Next time, the very first computer virus. And all it did was say hello. Follow for Case one hundred and seventy-five.
+
+### Sources
+
+Named in the video: US Department of Justice, Fortune and The Register, July 2025
+
+- <https://www.justice.gov/opa/pr/arizona-woman-sentenced-17m-information-technology-worker-fraud-scheme-generated-revenue>
+- <https://fortune.com/2025/07/24/north-korean-it-workers-chapman-nike/>
+- <https://www.theregister.com/2025/07/24/laptop_farmer_north_korean_it_scam_sentenced/>
+
+## Case 175: The First Computer Virus Just Said Hello
+
+File: `175-first-computer-virus-just-said.mp4`
+
+### Voice-over
+
+The first computer virus in the world didn't steal anything. It didn't break anything. It just said hello.
+
+It's 1971. The internet's a baby, there are only a few big computers. And somebody writes a little program that can travel. It's called Creeper. And why? As a prank? Or just to see if it works? What do you think?
+
+Just to see. It moved from one machine to the next one, and it wrote, catch me if you can. So somebody built a second program, to hunt it. Reaper. Kind of the first antivirus. And the man behind the hunter? He also gave us email. So, do we thank him, or not?
+
+Follow for Case one hundred and seventy-six.
+
+### Sources
+
+Named in the video: Guinness World Records and History of Information, 1971
+
+- <https://www.guinnessworldrecords.com/world-records/106836-first-computer-worm>
+- <https://historyofinformation.com/detail.php?entryid=2860>
+- <https://www.osnews.com/story/29157/interview-with-ray-tomlinson-on-creeperreaper/>
+
+## Case 176: The Hack Of A Country's Bank Had A Twist
+
+File: `176-hack-countrys-bank-had-twist.mp4`
+
+### Voice-over
+
+This time it's not just any bank. It's the bank of a whole country.
+
+Uganda, 2024. About 17 million dollars are gone. Sent to Japan, and to Britain. And the newspapers write, it was hackers from Asia. And then the police take a closer look. So who do they arrest? Hackers from Asia? Or people from close by? Take a guess.
+
+Close by. Officials from the finance ministry. They were charged, and a court has to decide. Luckily, a big part of the money came back. So sometimes, we got hacked, is just a good excuse. Has anybody ever told you that one?
+
+Follow for Case one hundred and seventy-seven.
+
+### Sources
+
+Named in the video: Semafor, TechRadar and Jurist, 2024 and 2025
+
+- <https://semafor.com/article/11/29/2024/uganda-downplays-hacking-of-its-central-bank>
+- <https://www.techradar.com/pro/security/ugandas-central-bank-robbed-blames-hackers>
+- <https://www.jurist.org/news/?p=272068>
