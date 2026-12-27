@@ -4362,3 +4362,259 @@ Named in the video: Gizmodo, Schneier on Security and ITPro, September 2020
 
 - <https://gizmodo.com/this-hacked-coffee-maker-demands-ransom-and-demonstrate-1845191662>
 - <https://www.itpro.com/security/357310/security-researcher-hacks-coffee-maker-to-show-iot-devices-vulnerabilities>
+
+## Case 155: Hackers Offered A Reporter Millions To Betray The BBC
+
+File: `155-hackers-offered-reporter-millions-betray.mp4`
+
+### Voice-over
+
+A reporter gets a message on his phone. Give us your laptop, and you'll never have to work again. And they'd picked the worst person they could pick. Because writing about hackers is his job.
+
+This is Hacked: Small Business Edition. Case one hundred and fifty-five.
+
+It's July, 2025. He works for the BBC in London. And somebody writes to him on Signal. Out of nowhere. They say they're from a ransomware gang called Medusa. And the deal's really simple. You let us in, with your laptop. We lock up the BBC. And you get 15 percent of the ransom. So he goes to his bosses. And they say, okay, play along. Let's see how they work. And they get faster and faster. Now it's 25 percent. And about fifty-five thousand dollars up front. Just so he can see they mean it.
+
+And then he takes a little too long to answer. And they get nervous. So what do they do now? Do they give up? Or do they attack his phone? What do you think?
+
+His phone. It starts buzzing, and it doesn't stop. Is this you logging in? Is this you? Is this you? Uber got hacked just like that. Because somebody pressed yes, so it would finally stop. He didn't press it. He called the security team, and to be safe, they cut him off from everything. And the hackers? They said sorry. And the offer's still open.
+
+So remember this one thing. If your phone keeps asking, is this you, and it isn't you, never press yes. Press no, and change your password. And be honest. A few million, and nobody finds out. What would you have done?
+
+Next time, Burger King tells the whole world, we got sold to McDonald's. Follow for Case one hundred and fifty-six.
+
+### Sources
+
+Named in the video: BBC via BleepingComputer, TechRadar and Dataconomy, September 2025
+
+- <https://www.bleepingcomputer.com/news/security/ransomware-gang-sought-bbc-reporters-help-in-hacking-media-giant/>
+- <https://www.techradar.com/pro/security/cybercriminals-tried-to-bribe-a-bbc-journalist-to-hack-into-one-of-the-worlds-biggest-news-websites-heres-what-happened-next>
+- <https://www.myjoyonline.com/youll-never-need-to-work-again-criminals-offer-reporter-money-to-hack-bbc>
+
+## Case 156: Burger King Said It Was Sold To McDonald's
+
+File: `156-burger-king-said-sold-mcdonalds.mp4`
+
+### Voice-over
+
+Burger King writes to the whole world, we just got sold to McDonald's. And the logo's already changed.
+
+It's February, 2013, around lunchtime. Somebody's taken over the Twitter account of Burger King. McDonald's writes, hey, that wasn't us. The account's gone for hours. So was that a big disaster? Or kind of a great day? Take a guess.
+
+In about one hour, they got 30,000 new followers. In the evening they had their account back, and they wrote, interesting day. We hope you all stay. And the next day, it happened again. To Jeep. So if five people share one password, nobody's really watching it. Whopper or Big Mac, what's your team?
+
+Follow for Case one hundred and fifty-seven.
+
+### Sources
+
+Named in the video: NPR, NBC News and Associated Press, February 2013
+
+- <https://www.npr.org/2013/02/19/172380039/hackers-disrupt-burger-kings-twitter-account>
+- <https://www.nbcnews.com/tech/tech-news/burger-king-sold-mcdonalds-no-hacked-twitter-account-says-so-flna1c8417250>
+
+## Case 157: The Bank Sent Him A Free Phone. It Was A Trap.
+
+File: `157-bank-sent-him-free-phone.mp4`
+
+### Voice-over
+
+Your bank sends you a brand-new phone. For free. Would you use it?
+
+Bengaluru, India, late 2024. A man gets a call on WhatsApp. You've got a new credit card. And we're sending you a phone. Just put your SIM card in. So why would somebody give away a phone? To say thank you? Or to read his messages? Come on.
+
+His messages. There was already something hidden on that phone. So every code from the bank went to the thieves too. He lost 28 million rupees. That's more than three hundred thousand dollars. And his phone never even warned him. A real bank never sends you a phone. What's the strangest free thing you ever got?
+
+Follow for Case one hundred and fifty-eight.
+
+### Sources
+
+Named in the video: Deccan Herald, Digit and The New Indian Express, January 2025
+
+- <https://www.deccanherald.com/india/karnataka/bengaluru/cyber-frauds-gift-free-phone-cheat-60-year-old-of-rs-2-8-cr-3363130>
+- <https://www.digit.in/news/general/bengaluru-man-scammed-of-rs-2-8-crore-after-receiving-free-smartphone-and-sim-card-heres-what-happened.html>
+
+## Case 158: The Hackers Apologized To A Children's Hospital
+
+File: `158-hackers-apologized-childrens-hospital.mp4`
+
+### Voice-over
+
+There's one hack that was so bad, that even the criminals said, okay. That was too much.
+
+Toronto, December, 2022. A big hospital for children. One week before Christmas, the computers go down. Parents have to wait longer for test results. And after almost two weeks, the gang writes a message. What does it say? We want more money? Or we're sorry? What do you say?
+
+We're sorry. They said one of their partners had broken the rules. They'd kicked him out. And here's the key, for free. How nice, right? Well, it took them almost two weeks. And the hospital said, it never paid. And the same gang kept attacking others. So would you accept that apology?
+
+Follow for Case one hundred and fifty-nine.
+
+### Sources
+
+Named in the video: CTV News, CSO Online and Bitdefender, December 2022
+
+- <https://www.ctvnews.ca/toronto/article/ransomware-group-lockbit-apologizes-saying-partner-was-behind-sickkids-attack/>
+- <https://www.csoonline.com/article/3684429/lockbit-apologizes-for-ransomware-attack-on-hospital-offers-decryptor.html>
+
+## Case 159: He Asked For The Password And They Just Gave It
+
+File: `159-asked-password-just.mp4`
+
+### Voice-over
+
+A man calls the help desk. And he says, I don't have a password. And they say, oh, okay. Let me give you one. And that little phone call may have cost $380 million dollars.
+
+This is Hacked: Small Business Edition. Case one hundred and fifty-nine.
+
+It's August, 2023. You know Clorox, right? The bleach. It's probably under your sink right now. And like a lot of big companies, they pay another company to answer the phone, when somebody forgets a password. And one day somebody calls, and he says, hi, I work here, and my password doesn't work.
+
+Now, he doesn't work there. He's a hacker. So how many questions does he have to answer first? Five questions? Or none at all? What's your guess?
+
+None. At least that's what Clorox says, and it put the phone calls in a lawsuit. Nobody asks for his employee number. Nobody asks for his boss. He just gets a new password. And then he calls again, and he gets more. And soon after that, the factories slow down. They have to take orders by hand. In some stores, the shelves are empty. For weeks. So Clorox wants 380 million dollars from the help desk company. And that company says, security wasn't our job. We were only hired to answer the phone. And a court has to decide who's right.
+
+So what can you do better? If somebody calls and wants a password, hang up. And call back, on the number that you already know. A real colleague won't be mad. So who should pay for this? Clorox, or the help desk?
+
+Next time, somebody prints out the one key that opens a whole bank. Follow for Case one hundred and sixty.
+
+### Sources
+
+Named in the video: Clorox lawsuit via The Register, NBC News and SecurityWeek, July 2025
+
+- <https://www.theregister.com/2025/07/23/lawsuit_clorox_vs_cognizant/>
+- <https://www.nbcnews.com/business/business-news/lawsuit-says-clorox-hackers-got-passwords-simply-asking-rcna220313>
+- <https://www.securityweek.com/clorox-sues-cognizant-for-380-million-over-2023-hack/>
+
+## Case 160: They Printed The Key To A Whole Bank
+
+File: `160-printed-key-whole-bank.mp4`
+
+### Voice-over
+
+Imagine there's one secret code. And it opens twelve million bank cards. And somebody just prints it out.
+
+Pretoria, South Africa, December, 2018. At a bank called Postbank, somebody copies the master key. Thirty-six digits. On normal paper. So who was it? Hackers from another country? Or people who work there? Think about it.
+
+People from the inside. That's what the bank's own reports said. And then there were 25,000 secret payments. And for months, nobody noticed. 3.2 million dollars were gone. But new cards for everybody? That's about fifty-eight million. So that one sheet of paper cost way more than the theft. Do you have a password on paper somewhere? Where is it?
+
+Follow for Case one hundred and sixty-one.
+
+### Sources
+
+Named in the video: Sunday Times South Africa via Finextra and Schneier on Security, June 2020
+
+- <https://www.finextra.com/newsarticle/36059/rogue-postbank-employees-steal-master-encryption-key-make-off-with-32-million>
+- <https://www.schneier.com/blog/archives/2020/06/bank_card_maste.html>
+
+## Case 161: They Put Their Phone Number In A Virus
+
+File: `161-put-phone-number-virus.mp4`
+
+### Voice-over
+
+You've got a virus on your computer. And in the virus, there's a name, an address, and a phone number. Please call us.
+
+It's 1986. Two brothers have a computer store in Lahore, in Pakistan. And they write one of the first viruses ever for the PC. But why? Do they want to steal money? Or do they want to catch people who copy their software? What do you think?
+
+They want the people who copy it. But then it travels. On floppy disks, from hand to hand, all the way to America. And one day, the phone rang. And it rang. And it rang. People from all over the world. Later, the brothers built a big internet company. With the same name as the virus. Brain. What was your first computer?
+
+Follow for Case one hundred and sixty-two.
+
+### Sources
+
+Named in the video: NBC News, Mental Floss and IEEE's ETHW, 1986
+
+- <https://www.nbcnews.com/tech/gadgets/story-worlds-first-free-range-computer-virus-flna915385>
+- <https://www.mentalfloss.com/crime/going-viral-how-two-pakistani-brothers-created-first-pc-virus>
+- <https://ethw.org/Computer_Virus_Infects_PCs>
+
+## Case 162: Hundreds Of Strangers Robbed It Together
+
+File: `162-hundreds-strangers-robbed-together.mp4`
+
+### Voice-over
+
+This is a bank robbery that anybody could do. You didn't have to be a hacker. You only had to copy, and paste.
+
+August, 2022. A company called Nomad moves crypto money from one place to another. And after an update, it makes a crazy mistake. It believes everybody. The first thief takes millions. And hundreds of people are watching. So what do they do? Do they warn the company? Or do they join in? Be honest.
+
+They join in. They copy his payment, they put in their own address, and they press send. 190 million dollars. In less than three hours, it was almost empty. And some of them really gave it back. They said, I only took it to keep it safe. About thirty million came home. Would you believe them?
+
+Follow for Case one hundred and sixty-three.
+
+### Sources
+
+Named in the video: TechCrunch, Gizmodo and Cointelegraph, August 2022
+
+- <https://techcrunch.com/2022/08/02/nomad-chaotic-exploit-crypto/>
+- <https://gizmodo.com/nomad-crypto-hack-tokens-1849360052>
+- <https://cointelegraph.com/news/white-hat-hackers-have-returned-32-6m-worth-of-tokens-to-nomad-bridge>
+
+## Case 163: They Stole 900 Taylor Swift Tickets From The Inside
+
+File: `163-stole-900-taylor-swift-tickets.mp4`
+
+### Voice-over
+
+You paid for the ticket. You've got the dress, you've got the bracelets. And somewhere, somebody clicks once. And your ticket belongs to him. And they did that with more than 900 tickets.
+
+This is Hacked: Small Business Edition. Case one hundred and sixty-three.
+
+It's the summer of 2022. And soon there's one concert that everybody wants. Taylor Swift, the Eras Tour. Some people pay thousands of dollars for a single ticket. And today, a ticket isn't paper anymore. It's a link. You buy it on StubHub, and the link comes in an email. And whoever has the link, has the seat.
+
+And now somebody's catching those links, before they get to the fans. So where are the thieves? In a secret hacker gang? Or at a desk, at a company that helps StubHub? What do you think?
+
+At a desk. In Jamaica, the island, at a company that worked for StubHub. That's what prosecutors in New York say. They found a back door in the system, and they sent the links to friends in New York. And those friends put them right back on StubHub. For a lot more money. All together, they made about $635,000. With Taylor Swift, with Adele, with basketball, with tennis. And it went on for a year. Then StubHub noticed it, and told the investigators. In 2025, two people were charged. Back then, nothing was proven in court yet.
+
+So before your next concert, do this. As soon as you get your ticket, move it into your own app. Don't wait until you're standing in line. Do it today. And tell me, what was the best concert of your life?
+
+Next time, two brothers make twenty-five million dollars. In twelve seconds. Follow for Case one hundred and sixty-four.
+
+### Sources
+
+Named in the video: Queens District Attorney via NPR, Associated Press and CBS News, March 2025
+
+- <https://www.npr.org/2025/03/05/nx-s1-5318561/taylor-swift-cybercrime-eras-tour>
+- <https://www.cbsnews.com/newyork/news/taylor-swift-eras-tour-re-sale-tickets>
+- <https://fortune.com/2025/03/05/cybercrime-gang-stole-resold-hundreds-taylor-swift-tickets-stubhub/>
+
+## Case 164: 12 Seconds. $25 Million. And The Judge Said...
+
+File: `164-12-seconds-25-million-judge.mp4`
+
+### Voice-over
+
+Two brothers make twenty-five million dollars. And it takes them twelve seconds. You need longer than that to tie your shoes.
+
+It's April, 2023. They're both from MIT, one of the best schools in the world. And they find a mistake in how Ethereum, the crypto network, works. And they beat the trading robots of other people. So they end up in court. First, the jury can't agree. And then, in November 2026, the judge decides. Guilty? Or not guilty? You're the judge.
+
+Not guilty. The judge said, the government couldn't prove that they'd lied to anybody. So was it stealing? Or did they just play the game better than the robots? Even the jury couldn't agree. So you tell me.
+
+Follow for Case one hundred and sixty-five.
+
+### Sources
+
+Named in the video: Bloomberg, BleepingComputer and Cointelegraph, November 2026
+
+- <https://news.bgov.com/crypto/mit-brothers-acquitted-in-25-million-crypto-case-avoid-retrial>
+- <https://bleepingcomputer.com/news/security/court-clears-brothers-of-25-million-ethereum-crypto-heist-charges>
+- <https://cointelegraph.com/news/us-judge-acquits-brothers-25m-ethereum-mev-exploit>
+
+## Case 165: He Wrote "I Am A Hacker" And They Laughed
+
+File: `165-wrote-i-am-hacker-laughed.mp4`
+
+### Voice-over
+
+A hacker breaks into Uber. And he writes to everybody in the company chat, hi, I'm a hacker, and you've been hacked.
+
+September, 2022. He says he's only eighteen. And he already has the keys to almost everything. And what do the people at Uber do? Do they panic? Or do they send funny emojis? What do you think?
+
+Emojis. A lot of them thought it was a joke. Until the email came, please stop using the chat. Now. And how did he get in? He annoyed somebody. He sent him login requests, again and again. Until he finally pressed yes. So never press yes, just to make it stop. Has your phone ever asked you that?
+
+Follow for Case one hundred and sixty-six.
+
+### Sources
+
+Named in the video: Uber, Gizmodo and The Washington Post, September 2022
+
+- <https://gizmodo.com/uber-google-aws-hackerone-security-breach-teen-hacker-1849543995>
+- <https://jpost.com/business-and-innovation/all-news/article-717421>
+- <https://mobilesyrup.com/2022/09/16/uber-employees-didnt-believe-a-teen-hacked-its-internal-system/>
