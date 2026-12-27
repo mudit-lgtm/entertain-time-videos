@@ -5352,3 +5352,138 @@ Named in the video: Deccan Herald, Free Press Journal and NewsX, January 2025
 - <https://www.deccanherald.com/india/madhya-pradesh/qr-code-scam-fraudsters-swap-scanners-overnight-with-fake-ones-in-mps-khajuraho-3352633>
 - <https://www.freepressjournal.in/bhopal/fraudsters-replace-qr-codes-of-dozens-shopkeepers-to-redirect-payment-in-their-bank-accounts-in-mps-khajuraho>
 - <https://www.newsx.com/india/madhya-pradesh-fraudsters-swap-upi-qr-codes-at-shops-to-cheat-customers/>
+
+## Case 198: A Free AI Tool Opened Disney's Secret Chats
+
+File: `198-free-ai-tool-opened-disneys.mp4`
+
+### Voice-over
+
+You download a free AI tool, for funny pictures. At home, on your own computer. And that summer, everybody's reading your company's secrets.
+
+California, 2024. He works at Disney. And that free tool had a second program inside. It read his passwords. All of them. A group says, it was us, we're Russian hackers. And who was it really? Russian hackers? Or a guy from California? Guess.
+
+A guy from California. Twenty-five years old. He took more than one terabyte of Disney's chats. And he agreed to plead guilty. After that, Disney moved to a different chat app. So keep your work passwords away from your home computer. How many free tools did you download this year?
+
+Follow for Case one hundred and ninety-nine.
+
+### Sources
+
+Named in the video: US Department of Justice, The Register and 404 Media, May 2025
+
+- <https://www.justice.gov/usao-cdca/pr/santa-clarita-man-agrees-plead-guilty-hacking-disney-employees-computer-downloading>
+- <https://www.theregister.com/2025/05/02/disney_slack_hacker_revealed_to/>
+
+## Case 199: You Paid For A Sandwich. They Took Your Card.
+
+File: `199-paid-sandwich-took-card.mp4`
+
+### Voice-over
+
+You buy a sandwich. You pay with your card. And in Romania, somebody says, thank you.
+
+America, about fifteen years ago. More than a hundred and fifty Subway restaurants have a little program on the cash register. So that somebody can fix it from far away. And the hackers came in the same way. With a genius virus? Or with easy passwords? You know it by now.
+
+Easy passwords. They just guessed them. And then they read along, every time somebody paid. 146,000 cards. More than ten million dollars in damage. They were caught, and went to prison. So if you can, tap your card or your phone, don't swipe it. And what's your order at Subway?
+
+Follow for Case two hundred.
+
+### Sources
+
+Named in the video: US Department of Justice, Computerworld and The Register, 2011 to 2013
+
+- <https://www.justice.gov/opa/pr/two-romanian-nationals-sentenced-prison-scheme-steal-payment-card-data>
+- <https://www.theregister.com/2011/12/09/point_of_sale_hackers_charged/>
+- <https://www.finextra.com/newsarticle/24082>
+
+## Case 200: The FBI Faked A Lovers' Fight To Catch Him
+
+File: `200-fbi-faked-lovers-fight-catch.mp4`
+
+### Voice-over
+
+A couple's fighting. In a library, really loud. Everybody turns around. And a young man with a laptop turns around, too. And that was the biggest mistake of his life. Because they weren't a couple. They were FBI agents.
+
+This is Hacked: Small Business Edition. Case two hundred.
+
+It's October, 2013, in San Francisco. For years, they've been looking for the boss of a secret website, the Silk Road. It's like an online store, but for illegal things. And nobody knows his real name. Only his nickname. Dread Pirate Roberts. And then they found a tiny mistake. Years before, he'd asked for help in a forum. With his real email address. And his real name was in it.
+
+So they follow him to the library. And now they have one big problem. His laptop. What are they so afraid of? That he throws it out of the window? Or that he closes it? Think about it.
+
+That he closes it. Because then it locks, and all the proof is gone. So they need it open, and they need him to look away. For just a second. So the two of them start to fight. He turns around, and somebody grabs the laptop. And on the screen, he's logged in as the boss. He got life in prison. And then, in 2025, the president pardoned him. And people are still arguing about that today.
+
+So what can you learn from that? Well, two things. One. When you get up, lock your screen. Every single time. And two. The internet doesn't forget. What you wrote ten years ago is still there. So what's the oldest thing about you, that's still online?
+
+Next time, the FBI will pay you three million dollars. For one man. Follow for Case two hundred and one.
+
+### Sources
+
+Named in the video: Business Insider, KQED and Time, 2013 to 2025
+
+- <https://kqed.org/news/12023762/2013-sf-sting-captured-ross-ulbricht-silk-road-operator-pardoned-by-trump>
+- <https://time.com/3673321>
+- <https://npr.org/2025/01/21/nx-s1-5270051/trump-pardons-dark-web-marketplace-creator-ross-ulbricht>
+
+## Case 201: The FBI Will Pay $3 Million For This Man
+
+File: `201-fbi-will-pay-3-million.mp4`
+
+### Voice-over
+
+You want to earn three million dollars? The FBI will pay you that. You only have to help them find one man.
+
+His group put a program on a million computers. And it waited. Until you opened your bank's website. Then it read along, and it emptied your account. The FBI says he ran it all. So how much did they take? One million dollars? Or a hundred million? What do you think?
+
+More than a hundred million. And one of his nicknames was, I'm not kidding, lucky one two three four five. He's probably in Russia. And in all these years, nobody ever caught him. So never do your banking on an old computer without updates. And what would you do with three million?
+
+Follow for Case two hundred and two.
+
+### Sources
+
+Named in the video: FBI, US Department of Justice and CBS News, February 2015
+
+- <https://www.justice.gov/opa/pr/reward-announced-cyber-fugitive>
+- <https://www.fbi.gov/wanted/cyber/evgeniy-mikhailovich-bogachev>
+
+## Case 202: Runners All Over The World Had Proof Of Nothing
+
+File: `202-runners-all-over-world-had.mp4`
+
+### Voice-over
+
+You ran ten miles. You're so proud. And your watch says, sorry. That didn't happen.
+
+It's July, 2020. Garmin, the company with the sports watches, is offline. No runs, no maps, no heart rate. All over the world. So who had a problem? Just the runners? Or pilots, too? Guess.
+
+Pilots, too. Some of them get their flight maps from Garmin. And for days, they couldn't update them. After four days, it slowly came back. Hackers had locked the computers. And reporters found signs that somebody had paid. Garmin didn't say. So, important question. If your watch doesn't see it, does the run still count?
+
+Follow for Case two hundred and three.
+
+### Sources
+
+Named in the video: BleepingComputer, TechRadar and Engadget, July 2020
+
+- <https://www.bleepingcomputer.com/news/security/garmin-outage-caused-by-confirmed-wastedlocker-ransomware-attack/>
+- <https://www.engadget.com/garmin-outage-ransomware-attack-120555092.html>
+
+## Case 203: Half An Island Suddenly Couldn't Pay
+
+File: `203-half-island-suddenly-couldnt-pay.mp4`
+
+### Voice-over
+
+You're on a sunny island, you want to pay for your lunch. And your card doesn't work. And the guy behind you, his doesn't either.
+
+Malta, February, 2019. The biggest bank in the country sees strange payments. Thirteen million euros, to four different countries. So what do they do? Wait and watch? Or shut everything down? Quick, decide!
+
+Everything down. Within about thirty minutes. The cash machines, the cards, the branches, even the website. And that bank does almost half of all the banking on the island. One day later, most of it worked again. And customers didn't lose any money. So always keep a little cash with you. How much is in your wallet right now?
+
+Follow for Case two hundred and four.
+
+### Sources
+
+Named in the video: Reuters, ITPro and WeLiveSecurity, February 2019
+
+- <https://www.itpro.com/security/33010/maltese-banking-giant-took-entire-it-systems-offline-to-prevent-13-million-cyber>
+- <https://www.welivesecurity.com/2019/02/15/maltas-leading-bank-resumes-operations-cyberheist-induced-shutdown/>
+- <https://securityaffairs.com/81087/breaking-news/bank-of-valletta-cyber-attack.html>
