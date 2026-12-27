@@ -1,1 +1,94 @@
-[]
+[
+  {
+    "file": "01-182000-email.mp4",
+    "title": "One Boring Email Stole $182,000 From a Family Business #shorts",
+    "description": "A real invoice email scam from Clark County, Indiana. Someone got into a family business's work email and told a customer the bank details had changed. The customer paid, and $182,201 was gone.\n\nThe fix takes two minutes: when a bill comes with new bank details, call the company on a number you already have.\n\nFollow for the next case.\n\nSources: https://www.justice.gov/usao-sdin/pr/fraudster-sentenced-federal-prison-182k-email-compromise-scheme-targeting-family-owned\n\nFor awareness and education only. Photo credits are shown on screen.\n\n#shorts #emailscam #smallbusiness",
+    "caption": "A real invoice email scam from Clark County, Indiana. Someone got into a family business's work email and told a customer the bank details had changed. The customer paid, and $182,201 was gone.\n\nThe fix takes two minutes: when a bill comes with new bank details, call the company on a number you already have.\n\nFollow for the next case.\n\nSource: https://www.justice.gov/usao-sdin/pr/fraudster-sentenced-federal-prison-182k-email-compromise-scheme-targeting-family-owned\n\n#shorts #emailscam #smallbusiness",
+    "tags": [
+      "business email compromise",
+      "email scam",
+      "invoice fraud",
+      "invoice scam",
+      "wire fraud",
+      "small business scams",
+      "changed bank details scam",
+      "indiana",
+      "hacked",
+      "true cybercrime",
+      "hacking stories",
+      "cybersecurity"
+    ],
+    "category_id": "27",
+    "language": "en-US",
+    "status": "waiting"
+  },
+  {
+    "file": "02-fridge-guy-opened-target.mp4",
+    "title": "How a Fridge Repair Company Got Target Hacked #shorts",
+    "description": "The 2013 Target data breach started with a small refrigeration contractor in Pennsylvania. Hackers stole its login, got into Target's network and copied about 40 million credit and debit cards around Black Friday.\n\nIf a big client gives you a login, protect it with its own password and a code on your phone.\n\nFollow for the next case.\n\nSources: https://krebsonsecurity.com/2014/02/target-hackers-broke-in-via-hvac-company/\n\nFor awareness and education only. Photo credits are shown on screen.\n\n#shorts #databreach #target",
+    "caption": "The 2013 Target data breach started with a small refrigeration contractor in Pennsylvania. Hackers stole its login, got into Target's network and copied about 40 million credit and debit cards around Black Friday.\n\nIf a big client gives you a login, protect it with its own password and a code on your phone.\n\nFollow for the next case.\n\nSource: https://krebsonsecurity.com/2014/02/target-hackers-broke-in-via-hvac-company/\n\n#shorts #databreach #target",
+    "tags": [
+      "target data breach",
+      "target hack 2013",
+      "target hacked",
+      "credit card breach",
+      "hvac hack",
+      "supply chain attack",
+      "black friday hack",
+      "data breach",
+      "hacked",
+      "true cybercrime",
+      "hacking stories",
+      "cybersecurity"
+    ],
+    "category_id": "27",
+    "language": "en-US",
+    "status": "waiting"
+  },
+  {
+    "file": "03-3-wires-killed-company.mp4",
+    "title": "3 Wire Transfers Shut Down This Company for Good #shorts",
+    "description": "Hackers took remote control of one computer at a California escrow company and wired out about $1.5 million, first to Moscow, then to China. The company reported it. The state gave it three days to replace the money, and nine people lost their jobs.\n\nHave two people approve every wire, and turn on alerts at your bank.\n\nFollow for the next case.\n\nSources: https://krebsonsecurity.com/2013/08/1-5-million-cyberheist-ruins-escrow-firm/\n\nFor awareness and education only. Photo credits are shown on screen.\n\n#shorts #bankfraud #cybercrime",
+    "caption": "Hackers took remote control of one computer at a California escrow company and wired out about $1.5 million, first to Moscow, then to China. The company reported it. The state gave it three days to replace the money, and nine people lost their jobs.\n\nHave two people approve every wire, and turn on alerts at your bank.\n\nFollow for the next case.\n\nSource: https://krebsonsecurity.com/2013/08/1-5-million-cyberheist-ruins-escrow-firm/\n\n#shorts #bankfraud #cybercrime",
+    "tags": [
+      "wire fraud",
+      "bank fraud",
+      "cyberheist",
+      "escrow company hacked",
+      "business bank account hacked",
+      "remote access trojan",
+      "online banking fraud",
+      "california",
+      "hacked",
+      "true cybercrime",
+      "hacking stories",
+      "cybersecurity"
+    ],
+    "category_id": "27",
+    "language": "en-US",
+    "status": "waiting"
+  },
+  {
+    "file": "04-boss-who-was-not-there.mp4",
+    "title": "His Boss Called. It Was an AI Voice. $243,000 Gone #shorts",
+    "description": "In 2019 the head of a British energy company took an urgent call from his German boss and sent $243,000. Experts believe the voice was a deepfake made with artificial intelligence, one of the first scams of its kind.\n\nHang up and call back on the number you already have. Agree on a secret word with your team.\n\nFollow for the next case.\n\nSources: https://www.sophos.com/en-us/blog/scammers-deepfake-ceos-voice-to-talk-underling-into-243000-transfer\n\nFor awareness and education only. Photo credits are shown on screen.\n\n#shorts #aiscam #deepfake",
+    "caption": "In 2019 the head of a British energy company took an urgent call from his German boss and sent $243,000. Experts believe the voice was a deepfake made with artificial intelligence, one of the first scams of its kind.\n\nHang up and call back on the number you already have. Agree on a secret word with your team.\n\nFollow for the next case.\n\nSource: https://www.sophos.com/en-us/blog/scammers-deepfake-ceos-voice-to-talk-underling-into-243000-transfer\n\n#shorts #aiscam #deepfake",
+    "tags": [
+      "ai voice scam",
+      "deepfake voice",
+      "voice cloning scam",
+      "ceo fraud",
+      "deepfake scam",
+      "ai scam call",
+      "fake boss call",
+      "vishing",
+      "hacked",
+      "true cybercrime",
+      "hacking stories",
+      "cybersecurity"
+    ],
+    "category_id": "27",
+    "language": "en-US",
+    "status": "waiting"
+  }
+]
