@@ -3850,3 +3850,242 @@ Named in the video: BleepingComputer via Specops, KrebsOnSecurity, March 2026
 - <https://specopssoft.com/blog/stryker-cyber-attack-what-we-know-remote-wipe/>
 - <https://krebsonsecurity.com/2026/03/iran-backed-hackers-claim-wiper-attack-on-medtech-firm-stryker/>
 - <https://nhimg.org/stryker-microsoft-intune-wiper-attack-wipes-200000-devices>
+
+## Case 132: He Rickrolled 6 Schools At The Same Time
+
+File: `132-rickrolled-6-schools-same-time.mp4`
+
+### Voice-over
+
+Every screen in six schools turns on at the same second. The TVs, the projectors, even the lunch menu.
+
+It's 2021, in Illinois. A student has quietly got into the whole TV system of his school district. Eleven thousand students are about to see it. So what does he show them? His grades? Or a music video? Guess.
+
+Never Gonna Give You Up. By Rick Astley. Everywhere, perfectly in sync. And then he sends the school a report, with every hole he found. And the school? They said thank you. Please don't try it, though. Most schools would call the police.
+
+Follow for Case one hundred and thirty-three.
+
+### Sources
+
+Named in the video: The Next Web and Malwarebytes, October 2021
+
+- <https://thenextweb.com/news/how-i-hacked-high-school-rick-astley-rickrolling-syndication>
+- <https://www.malwarebytes.com/blog/news/2021/10/high-school-student-rickrolls-entire-school-district-and-gets-praised>
+
+## Case 133: One Click Cost Them $1.5 Billion
+
+File: `133-click-cost-15-billion.mp4`
+
+### Voice-over
+
+The bosses click on okay. And $1.5 billion dollars are gone.
+
+February, 2025. A crypto exchange called Bybit wants to move some money. Just a normal day. The money is in a super safe wallet, and nobody can move it alone. So how do hackers get it out? Do they steal the keys? Or do they fake the screen? What do you think?
+
+The screen! They'd got into the tool that the bosses use to approve a payment. So everything looked right. And they approved it themselves. The FBI says it was North Korea. North Korea says it wasn't. So with big money, always check it on a second device.
+
+Follow for Case one hundred and thirty-four.
+
+### Sources
+
+Named in the video: Wikipedia and FBI attribution, February 2025
+
+- <https://en.wikipedia.org/wiki/Bybit>
+- <https://en.wikipedia.org/wiki/Lazarus_Group>
+- <https://en.wikipedia.org/wiki/ZachXBT>
+- <https://en.wikipedia.org/wiki/2026_Binance_hack>
+
+## Case 134: The McDonald's Robot's Password Was 123456
+
+File: `134-mcdonalds-robots-password-123456.mp4`
+
+### Voice-over
+
+You want a job at McDonald's. So first, you have to talk to a robot. Her name is Olivia.
+
+In the summer of 2025, two security researchers get curious. They find a little login page, for the people behind Olivia. How long until they're in? Months? Or two tries? Go.
+
+Two tries. One, two, three, four, five, six. That was the username, and that was the password. And from there, they could get to up to 64 million job applications. Names, emails, phone numbers. They reported it, and it got fixed. But go and look at your own passwords. Is there a one, two, three in it?
+
+Follow for Case one hundred and thirty-five.
+
+### Sources
+
+Named in the video: BleepingComputer, Wired via Yahoo and PC Gamer, July 2025
+
+- <https://www.bleepingcomputer.com/news/security/123456-password-exposed-chats-for-64-million-mcdonalds-job-applications/>
+- <https://www.pcgamer.com/software/ai/mcdonalds-serves-up-super-size-ai-botch-with-a-mchire-platform-that-allowed-admin-access-to-64-million-candidate-chats-with-the-username-and-password-123456>
+- <https://www.yahoo.com/news/hackers-used-simple-password-access-020141561.html>
+
+## Case 135: He Threw $750 Million In The Trash
+
+File: `135-threw-750-million-trash.mp4`
+
+### Voice-over
+
+Somewhere in a mountain of trash, there's a hard drive. And it could be worth seven hundred and fifty million dollars.
+
+A man in Wales says he made eight thousand Bitcoin, back in 2009, when they were worth nothing. The key is on an old hard drive. Then somebody cleans up the house. And the drive ends up in the trash. He wants to dig. He even offers the city a share. Does the city let him? What would you do?
+
+No. For more than ten years. And in 2025, a judge says no, too. So if something's important, never keep it in only one place. Did you ever throw away something you still think about?
+
+Follow for Case one hundred and thirty-six.
+
+### Sources
+
+Named in the video: Fortune, ITV News and Hausfeld, January 2025
+
+- <https://fortune.com/2025/01/10/uk-bitcoin-hard-drive-landfill-ruling>
+- <https://www.itv.com/news/wales/2025-01-09/bitcoin-miners-bid-to-recover-600m-hard-drive-thrown-out>
+- <https://www.hausfeld.com/what-we-think/perspectives-blogs/waste-not-want-not-high-court-rejects-600-million-crypto-landfill-recovery-claim>
+
+## Case 136: Spies Hacked The Hackers' Own Camera
+
+File: `136-spies-hacked-hackers-own-camera.mp4`
+
+### Voice-over
+
+In Moscow, the hackers walk into their office every morning. And they have no idea that somebody's watching them.
+
+Dutch media told this story. In the summer of 2014, Dutch spies get into the network of a famous Russian hacker group. And in there, they find something wonderful. What is it? Their passwords? Or the camera in their hallway? Take a guess.
+
+The camera! So now the spies can see who comes in and who goes out. They can put a face on every hacker. And when that group went after the American State Department, the Dutch could warn them. Live. So if even hackers forget their camera, when did you last change the password on yours?
+
+Follow for Case one hundred and thirty-seven.
+
+### Sources
+
+Named in the video: De Volkskrant via Engadget and ASPI, 2018
+
+- <https://www.engadget.com/2018-01-26-dutch-intelligence-election-hacks.html>
+- <https://www.aspistrategist.org.au/rare-insight-cyber-espionage-dutch-intelligence-two-russian-bears/>
+- <https://securityaffairs.com/68241/intelligence/aivd-hacked-cozy-bear.html>
+
+## Case 137: The Boss Died With The Only Password
+
+File: `137-boss-died-only-password.mp4`
+
+### Voice-over
+
+A man dies on a trip to India. And he's the only one who knows the password. To the money of a hundred and fifteen thousand people.
+
+It's December, 2018. He's the founder of a big Canadian crypto exchange, Quadriga. And up to two hundred and fifty million Canadian dollars are locked away. So experts look for those secret wallets. What do they find in them? All the money? Or nothing? Hm?
+
+Nothing. The wallets were empty. And later, the regulator said it plainly. It had been a fraud, for years. He'd been trading with numbers he made up. In the first payout, people got thirteen cents for every dollar. So who else has the key to your money?
+
+Follow for Case one hundred and thirty-eight.
+
+### Sources
+
+Named in the video: Ontario Securities Commission findings via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Quadriga_Fintech_Solutions>
+
+## Case 138: He Stole Her Fingerprint From A Photo
+
+File: `138-stole-fingerprint-photo.mp4`
+
+### Voice-over
+
+Somebody can steal your fingerprint without ever touching you. All he needs is a photo.
+
+Germany, 2014. The defense minister gives a press conference. And a hacker's looking at the photos. How close was the camera? About six feet away? Or was it touching her hand? What do you think?
+
+Six feet. From a few normal photos, he says he rebuilt her thumbprint. And he showed it on a stage in Hamburg. And that same guy had already tricked the fingerprint lock of the iPhone, a year before. You can change a password. But you can't change your thumb. So for the really important stuff, use both.
+
+Follow for Case one hundred and thirty-nine.
+
+### Sources
+
+Named in the video: The Register, CNN and VentureBeat, December 2014
+
+- <https://www.theregister.com/2014/12/29/german_minister_fingered_as_hackers_steal_her_thumbprint_from_a_photo/>
+- <https://money.cnn.com/2014/12/30/technology/security/fingerprint-hack/>
+- <https://venturebeat.com/security/chaos-computer-club-claims-it-can-reproduce-fingerprints-from-peoples-public-photos>
+
+## Case 139: They Killed 9,000 Computers To Hide One Theft
+
+File: `139-killed-9000-computers-hide-theft.mp4`
+
+### Voice-over
+
+One morning at a bank, nine thousand computers don't start anymore. And that isn't even the real attack.
+
+It's May, 2018, at the Bank of Chile. Everybody's running around, everybody's trying to save the computers. So why would a thief make so much noise? Was it a mistake? Or a trick? Think about it.
+
+A trick! While everybody was looking at the black screens, four fake payments went out in the background. Ten million dollars. Most of it to Hong Kong. The bank says no customer lost anything. So when something's really loud, look at what's happening quietly behind you. Would you have noticed it?
+
+Follow for Case one hundred and forty.
+
+### Sources
+
+Named in the video: Threatpost, Insurance Journal and Bitdefender, June 2018
+
+- <https://threatpost.com/banco-de-chile-wiper-attack-just-a-cover-for-10m-swift-heist/132796/>
+- <https://www.insurancejournal.com/news/international/2018/06/12/491843.htm>
+- <https://www.scworld.com/news/wiper-attack-at-chilean-bank-provided-cover-for-10m-swift-heist>
+
+## Case 140: A 15 Year Old Turned Off Yahoo, eBay And CNN
+
+File: `140-15-year-old-turned-off.mp4`
+
+### Voice-over
+
+Yahoo. eBay. Amazon. CNN. One after the other, they all go down. And the whole world is looking for the hackers.
+
+It's February, 2000. Yahoo is the biggest search engine in the world. And the stock market gets really nervous. So who's behind it? A secret army? Or a school kid? You know it.
+
+A kid from Canada. He was fifteen. Online, he called himself Mafiaboy. He didn't even break in. He made lots of computers knock on the same door at the same time, until the door fell over. And today, he helps companies protect themselves. What were you doing when you were fifteen?
+
+Follow for Case one hundred and forty-one.
+
+### Sources
+
+Named in the video: NPR, 2000 and 2015
+
+- <https://www.npr.org/sections/alltechconsidered/2015/02/07/384567322/meet-mafiaboy-the-bratty-kid-who-took-down-the-internet>
+- <https://www.npr.org/2000/04/20/1073155/15-year-old-arrested-for-computer-hacking>
+
+## Case 141: A 15 Year Old Stole $24 Million With A SIM Card
+
+File: `141-15-year-old-stole-24.mp4`
+
+### Voice-over
+
+Your phone suddenly has no signal. You think, okay, bad network. But right now, somebody else is getting your messages.
+
+January, 2018. A crypto investor in America loses almost 24 million dollars like that. How did they do it? Did they hack his phone? Or did they move his number? Which one?
+
+They moved his number, to another SIM card. And then all the codes went to them. The one who led it was fifteen. Later, he agreed to pay 22 million back. So call your phone company, and ask for a PIN on your number. And use an app for your codes, not a text message.
+
+Follow for Case one hundred and forty-two.
+
+### Sources
+
+Named in the video: CoinDesk, Courthouse News and Rolling Stone
+
+- <https://www.coindesk.com/business/2022/10/14/crypto-hacker-agrees-to-pay-22m-in-att-sim-swap-case>
+- <https://www.courthousenews.com/ninth-circuit-allows-crypto-investor-to-pursue-claim-against-att-over-24-million-hack/>
+- <https://www.rollingstone.com/culture/culture-features/crypto-heist-teenage-hacker-ellis-pinsky-1367400/>
+
+## Case 142: This Road Sign Warned Drivers About Zombies
+
+File: `142-road-sign-warned-drivers-about.mp4`
+
+### Voice-over
+
+You're driving to work, you're half asleep, and the road sign says, zombies ahead. Run.
+
+Austin, Texas, January, 2009. Somebody broke the lock on a big construction sign, right next to the university. And there's a little keyboard inside. And the password? Super secret? Or the same one it came with? Three seconds.
+
+On a lot of those signs, it's still the same one from the factory. People had even written about it on the internet. It's funny, until somebody needs the real warning. The officials said, people could crash. But come on, be honest. What would you write on it?
+
+Follow for Case one hundred and forty-three.
+
+### Sources
+
+Named in the video: Fox News, Computerworld and OregonLive, 2009
+
+- <https://foxnews.com/story/hackers-crack-into-texas-road-sign-warn-of-zombies-ahead>
+- <https://www.computerworld.com/article/1502317/default-passwords-on-road-signs-in-austin.html>
+- <https://www.oregonlive.com/commuting/2009/02/your_brains_are_safe_but_hacke.html>
