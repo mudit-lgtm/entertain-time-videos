@@ -4869,3 +4869,277 @@ Named in the video: Semafor, TechRadar and Jurist, 2024 and 2025
 - <https://semafor.com/article/11/29/2024/uganda-downplays-hacking-of-its-central-bank>
 - <https://www.techradar.com/pro/security/ugandas-central-bank-robbed-blames-hackers>
 - <https://www.jurist.org/news/?p=272068>
+
+## Case 177: They Beat The Hackers By Pulling The Plug
+
+File: `177-beat-hackers-pulling-plug.mp4`
+
+### Voice-over
+
+The hackers write to the BBC. And they're really angry. Because somebody pulled the plug on them.
+
+Britain, spring 2025. Hackers are in the computers of the supermarket Co-op. They've already taken data, and now they want to lock everything. So what does the Co-op do? Does it pay them? Or does it just turn everything off? Quick!
+
+Off. All of it. The shelves got empty, and it cost a lot of money. But they couldn't lock anything. Marks and Spencer got hit at the same time. And there, it took months. So if your computer does something weird, first thing, turn off the wifi. Would you have dared to do it?
+
+Follow for Case one hundred and seventy-eight.
+
+### Sources
+
+Named in the video: BBC via TechRepublic, GovInfoSecurity and TechCrunch, May 2025
+
+- <https://www.techrepublic.com/article/news-uk-supermarket-co-op-cyber-attack/>
+- <https://www.govinfosecurity.com/fast-reaction-by-co-op-blocked-ransom-fallout-hackers-claim-a-28408>
+- <https://techcrunch.com/2025/07/16/uk-retail-giant-co-op-confirms-hackers-stole-all-6-5-million-customer-records>
+
+## Case 178: Millions Of Indians Couldn't Touch Their Crypto For 15 Months
+
+File: `178-millions-indians-couldnt-touch-crypto.mp4`
+
+### Voice-over
+
+You open the app. You can see your crypto. It's right there. But you can't touch it. Not today, not tomorrow. For fifteen months. And that really happened. To millions of people in India.
+
+This is Hacked: Small Business Edition. Case one hundred and seventy-eight.
+
+It's July, 2024. WazirX is one of the biggest crypto exchanges in India. And they're careful. To move the big money, one person isn't enough. A whole group has to sign. It's like a safe with many keys. Sounds good, right?
+
+And then somebody empties that safe anyway. But how? Did they steal the keys? Or did they change what people see on the screen? What's your guess?
+
+The company says, the screen. Everybody saw a normal payment. And everybody signed. But they were really signing something else. It's like you sign for a package, and it's the papers for your house. 234 million dollars were gone. And several governments later said, that was North Korea. So WazirX stops everything. No withdrawals. It goes to court in Singapore, people vote, the judge says no, they vote again. And in October 2025, it opens again. And people got a part of their money back. Not all of it.
+
+So what do we learn from that? Never keep everything in one place. Not in one app, not in one bank. If one door closes, you need a second one. And be honest. If your bank closed tomorrow, how long could you wait?
+
+Next time, an eighteen-year-old makes computers restart all over the world. And his friends turn him in. Follow for Case one hundred and seventy-nine.
+
+### Sources
+
+Named in the video: Cointelegraph, Decrypt and TechCrunch, 2024 and 2025
+
+- <https://cointelegraph.com/news/wazirx-court-approval-user-repayments-234m-hack>
+- <https://decrypt.co/345632/wazirx-to-resume-trading-and-withdrawals-more-than-a-year-after-234m-hack>
+- <https://techcrunch.com/?p=2846791>
+
+## Case 179: His Own Friends Sold Him For $250,000
+
+File: `179-own-friends-sold-him-250000.mp4`
+
+### Voice-over
+
+Would your friends sell you for two hundred and fifty thousand dollars? His did.
+
+Germany, spring 2004. Computers all over the world restart. And restart. And restart. A bank, the post, even the British coast guard have trouble. It's a worm called Sasser. And who wrote it? A secret service? Or a guy in his room? You know it.
+
+A guy, eighteen years old. Microsoft promised a reward. And people who knew him picked up the phone. He didn't have to go to prison. And then a security company gave him a job. So, would you hire him? And how much would your friends want for you?
+
+Follow for Case one hundred and eighty.
+
+### Sources
+
+Named in the video: Microsoft, The Register and Virus Bulletin, 2004 and 2005
+
+- <https://news.microsoft.com/source/2005/07/08/microsoft-to-pay-reward-to-sasser-worm-informants/>
+- <https://www.theregister.com/2005/07/08/sasser_snitch_reward/>
+- <https://www.virusbulletin.com/blog/2005/07/jaschan-walks-free/>
+
+## Case 180: They Delivered Food That Never Existed
+
+File: `180-delivered-food-never-existed.mp4`
+
+### Voice-over
+
+They got two and a half million dollars for delivering food. And they never delivered any food.
+
+California, in the pandemic. A driver for DoorDash finds a trick. He orders something expensive, from himself. And his fake driver says, delivered. And he gets paid. And what does he do then? Order again? Or turn back time? Think.
+
+He turns it back. With the login of an employee, he sets the order from delivered to, still on the way. And he delivers it again. And again. It took less than five minutes each time. They did it hundreds of times. In 2025, he pleaded guilty. What's the weirdest thing you ever got delivered?
+
+Follow for Case one hundred and eighty-one.
+
+### Sources
+
+Named in the video: US Department of Justice, The Register and Fortune, May 2025
+
+- <https://www.justice.gov/usao-ndca/pr/former-delivery-driver-pleads-guilty-defrauding-san-francisco-food-delivery-company>
+- <https://www.theregister.com/2025/05/15/exdoordash_driver_scam/>
+
+## Case 181: He Named A Virus After A Dancer
+
+File: `181-named-virus-after-dancer.mp4`
+
+### Voice-over
+
+You get an email from a friend. Here's that document you asked for. And you didn't ask for anything. But you open it.
+
+It's March, 1999. And now your computer sends the same email to fifty of your contacts. And theirs do it too. They call the virus Melissa. So what did he name it after? A ship? Or a dancer in Florida? What do you say?
+
+A dancer. In a few days, about a million email accounts were hit. Even big companies had to turn off their email. They caught him in one week. And then, for a long time, he helped the FBI catch others. So if an email says, you asked for this, stop for one second. Did you? Who was the last person who sent you something weird?
+
+Follow for Case one hundred and eighty-two.
+
+### Sources
+
+Named in the video: FBI, US Department of Justice and The Register
+
+- <https://www.fbi.gov/history/famous-cases/melissa-virus>
+- <https://www.justice.gov/archive/criminal/cybercrime/press-releases/2002/melissaSent.htm>
+- <https://www.theregister.com/2009/03/26/melissa_virus_anniversary/>
+
+## Case 182: India's Most Famous Hospital Went Back To Paper
+
+File: `182-indias-most-famous-hospital-went.mp4`
+
+### Voice-over
+
+Thousands of patients are waiting outside. And all the computers in the hospital are dead.
+
+Delhi, November, 2022. It's AIIMS, one of the most famous hospitals in India. The servers are locked. No appointments, no test results. So what do they do? Send everybody home? Or take out pen and paper? What do you think?
+
+Pen and paper. For about two weeks, they wrote everything by hand. The government said, five servers were hit. And that the network was badly organized. So take a photo of your important test results, and your medicine list. Then you always have them. When did you last write a whole page by hand?
+
+Follow for Case one hundred and eighty-three.
+
+### Sources
+
+Named in the video: Government of India, The News Minute and Al Jazeera, December 2022
+
+- <https://www.thenewsminute.com/article/five-aiims-servers-were-affected-13-tb-data-encrypted-cyber-attack-mos-it-171032>
+- <https://www.aljazeera.com/economy/2022/12/7/cyberattack-on-top-indian-hospital-highlights-security-risk>
+
+## Case 183: He Asked Google If The FBI Was After Him
+
+File: `183-asked-google-if-fbi-after.mp4`
+
+### Voice-over
+
+A man sits at his laptop, and he asks the internet, how do I know if the FBI is investigating me? Well. If you have to ask. Because before that, he'd helped to move the price of Bitcoin. With one single post.
+
+This is Hacked: Small Business Edition. Case one hundred and eighty-three.
+
+It's January, 2024. The whole crypto world is waiting for one answer. From the SEC, the agency that watches Wall Street. Will they allow a new kind of Bitcoin fund? Yes or no? And then it's on their account. Yes! The price jumps, more than a thousand dollars.
+
+There's just one problem. The SEC hasn't posted anything. So how did they get into the account? With a super computer? Or in a phone store? What's your guess?
+
+In a phone store. He printed himself a fake ID, with a little printer. He went in, and he said, my phone's broken, I need a new SIM card. And he told them, he works for the FBI. And they gave it to him. And now the phone number belonged to him, and the code for the account came to him. He took a picture, he sent it to the others, and then he returned the phone. For cash. And the price of Bitcoin? It fell again, more than two thousand dollars. He got fourteen months. And in his laptop, they found all those questions.
+
+So what can you do? If you can, get your codes in an app. Not as a text message. Because a phone number can move. An app on your phone can't. And you don't have to tell me. But what's the weirdest thing you ever searched for?
+
+Next time, a gang hacks a giant. And then it complains, that the giant hacked back. Follow for Case one hundred and eighty-four.
+
+### Sources
+
+Named in the video: US Department of Justice, The Register and CNBC, May 2025
+
+- <https://www.justice.gov/opa/pr/alabama-man-sentenced-14-months-connection-securities-and-exchange-commission-x-hack-spiked>
+- <https://www.theregister.com/2025/05/19/sim_swapper_sec_x_account/>
+- <https://www.nbcnewyork.com/news/business/money-report/alabama-man-sentenced-to-14-months-in-prison-for-role-in-sec-bitcoin-announcement-hack/6268026/>
+
+## Case 184: The Hackers Complained That They Got Hacked
+
+File: `184-hackers-complained-hacked.mp4`
+
+### Voice-over
+
+Thieves break into your house. And then they call the police, because you took your things back.
+
+February, 2022. A gang called Lapsus takes a huge pile of data from Nvidia. The company with the famous graphics cards. And what do they want? Just money? Or do they want better cards for gamers and miners? Guess.
+
+Better cards. Take off the limit, they said, or we'll put everything online. And then the gang writes, Nvidia hacked us back, and locked our computer. Nvidia never confirmed that. And the gang said, ha, we have a copy. So would you hack back? In many countries, that's not even allowed.
+
+Follow for Case one hundred and eighty-five.
+
+### Sources
+
+Named in the video: TechTarget, Tom's Hardware and The Daily Swig, 2022
+
+- <https://techtarget.com/searchsecurity/news/252514044/Nvidia-confirms-breach-proprietary-data-leaked-online>
+- <https://www.tomshardware.com/news/nvidia-hackers-threaten-to-release-lhr-performance-limiter>
+- <https://portswigger.net/daily-swig/nvidia-hackers-allegedly-attempting-to-blackmail-company-into-open-sourcing-gpu-drivers>
+
+## Case 185: $530 Million Was In The Wrong Wallet
+
+File: `185-530-million-wrong-wallet.mp4`
+
+### Voice-over
+
+Five hundred and thirty million dollars. And it's in the wrong wallet. Because the right one was too much work.
+
+Tokyo, January, 2018. Coincheck is a big crypto exchange. And one coin isn't in a safe, it's on a computer that's always online. At night, somebody takes all of it. And when do they notice? After a few minutes? Or after more than eight hours? What do you think?
+
+After more than eight hours. Around lunchtime. But then they did something that almost nobody does. They paid people back. About two hundred and sixty thousand customers. Out of their own pocket. So is the easy place really the safe place? Where do you keep your emergency money?
+
+Follow for Case one hundred and eighty-six.
+
+### Sources
+
+Named in the video: Fortune, UPI and SecurityWeek, 2018
+
+- <https://fortune.com/2018/01/29/coincheck-japan-nem-hack/>
+- <https://www.upi.com/Japans-Coincheck-to-reimburse-535M-lost-in-cryptocurrency-hacking/2451517076787/>
+- <https://www.securityweek.com/hacked-japan-crypto-exchange-refunds-customers/>
+
+## Case 186: The Camera Said Missiles Were Coming
+
+File: `186-camera-said-missiles-were-coming.mp4`
+
+### Voice-over
+
+It's a lazy Sunday at home. And a loud voice says, missiles are coming. You have three hours.
+
+California, January, 2019. A family's in the living room. Their son crawls under the rug, he's so scared. But on TV, everything's normal. So where's the voice coming from? From the radio? Or from their own security camera? What do you think?
+
+The camera. Somebody had logged in, and he talked through it. There were no missiles. Google said, that wasn't a break-in at the company. It was an old password, that had leaked somewhere else. So give your camera its own password, and turn on the code for logging in. What would you grab, if you only had three hours?
+
+Follow for Case one hundred and eighty-seven.
+
+### Sources
+
+Named in the video: Mercury News via Sophos, CBS News and ABC7, January 2019
+
+- <https://news.sophos.com/en-us/2019/01/23/hijacked-nest-cam-broadcasts-bogus-warning-about-incoming-missiles/>
+- <https://www.cbsnews.com/sanfrancisco/news/nest-security-camera-false-alarm-orinda-family-nuclear-attack/>
+- <https://abc7news.com/orinda-nest-east-bay-times-camera-hacked/5102165>
+
+## Case 187: They Turned Back Time To Undo A Robbery
+
+File: `187-turned-back-time-undo-robbery.mp4`
+
+### Voice-over
+
+What if you could rewind a robbery? Like a video. They really did that.
+
+June, 2016. Thousands of people put money in one pot, on the Ethereum network. More than a hundred million dollars. And somebody finds a mistake in the code. He asks for his money back, again and again, before the machine can count. About fifty million are gone. So what now? Let it go? Or change history? What would you do?
+
+They voted, and they decided to change it. As if the theft had never happened. But some people said, no. You can't just do that. And that's why there are two Ethereums today. So was that fair? Would you have pressed rewind?
+
+Follow for Case one hundred and eighty-eight.
+
+### Sources
+
+Named in the video: Ethereum.org, The Block and Gemini, 2016
+
+- <https://ethereum.org/videos/dao-hack-ethereum-classic/>
+- <https://www.theblock.co/post/300733/heres-how-the-dao-attack-reshaped-ethereums-governance>
+- <https://www.gemini.com/en-SG/cryptopedia/the-dao-hack-makerdao>
+
+## Case 188: The Company That Sold Hacking Got Hacked
+
+File: `188-company-sold-hacking-hacked.mp4`
+
+### Voice-over
+
+This company sold hacking tools to governments. And then guess what happened to them.
+
+Milan, Italy, July, 2015. It's called Hacking Team. And one night, a stranger's writing on their own Twitter account. He's even changed the name. Hacked Team. And he puts their secrets online. How much? Four gigabytes? Or four hundred? Take a guess.
+
+Four hundred. Emails, bills, customers, everything. And the best part? Some of the experts had passwords like, password. Just with a four instead of the A. So a number in the middle doesn't fool anybody. Is yours like that too? Don't write it in the comments!
+
+Follow for Case one hundred and eighty-nine.
+
+### Sources
+
+Named in the video: Computerworld, PCWorld and Schneier on Security, July 2015
+
+- <https://www.computerworld.com/article/1620243/hacking-team-gets-hacked-hard.html>
+- <https://www.pcworld.com/article/2944372/italian-surveillance-software-maker-hacking-team-allegedly-breached.html>
+- <https://www.schneier.com/blog/archives/2015/07/hacking_team_is.html>
