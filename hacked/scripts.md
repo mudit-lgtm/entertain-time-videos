@@ -287,7 +287,7 @@ Named in the video: CSO Online, PCWorld, Dark Reading, June 2014
 
 ## Case 10: They Robbed A Church
 
-File: `10-who-robbed-the-church.mp4`
+File: `10-they-robbed-a-church.mp4`
 
 ### Voice-over
 
@@ -709,7 +709,7 @@ Named in the video: Published accounts of the 2016 Bangladesh Bank heist
 
 ## Case 24: They Hired The Hacker
 
-File: `24-they-hired-a-hacker.mp4`
+File: `24-they-hired-the-hacker.mp4`
 
 ### Voice-over
 
@@ -2952,7 +2952,7 @@ Named in the video: Schneier on Security, Riverfront Times and Wired, 2017
 
 ## Case 100: 100 Hacks. The Same 5 Doors.
 
-File: `100-100-hacks-same-5-mistakes.mp4`
+File: `100-100-hacks-same-5-doors.mp4`
 
 ### Voice-over
 
