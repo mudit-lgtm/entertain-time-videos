@@ -5143,3 +5143,212 @@ Named in the video: Computerworld, PCWorld and Schneier on Security, July 2015
 - <https://www.computerworld.com/article/1620243/hacking-team-gets-hacked-hard.html>
 - <https://www.pcworld.com/article/2944372/italian-surveillance-software-maker-hacking-team-allegedly-breached.html>
 - <https://www.schneier.com/blog/archives/2015/07/hacking_team_is.html>
+
+## Case 189: The Free Money Trick That Ended In Court
+
+File: `189-free-money-trick-ended-court.mp4`
+
+### Voice-over
+
+Free money from the cash machine. All your friends are doing it, and it's all over TikTok. Are you in?
+
+America, August, 2024. People write themselves a check, for money they don't have. They put it in the machine at Chase. And right away, they take out the cash. They call it the infinite money glitch. So what was it really? A secret bonus? Or just fraud? Come on.
+
+Fraud. A fake check. That trick's older than the internet. And the bank knew every single name. It took people to court. One man's supposed to pay back almost 290,000 dollars. So if somebody online shows you free money, ask yourself why he's telling you. Did you see those videos?
+
+Follow for Case one hundred and ninety.
+
+### Sources
+
+Named in the video: NPR, CBS News and NBC News, October 2024
+
+- <https://www.npr.org/2024/10/29/nx-s1-5170331/jpmorgan-chase-infinite-money-glitch-atm-scam>
+- <https://www.cbsnews.com/news/jp-morgan-sues-infinite-money-glitch>
+- <https://fortune.com/2024/10/29/jpmorgan-suing-customers-money-glitch-atms/>
+
+## Case 190: His Giant YouTube Channel Was Gone Overnight
+
+File: `190-giant-youtube-channel-gone-overnight.mp4`
+
+### Voice-over
+
+You've got fifteen million fans on YouTube. You go to sleep. And in the morning, your channel's called Tesla.
+
+It's March, 2023. The channel's called Linus Tech Tips. And now it's showing Elon Musk, and a crypto giveaway. It's a scam. And then YouTube deletes the channel. So how did they get the password? Did they guess it? Or didn't they need one? What do you think?
+
+They didn't need one. Somebody on the team opened a file. It looked like an offer from a sponsor. And it stole the thing in the browser that says, he's already logged in. One day later, he had everything back. So never open a file from a sponsor on the computer with your channel on it. Which channel would you miss the most?
+
+Follow for Case one hundred and ninety-one.
+
+### Sources
+
+Named in the video: Dexerto, Neowin and Carscoops, March 2023
+
+- <https://www.netcraft.com/blog/linustechtips-youtube-channels-hacked-to-promote-cryptoscams>
+- <https://www.digitaltrends.com/computing/linus-tech-tips-offline-after-cryptoscam/>
+- <https://www.techpowerup.com/306329>
+
+## Case 191: The Bank Printer Went Quiet. That Was The Robbery.
+
+File: `191-bank-printer-went-quiet-robbery.mp4`
+
+### Voice-over
+
+At this bank, there's a printer. It prints out the payments to other countries. And one evening, it's quiet. Too quiet.
+
+India, February, 2018. It's City Union Bank. Hackers have turned off the printer. And they send three payments. To Dubai, to Turkey, and to China. Almost two million dollars. When does the bank notice? After a month? Or the next morning? Take a guess.
+
+The next morning. Because every single morning, they check all the payments again. The first payment, five hundred thousand dollars, was stopped right away. And they went after the rest. So sometimes, silence is the alarm. When did you last check your bank statement line by line?
+
+Follow for Case one hundred and ninety-two.
+
+### Sources
+
+Named in the video: City Union Bank statement via Reuters, Finextra and Tripwire, February 2018
+
+- <https://www.finextra.com/newsarticle/31704>
+- <https://www.insurancejournal.com/news/international/2018/02/21/481240.htm>
+- <https://portswigger.net/daily-swig/hackers-steal-2m-from-indias-city-union-bank>
+
+## Case 192: They Were Paid To Break In. Then They Got Arrested.
+
+File: `192-were-paid-break-arrested.mp4`
+
+### Voice-over
+
+Imagine somebody pays you to break into a courthouse. At night. With tools. And you do a really good job. And then you go to jail for it. That happened to two guys in Iowa. They spent almost twenty hours in a cell.
+
+This is Hacked: Small Business Edition. Case one hundred and ninety-two.
+
+It's Iowa, September, 2019. The state wants to know, how safe are our courthouses? So it hires a security company. Try to get in. Try the doors, try the locks. You have our permission. In writing. And shortly after midnight, they're inside. And the alarm goes off. And they don't run away. They wait for the police. Because that's part of the test.
+
+The deputies come, they read the letter, they make a phone call. And everything seems fine. And then the sheriff comes. And what does he do? Does he say thank you? Or does he get angry? What do you think?
+
+He gets angry. This building belongs to the county, he says. The state can't just decide that. And he has them arrested. For burglary. Later, the charges were dropped. But the whole world had seen their faces. So they went to court themselves. And it took years. And in January 2026, just before the trial, the county paid. Six hundred thousand dollars. For a test, that worked perfectly.
+
+So what can you learn from that? If you test something, an alarm, a fire drill, a fake email at work. Tell everybody who could call the police. Before, not after. So who was right? The two guys with the letter? Or the sheriff?
+
+Next time, a man plays eight hands of cards. And he wins thirty-three million dollars. Somebody's watching. Follow for Case one hundred and ninety-three.
+
+### Sources
+
+Named in the video: Ars Technica, SC Media and Reason, January 2026
+
+- <https://arstechnica.com/security/2026/01/county-pays-600000-to-pentesters-it-arrested-for-assessing-courthouse-security/>
+- <https://www.scworld.com/brief/cybersecurity-experts-arrested-during-assessment-settle-for-600000>
+- <https://www.theregister.com/2020/08/05/coalfire_pentest_iowa_black_hat/>
+- <https://www.cnbc.com/2019/11/12/iowa-paid-coalfire-to-pen-test-courthouse-then-arrested-employees.html>
+
+## Case 193: The Casino's Own Cameras Helped Him Win $33 Million
+
+File: `193-casinos-own-cameras-helped-him.mp4`
+
+### Voice-over
+
+8 hands of cards. Thirty-three million dollars. Nobody's that lucky.
+
+Melbourne, Australia, 2013. A very rich guest is playing in a very private room. And the casino has cameras everywhere, to catch cheaters. So how does he know what the others have? Are the cards marked? Or is he using the casino's own cameras? What do you say?
+
+The cameras. Somebody had given access to the wrong person. And he got signals, bet now, don't bet. They threw him out of his villa in the middle of the night. But he'd already flown home. That's what the newspapers wrote. So a camera protects whoever's watching it. Who can see your cameras at home?
+
+Follow for Case one hundred and ninety-four.
+
+### Sources
+
+Named in the video: Herald Sun via The Register, NBC News and iTnews, March 2013
+
+- <https://www.theregister.com/2013/03/15/cctv_hack_casino_poker/>
+- <https://www.itnews.com.au/news/crown-casino-scammed-32-million-after-cctv-breach-336675>
+- <https://www.dawn.com/news/795543>
+
+## Case 194: He Could Order McDonald's For One Cent
+
+File: `194-could-order-mcdonalds-cent.mp4`
+
+### Voice-over
+
+You're hungry. You open the app, and you order everything you want. For one cent. And it's not a coupon.
+
+India, 2024. A security researcher looks at the delivery app of McDonald's. And he sees, the app just believes whatever price you send it. And that wasn't even the best part. What else could you do? Only order cheap burgers? Or also steal somebody else's? Guess.
+
+Somebody else's. He could've sent your order to his own house. While you're watching the little driver on the map. He didn't rob anybody. He told them, and they fixed it. And he got a gift card for two hundred and forty dollars. So was that fair? And what would you order first, for one cent?
+
+Follow for Case one hundred and ninety-five.
+
+### Sources
+
+Named in the video: TechCrunch and Eaton Works, December 2024
+
+- <https://techcrunch.com/2024/12/19/bugs-in-a-major-mcdonalds-india-delivery-system-exposed-sensitive-customer-data>
+- <https://eaton-works.com/2024/12/19/mcdelivery-india-hack/>
+
+## Case 195: He Showed Off His Stolen Millions On Instagram
+
+File: `195-showed-off-stolen-millions-instagram.mp4`
+
+### Voice-over
+
+Private jets, red supercars, a suite in Dubai. More than two million people follow him on Instagram. And they all ask the same thing. How does he make his money? And the FBI was asking the same thing.
+
+This is Hacked: Small Business Edition. Case one hundred and ninety-five.
+
+It's 2020, in Dubai. Online, he calls himself Ray Hushpuppi. He writes that he's in real estate. And every day, there's a new picture. New watch, new car, new shoes. But his real job is other people's emails. His people get into a company's emails, and they wait. And when there's a big payment, they write, hey, we have a new bank account. Please send it here.
+
+So how did they find the man behind the nickname? Did they send a secret agent? Or did his own account help them? What's your guess?
+
+His own account. If you sign up, you leave an email and a phone number. And investigators can ask for that. And there were his own pictures, too. Even one of his birthday cake. In the summer, the police in Dubai come in through the door. And in America he pleads guilty. The government says, he helped to launder tens of millions of dollars. One victim just wanted to build a school. And in 2022, he got more than eleven years.
+
+So here's the rule that costs these people their job. If an email says, we have a new bank account, always call first. And use the number that you already have. Not the one in the email. And be honest, would you have followed him?
+
+Next time, a man called Bowser fights Nintendo. And no, I'm not making that up. Follow for Case one hundred and ninety-six.
+
+### Sources
+
+Named in the video: US Department of Justice, CNN and Al Jazeera, November 2022
+
+- <https://www.justice.gov/usao-cdca/pr/nigerian-man-sentenced-over-11-years-federal-prison-conspiring-launder-tens-millions>
+- <https://www.justice.gov/media/1076306/dl>
+- <https://kvia.com/?p=444919>
+
+## Case 196: A Man Named Bowser Owes Nintendo $10 Million
+
+File: `196-man-named-bowser-owes-nintendo.mp4`
+
+### Voice-over
+
+Nintendo has beaten Bowser. The real one. That's his actual name, Gary Bowser.
+
+In 2020, he's arrested. He worked with a group that sold little chips. With those, you could play copied games on a Nintendo Switch. He went to prison, and he has to pay Nintendo ten million dollars. So how long will he be paying? One year? Or maybe forever? What do you think?
+
+Maybe forever. In prison, he paid twenty-five dollars a month. When he came out, he'd paid a hundred and seventy-five. And now, they can take about a quarter of everything he makes. So is that fair, or is it too much? You decide.
+
+Follow for Case one hundred and ninety-seven.
+
+### Sources
+
+Named in the video: VGC, PC Gamer and Dark Reading, April 2023
+
+- <https://www.videogameschronicle.com/news/switch-hacker-gary-bowser-released-from-jail-will-pay-nintendo-25-30-income-for-the-rest-of-his-life>
+- <https://www.pcgamer.com/bowser-released-from-federal-prison-but-has-to-pay-nintendo-for-the-rest-of-his-working-life>
+
+## Case 197: They Robbed 12 Shops With Stickers
+
+File: `197-robbed-12-shops-stickers.mp4`
+
+### Voice-over
+
+They robbed a whole street of shops. Without a gun. Just with stickers.
+
+Khajuraho, India, January, 2025. In India, everybody pays with a QR code. At the pharmacy, at the food stall, at the gas station. And one morning, the money doesn't arrive. So what happened? Was the bank down? Or did somebody change the codes at night? What do you think?
+
+New codes. Three men had walked down the street at night, and put their own stickers over the real ones. And then a customer noticed. That's not your name. And a security camera had filmed all of it. So always read the name before you pay. It takes one second. Do you do that?
+
+Follow for Case one hundred and ninety-eight.
+
+### Sources
+
+Named in the video: Deccan Herald, Free Press Journal and NewsX, January 2025
+
+- <https://www.deccanherald.com/india/madhya-pradesh/qr-code-scam-fraudsters-swap-scanners-overnight-with-fake-ones-in-mps-khajuraho-3352633>
+- <https://www.freepressjournal.in/bhopal/fraudsters-replace-qr-codes-of-dozens-shopkeepers-to-redirect-payment-in-their-bank-accounts-in-mps-khajuraho>
+- <https://www.newsx.com/india/madhya-pradesh-fraudsters-swap-upi-qr-codes-at-shops-to-cheat-customers/>
