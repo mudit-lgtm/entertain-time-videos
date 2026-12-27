@@ -3708,3 +3708,145 @@ Named in the video: KrebsOnSecurity, Cybernews and Wikipedia, May 2026
 - <https://krebsonsecurity.com/2026/05/canvas-breach-disrupts-schools-colleges-nationwide/>
 - <https://cybernews.com/news/canvas-paid-hackers-finals-week-cyberattack/>
 - <https://en.wikipedia.org/wiki/2026_Canvas_data_breach>
+
+## Case 127: They Had Billions And Bought A Gift Card
+
+File: `127-had-billions-bought-gift-card.mp4`
+
+### Voice-over
+
+There's a couple in New York. He does something with tech. She makes rap videos on the internet. You'd say hi to them in the elevator. And at home, they're hiding billions of dollars in stolen Bitcoin.
+
+This is Hacked, in the news. Case one hundred and twenty-seven.
+
+This one made the news for years, and Netflix made a movie about it. It starts in August, 2016. Somebody breaks into a crypto exchange called Bitfinex. And he takes almost a hundred and twenty thousand Bitcoin. Back then, that's worth about 71 million dollars. And then he does nothing. He waits. And while he's waiting, Bitcoin grows. And grows. Until it's more than four billion.
+
+But there's a problem. Everybody can see that money. The moment you spend it, they'll see you. So what do you buy with it? A super car? Or a gift card for five hundred dollars? Come on, guess.
+
+A gift card! For Walmart! With billions in the bank, they paid for taxi rides, and a PlayStation. And those little cards were clues. Investigators follow them, step by step, until they get to his cloud storage. And in there, there's one file. And in that file are the keys to all of it. Billions of dollars, saved online, like a shopping list. In 2023, both of them pleaded guilty, and he admitted that he was the hacker. In January 2026, he said he was out again. Early.
+
+And the lesson works for honest people, too. Don't keep your passwords in a file in the cloud. Whoever gets that one file gets your whole life. That's what password managers are for. So, be honest. What would you have bought first?
+
+Next time, you show your ID at a bar. The guy at the door scans it. And then it's for sale. Follow for Case one hundred and twenty-eight.
+
+### Sources
+
+Named in the video: US court records via BankInfoSecurity, TIME and The Hacker News
+
+- <https://www.bankinfosecurity.com/couple-charged-in-laundering-bitfinex-heist-to-plead-guilty-a-22622>
+- <https://time.com/6146749/cryptocurrency-laundering-bitfinex-hack/>
+- <https://thehackernews.com/2023/08/nyc-couple-pleads-guilty-to-money.html>
+- <https://quasa.io/media/from-billion-dollar-heist-to-early-freedom-the-bitfinex-hacker-s-surprising-release>
+
+## Case 128: They Scanned Your ID. Then It Was For Sale.
+
+File: `128-scanned-id-sale.mp4`
+
+### Voice-over
+
+Friday night. You're at a bar, the guy at the door wants to see your ID. He puts it on a little scanner. Beep. Have fun. Did you ever ask yourself where that scan goes?
+
+This is Hacked, in the news. Case one hundred and twenty-eight.
+
+So in September, 2026, a reporter gets a tip. There's a page on the dark web, and it works like a search engine. Only, it doesn't find websites. It finds driver's licenses. It says it has 153 million of them. From America and Canada. With the photo.
+
+Now, a number like that could be a lie. Hackers lie all the time. So how does he check it? Who does he look up first? A movie star? Or himself? What would you do?
+
+Himself! He types in his own name. And there he is. His own license. And now he gets really clever. Every scan has a time on it. So he asks people, where were you on that day, at that time? And the trail leads to one company, that checks IDs for other companies. About a week later, that company confirmed it. Licenses were stolen out of its cloud. The hackers say 153 million, the company has counted at least thirteen million. And the FBI is looking into it. And you know who else was in there? The American secretary of defense. So yeah. It can really get anybody.
+
+So what can you do? If you live in the US, freeze your credit. It's free, it takes a few minutes, and then it's really hard for anybody to open a loan with your name. And next time, just ask. Do you have to scan it? Or can you just look at it? Where did they scan yours?
+
+Next time, people buy the safest wallet they can find. They lock it away. And the money disappears anyway. Follow for Case one hundred and twenty-nine.
+
+### Sources
+
+Named in the video: KrebsOnSecurity via SecurityWeek and TechCrunch, September 2026
+
+- <https://techcrunch.com/2026/09/10/id-verification-giant-idscan-confirms-data-breach-with-more-than-150-million-drivers-licenses-stolen/>
+- <https://www.securityweek.com/153-million-driver-license-images-offered-on-dark-web/>
+- <https://this.weekinsecurity.com/idscan-confirms-hackers-stole-millions-of-drivers-licenses-during-data-breach/>
+- <https://nationalcioreview.com/articles-insights/extra-bytes/153-million-drivers-licenses-exposed-in-suspected-idscan-breach/>
+
+## Case 129: The Safest Bitcoin Wallet Was Guessable
+
+File: `129-safest-bitcoin-wallet-guessable.mp4`
+
+### Voice-over
+
+Imagine you do everything right. You buy a special little device for your Bitcoin. You never connect it to the internet. You lock it in a drawer. And one morning, the device is still in the drawer. But the money's gone.
+
+This is Hacked, in the news. Case one hundred and twenty-nine.
+
+It's July 30th, 2026. And in 41 minutes, somebody empties more than a thousand Bitcoin addresses. One after the other. Tick, tick, tick. About seventy million dollars. And everybody who lost money has one thing in common. The same kind of wallet. It's called Coldcard, and a lot of people said it was the safest one there is.
+
+But nobody broke into those houses. Nobody touched those devices. So how did he do it? With a secret virus? Or did he just guess? This one's hard.
+
+He guessed. And that should be impossible. See, when you start a wallet like that, it makes up a secret. It's like rolling dice, but so many dice that nobody could ever guess the number. But in 2021, there was an update. And in that update, there was a small mistake. After that, the device didn't use its good dice anymore. It used really bad ones. And nobody noticed. For five years. Until somebody did, and he didn't tell anyone. By August, it was about 116 million dollars.
+
+And here's the trap in this story. There's an update now. But the update doesn't fix an old key. If your wallet made its secret with the bad dice, you need a new one, and you have to move everything. And for everybody else, it's what grandma always said. Don't put everything in one place. Where do you keep yours? Actually, no. Don't tell me that.
+
+Next time, you press the button at a traffic light. And a billionaire starts talking to you. Follow for Case one hundred and thirty.
+
+### Sources
+
+Named in the video: TRM Labs and The Hacker News, July and August 2026
+
+- <https://www.trmlabs.com/resources/blog/the-largest-hardware-wallet-exploit-of-2026-inside-the-usd-116-million-coldcard-hack>
+- <https://thehackernews.com/2026/08/coldcard-hardware-wallet-flaw-linked-to.html>
+- <https://selfcustodylabs.com/docs/learn/wallets/coldcard-entropy-incident/>
+
+## Case 130: The Traffic Light Talked Like A Billionaire
+
+File: `130-traffic-light-talked-like-billionaire.mp4`
+
+### Voice-over
+
+You're standing at a crosswalk. You press the button. And normally, it says, wait. But today, it's Elon Musk. And he's asking if you want to be his friend.
+
+This is Hacked, in the news. Case one hundred and thirty.
+
+This is April, 2025, in Silicon Valley. And people are pressing the button again and again, because they can't believe it. The videos were all over the internet. You walk to the next corner, and there it's Mark Zuckerberg. Telling you that you can't stop AI anyway. A few days later, in Seattle, it's Jeff Bezos. And of course it's all fake, it's voices made with AI. But how do you get them into a traffic light?
+
+Those buttons can talk, so that blind people know when it's safe to cross. And a worker can change the sound with an app on his phone. He only needs the password. So what's the password, when it comes out of the box? A long secret code? Or one, two, three, four? You already know it, right?
+
+It's one, two, three, four. It's right there in the manual. The company only says that somebody had a valid password. But a lot of experts think that nobody ever changed the old one. And yeah, it's funny. But if you're blind, and you're waiting for that voice so you can cross a street, it isn't funny at all. Who was it? As far as we know, nobody ever got caught.
+
+And now look around your own house. Your router. Your camera. Your baby monitor. They all came out of the box with a password, and a lot of them still have it. Change it today. Before your doorbell starts telling jokes. So, whose voice would you put in there?
+
+Next time, thousands of people wake up. And their phones are empty. All of them. In the same night. Follow for Case one hundred and thirty-one.
+
+### Sources
+
+Named in the video: TechCrunch, The Register and NPR, April 2025
+
+- <https://techcrunch.com/2025/04/14/silicon-valley-crosswalk-buttons-hacked-to-imitate-musk-zuckerberg-voices/>
+- <https://www.theregister.com/2025/04/19/us_crosswalk_button_hacking>
+- <https://www.npr.org/2025/04/22/nx-s1-5368114/pedestrians-hear-ai-generated-messages-from-billionaires-at-hacked-crosswalks>
+
+## Case 131: One Night Wiped 80,000 Phones And Laptops
+
+File: `131-night-wiped-80000-phones-laptops.mp4`
+
+### Voice-over
+
+You wake up, you grab your phone. And it says hello, like it's brand new. Your photos are gone. Your messages are gone. And it's not only you. It's everybody you work with.
+
+This is Hacked, in the news. Case one hundred and thirty-one.
+
+It's March 11th, 2026. The company is called Stryker. They make things for hospitals. Beds, tools for surgery, new knees. And in about three hours, in the middle of the night, almost 80,000 laptops and phones get erased. That's the number from somebody on the inside. In Ireland, more than five thousand people came to work, and they were sent home again.
+
+So what does that? What can erase that many computers in one night? Some monster of a virus? Or a tool that belongs to the company? Think about it.
+
+It was its own tool. And you might have the same one on your phone. Because if you lose your work phone, the company can erase it from far away. That's a good thing. It's one button. And the hackers got the button. They got into an account that's allowed to do everything. And then they said, erase. All of them. And some people had their work email on their private phone. So those got wiped, too. The baby photos, everything. A group that's linked to Iran said, that was us. And it took the company about three weeks until everything was running again.
+
+So let me ask you something. Do you have your work email on your private phone? Then check what your company is allowed to do with it. And back up your photos. Tonight. Not at work, somewhere that's only yours. Which photo would you miss the most?
+
+And the next one? It's probably happening right now, while you're watching this. Follow for Case one hundred and thirty-two.
+
+### Sources
+
+Named in the video: BleepingComputer via Specops, KrebsOnSecurity, March 2026
+
+- <https://specopssoft.com/blog/stryker-cyber-attack-what-we-know-remote-wipe/>
+- <https://krebsonsecurity.com/2026/03/iran-backed-hackers-claim-wiper-attack-on-medtech-firm-stryker/>
+- <https://nhimg.org/stryker-microsoft-intune-wiper-attack-wipes-200000-devices>
