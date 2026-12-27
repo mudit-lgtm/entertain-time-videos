@@ -5487,3 +5487,206 @@ Named in the video: Reuters, ITPro and WeLiveSecurity, February 2019
 - <https://www.itpro.com/security/33010/maltese-banking-giant-took-entire-it-systems-offline-to-prevent-13-million-cyber>
 - <https://www.welivesecurity.com/2019/02/15/maltas-leading-bank-resumes-operations-cyberheist-induced-shutdown/>
 - <https://securityaffairs.com/81087/breaking-news/bank-of-valletta-cyber-attack.html>
+
+## Case 204: One Casino Paid The Hackers. One Said No.
+
+File: `204-casino-paid-hackers-said-no.mp4`
+
+### Voice-over
+
+Two casinos. The same hackers. One pays fifteen million dollars. One says no.
+
+Las Vegas, September, 2023. Reporters write that Caesars pays. And the lights stay on. MGM doesn't pay. And the slot machines go dark. So what did saying no cost? One million dollars? Or a hundred million? Place your bets.
+
+About a hundred million. And they'd still say no. Because nobody knows if a thief keeps his promise. If you pay, you're only buying a promise. So, honestly, would you pay?
+
+Follow for Case two hundred and five.
+
+### Sources
+
+Named in the video: Wall Street Journal, CNBC and Dark Reading, September 2023
+
+- <https://www.theregister.com/2023/12/28/casino_ransomware_attacks/>
+- <https://www.cnbc.com/2023/09/14/caesars-paid-millions-in-ransom-to-cybercrime-group-prior-to-mgm-hack.html>
+- <https://www.darkreading.com/application-security/mgm-caesars-incident-responses-required-brutal-choices>
+
+## Case 205: A Cat Carried The Hacker's Secret
+
+File: `205-cat-carried-hackers-secret.mp4`
+
+### Voice-over
+
+The police are looking for a cat. A real one. With a pink collar. Because the cat has the evidence. And before the cat, they'd already arrested four people. All four were innocent.
+
+This is Hacked: Small Business Edition. Case two hundred and five.
+
+It's Japan, in 2012. Somebody's writing terrible threats on the internet. Against schools, against planes. And the police can see which computer it came from. So they go there, and they arrest the owner. And he says, it wasn't me. Nobody believes him. And that happens four times. Some of them even confess. To something they never did.
+
+And then an email comes. From the real one. He'd taken over their computers from far away. And now he wants to play. He sends the police a riddle. So where does it take them? To a bank? Or to an island full of cats? What do you think?
+
+To the island. And there's really a cat there. And in the pink collar, there's a tiny memory card. With his virus on it. He thinks that's really funny. But he forgot one thing. The island has a security camera. And in the video, there's a man, and he's playing with that cat. They arrested him. In the beginning he said no, and later he confessed. He got eight years. And the police had to say sorry to four people.
+
+So what can you learn from that? Some of them had only downloaded a little program, from an internet forum. So only take programs from places you know. Because whatever your computer does, it does it in your name. And if that happened to you, would anybody believe you?
+
+Next time, somebody robs a bank in space. And he buys a real house with it. Follow for Case two hundred and six.
+
+### Sources
+
+Named in the video: The Register, SecurityWeek and Anime News Network, 2013 to 2015
+
+- <https://www.theregister.com/2015/02/05/cat_collars_japanese_death_threat_hacker/>
+- <https://www.securityweek.com/japan-hacker-jailed-after-cat-and-mouse-game-police/>
+- <https://www.animenewsnetwork.com/news/2015-02-12/yusuke-katayama-sentenced-to-8-years-for-remote-control-pc-virus-incident/.84325>
+
+## Case 206: He Robbed A Bank In Space And Bought A House
+
+File: `206-robbed-bank-space-bought-house.mp4`
+
+### Voice-over
+
+He robbed a bank. In space. And with that money, he paid for a real house.
+
+It's 2009, in a computer game, Eve Online. The players have their own bank. And the boss of that bank takes two hundred billion. In game money. And the game throws him out. But for what? For stealing? Or for selling it? Think.
+
+For selling it. Stealing's allowed in that game. But he sold it for real money, about five thousand dollars. He said it was for his house, and for the doctor bills of his son. So is that a real theft, or just a game?
+
+Follow for Case two hundred and seven.
+
+### Sources
+
+Named in the video: Reuters, The Register and Engadget, July 2009
+
+- <https://www.theregister.com/2009/07/03/eve_banker_does_a_runner/>
+- <https://www.infosecurity-magazine.com/news/online-game-eve-sees-virtual-ebank-robbed-by-ceo>
+- <https://www.engadget.com/2009/07/02/new-perspective-on-eve-onlines-latest-bank-embezzlement/>
+
+## Case 207: He Tried To Be Invisible. He Got $12,000 In Tickets.
+
+File: `207-tried-be-invisible-12000-tickets.mp4`
+
+### Voice-over
+
+He had a genius idea, so that he'd never get a parking ticket again. And then he got all of them.
+
+He's a hacker from California. And he orders a license plate with one word. Null. For a computer, that means, there's nothing here. So does the computer lose his tickets? Or does something else happen? Go on, guess.
+
+Something else. Every ticket where somebody forgot to write down the plate was saved as null. And now, null was him. 12,000 dollars. For cars that weren't his. They canceled it, and then new ones came. So what would you write on your license plate?
+
+Follow for Case two hundred and eight.
+
+### Sources
+
+Named in the video: Mashable, Forbes and Gizmodo, August 2019
+
+- <https://gizmodo.com/security-researcher-s-null-vanity-plates-cause-glitch-1837206261>
+- <https://www.mentalfloss.com/article/596319/security-researcher-dmv-prank-backfire>
+- <https://www.thedrive.com/news/29388/california-mans-plot-to-avoid-tickets-with-null-vanity-plate-nets-him-12k-in-fines>
+
+## Case 208: This Bank Gave 41,000 People Free Money
+
+File: `208-bank-41000-people-free-money.mp4`
+
+### Voice-over
+
+41,000 people wake up. And there's money in their account, that isn't theirs.
+
+India, November, 2023. It's UCO Bank. For three days, transfers from other banks go wrong. But the money still arrives. About a hundred million dollars. So what do people do? Call the bank? Or take the cash? Be honest.
+
+A lot of them take the cash. And then the bank blocks the accounts, and calls the federal police. They got most of it back, within a few weeks. So if money falls from the sky, don't spend it. It wants to go home. What would you have done?
+
+Follow for Case two hundred and nine.
+
+### Sources
+
+Named in the video: UCO Bank filings, The Print and Business World, November 2023
+
+- <https://theprint.in/india/banking-glitch-or-scam-uco-bank-customers-get-surprise-credit-of-rs-820-cr-cbi-files-fir/1873371>
+- <https://businessworld.in/article/uco-bank-recovers-86-of-mistakenly-credited-imps-funds-502618>
+- <https://www.inkl.com/news/cbi-conducts-searches-at-13-locations-in-connection-with-imps-transfers-to-uco-bank>
+
+## Case 209: He Bought Google.com For $12
+
+File: `209-bought-googlecom-12.mp4`
+
+### Voice-over
+
+You can't sleep, you're on the internet. And there it says, Google dot com, for sale. Twelve dollars.
+
+That's what happened to a student in America. September, 2015. He clicks on buy. And his card works. So how long was Google his? One minute? Or a whole day? What do you say?
+
+One minute. Then Google canceled it. But they gave him a reward. Six thousand and six dollars, and thirteen cents. Look at it again. That's the word Google, in numbers. He gave it to charity. So they doubled it. And what would you do, if you had Google for one minute?
+
+Follow for Case two hundred and ten.
+
+### Sources
+
+Named in the video: Google Security Blog, CNN and NBC News, 2015 to 2016
+
+- <https://money.cnn.com/2016/01/29/technology/google-domain-purchase>
+- <https://www.nbcnews.com/tech/tech-news/google-gave-much-money-guy-who-owned-google-com-minute-n506216>
+
+## Case 210: 22 Lines Of Code Robbed An Airline's Passengers
+
+File: `210-22-lines-code-robbed-airlines.mp4`
+
+### Voice-over
+
+You book a flight. On the real website. And somebody still gets your card.
+
+Summer 2018, British Airways. Hackers hide a tiny piece of code on the payment page. And when you click on pay, it sends everything to them, too. So how big was it? Twenty-two lines? Or twenty-two thousand? Take a guess.
+
+Twenty-two lines. That fits on your phone. And it was there for about two weeks. Around four hundred thousand customers. And the airline had to pay a fine of twenty million pounds. So turn on the alerts for your card. Then you see it right away. Are yours on?
+
+Follow for Case two hundred and eleven.
+
+### Sources
+
+Named in the video: RiskIQ, The Register and the UK Information Commissioner, 2018 to 2020
+
+- <https://www.csoonline.com/article/3305416/british-airways-hack-was-by-same-group-that-compromised-ticketmaster.html>
+- <https://www.theregister.com/security/2020/10/16/british-airways-fined-20m-for-magecart-hack-that-exposed-400k-folks-credit-card-details-to-crooks/616222>
+- <https://thenextweb.com/security/2018/09/12/hackers-used-22-line-code-stole-british-airways-data>
+
+## Case 211: A $35 Computer Got NASA Hacked
+
+File: `211-35-computer-nasa-hacked.mp4`
+
+### Voice-over
+
+They drive robots on Mars. And they got hacked, because of a thirty-five dollar computer.
+
+It's 2018, at a NASA lab in California. Somebody has plugged in a Raspberry Pi. That's a tiny computer, as big as a credit card. And nobody told the security team. A hacker found it. So how long was he inside? Ten hours? Or ten months? Three, two, one.
+
+Ten months. He took twenty-three files. Some of them were about the Mars mission. And the report doesn't say who plugged it in. So, look at your wifi list. Do you know every device on it?
+
+Follow for Case two hundred and twelve.
+
+### Sources
+
+Named in the video: NASA Office of Inspector General, June 2019
+
+- <https://www.itpro.com/security/33878/nasa-hack-blamed-on-unauthorised-raspberry-pi>
+- <https://fortune.com/2019/06/20/hackers-raspberry-pi-computer-nasa/>
+- <https://www.engadget.com/2019-06-20-nasa-jpl-cybersecurity-weaknesses.html>
+
+## Case 212: This Bank Forgot To Count For One Night
+
+File: `212-bank-forgot-count-night.mp4`
+
+### Voice-over
+
+You have five dollars in the bank. You ask the machine for five hundred. And it says, sure.
+
+Ethiopia, March, 2024. In the middle of the night, the biggest bank stops checking who has how much. And students find out first. They're standing in line, in the dark. So what happened there? Was it hackers? Or an update? Come on, guess.
+
+An update. Fourteen million dollars were gone. And then the bank published the names of the people who didn't pay it back. Almost fifteen thousand people gave it back. The machine may forget. The bank doesn't. Would you have gotten in line?
+
+Follow for Case two hundred and thirteen.
+
+### Sources
+
+Named in the video: BBC, Associated Press and CNBC, March 2024
+
+- <https://www.cnbc.com/2024/03/19/commercial-bank-of-ethiopia-glitch-sees-customers-withdraw-millions.html>
+- <https://www.foxnews.com/world/top-ethiopian-bank-recoups-80-losses-glitch-let-customers-withdraw-money-didnt-have>
+- <https://www.the-star.co.ke/news/2024-03-26-ethiopian-bank-recovers-over-10m-lost-during-glitch>
