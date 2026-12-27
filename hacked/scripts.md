@@ -4089,3 +4089,276 @@ Named in the video: Fox News, Computerworld and OregonLive, 2009
 - <https://foxnews.com/story/hackers-crack-into-texas-road-sign-warn-of-zombies-ahead>
 - <https://www.computerworld.com/article/1502317/default-passwords-on-road-signs-in-austin.html>
 - <https://www.oregonlive.com/commuting/2009/02/your_brains_are_safe_but_hacke.html>
+
+## Case 143: Hackers Sent Hundreds Of Taxis To One Street
+
+File: `143-hackers-sent-hundreds-taxis-street.mp4`
+
+### Voice-over
+
+You order one taxi. And suddenly there's a whole street full of them, and nobody can move.
+
+Moscow, September first, 2022. A driver gets an order. Then the next one gets the same address. And the next one. And the next one. What's going on? Is the map broken? Or are the orders fake? What do you think?
+
+They're all fake. Somebody tricked the taxi app, and sent everybody to one of the biggest streets in the city. The drivers were stuck for about forty minutes. Some reports say two hours. A hacker group called Anonymous said, that was us. We all just follow that little map. So, would you notice if it was lying to you?
+
+Follow for Case one hundred and forty-four.
+
+### Sources
+
+Named in the video: The Register, Euronews and Engadget, September 2022
+
+- <https://www.theregister.com/2022/09/02/russia_taxi_jam_prank/>
+- <https://www.euronews.com/2022/09/02/gridlock-as-hackers-order-hundreds-of-taxis-to-same-place-in-moscow>
+- <https://www.engadget.com/anonymous-claims-responsibility-yandex-moscow-taxi-exploit-200422959.html>
+
+## Case 144: 850,000 Bitcoin Vanished And Then He Found Some
+
+File: `144-850000-bitcoin-vanished-found-some.mp4`
+
+### Voice-over
+
+850,000 Bitcoin. Just gone. At the time, that was worth almost half a billion dollars. And they were kept at a company whose name comes from trading cards. Like, for a card game.
+
+This is Hacked: Small Business Edition. Case one hundred and forty-four.
+
+We're in Tokyo, it's the beginning of 2014. The company's called Mt. Gox, and for a while, most of the Bitcoin trading in the world goes through this one website. And then one day, people want to take their money out, and it doesn't work. They're told there's a technical problem. You know that feeling, right? When it's probably not just a technical problem. A few weeks later, the website is empty. And the company says, we're bankrupt. The Bitcoin's gone.
+
+And now everybody wants to know, when did the thieves come? Was it one big night? Or did they take it little by little, for years? What's your guess?
+
+For years. It was like a bucket with a hole in it. The money was dripping out the whole time, and it seems nobody counted. And then comes my favorite part. A few weeks after they went bankrupt, they look into an old digital wallet. One they thought was empty. And in there are 200,000 Bitcoin. They'd just forgotten about them. Like when you find ten dollars in your winter coat. Only it's more than a hundred million. The customers had to wait about ten years until they started getting something back. But by then, Bitcoin was worth so much more, that some of them could actually come out ahead.
+
+So what do we learn from this? If you can't take your money out, that isn't a technical problem. That's an alarm. Try it with a small amount, before you put in a big one. And what's the best thing you ever found in an old coat?
+
+Next time, hackers open a dam in Norway. And the water runs for hours. Follow for Case one hundred and forty-five.
+
+### Sources
+
+Named in the video: UPI, Japan Times and PYMNTS, 2014 to 2017
+
+- <https://www.japantimes.co.jp/news/2017/08/05/national/media-national/bitcoin-exchange-operator-arrested-amid-new-questions-mt-gox-theft/>
+- <https://www.pymnts.com/?p=1260171>
+- <https://www.kucoin.com/learn/crypto/what-was-mt-gox-from-the-hack-to-repayment>
+
+## Case 145: Hackers Opened A Dam And Nobody Noticed For 4 Hours
+
+File: `145-hackers-opened-dam-nobody-noticed.mp4`
+
+### Voice-over
+
+Somebody opens a dam. From his computer. And for four hours, nobody notices.
+
+It's April, 2025, in the west of Norway. Hackers are in the system that controls a valve. And they turn it all the way up. About five hundred liters of water, every second. So how did they get in? With a secret weapon? Or with a weak password? Come on, you know this one.
+
+It was probably just a weak password. On a page that anybody could reach from the internet. Norway blamed hackers who support Russia. The Russian embassy said that's not true. And luckily, nobody got hurt, because the river was low. So if even a dam has a bad password, what about yours?
+
+Follow for Case one hundred and forty-six.
+
+### Sources
+
+Named in the video: AA, Tom's Hardware and SecurityWeek, August 2025
+
+- <https://www.aa.com.tr/en/europe/norway-security-service-says-pro-russian-hackers-behind-dam-sabotage/3658521>
+- <https://hackread.com/norway-blames-pro-russian-hackers-for-dam-cyberattack/>
+
+## Case 146: The Secret Service Paid Him While He Robbed Everyone
+
+File: `146-secret-service-paid-him-while.mp4`
+
+### Voice-over
+
+By day, he helps the Secret Service catch hackers. They even pay him for it. And by night? He's the biggest one of them all.
+
+This is Hacked: Small Business Edition. Case one hundred and forty-six.
+
+It starts in 2003. They catch a young guy from Miami with stolen bank cards. And he's good. He's really good. So they make him an offer. Help us find the others, and you stay free. And he does it. He helps them catch a whole ring of card thieves. Everybody's happy. There's just one little problem. He never stopped.
+
+With his friends, he drives past big stores with a laptop, and he looks for weak wifi. And then, he goes for the companies that handle the card payments. So how many card numbers does he get from the biggest one? One million? Or a hundred and thirty million? What do you say?
+
+More than a hundred and thirty million. Back then, nobody had ever seen anything like it. And prosecutors said something else, and that's really cold. He used what he heard from the agents, and he warned his friends. When they finally caught him, they found 1.1 million dollars. And it wasn't in a bank. It was buried in his parents' backyard. He had to draw them a map. The judge gave him twenty years.
+
+And what's in it for you? Look at the small payments on your card. Thieves often test a card with one dollar first. If you see one you don't know, call your bank. Would you have given him a second chance?
+
+Next time, two taps with a card, and your hotel room is open. Any hotel room. Follow for Case one hundred and forty-seven.
+
+### Sources
+
+Named in the video: US Department of Justice, Secret Service and PCWorld, 2009 and 2010
+
+- <https://www.justice.gov/opa/pr/leader-hacking-ring-sentenced-massive-identity-thefts-payment-processor-and-us-retail>
+- <https://www.pcworld.com/article/511711/gonzalez_sentenced_for_multimillion_dollar_credit_card_scam.html>
+
+## Case 147: Two Taps And Any Hotel Room Is Open
+
+File: `147-two-taps-any-hotel-room.mp4`
+
+### Voice-over
+
+You're in your hotel room. The door's locked. And then it goes, tap, tap. And it's open.
+
+In 2022, a few hackers get invited to a hotel in Las Vegas. And they're told, please, try to break in. They find a trick for one kind of lock. How many doors in the world have it? Three thousand? Or three million? Take a guess.
+
+Three million. In a hundred and thirty-one countries. All they needed was any old key card from that hotel, and a little machine for about three hundred dollars. They told the company first, and it started fixing the locks. But that takes years. So in a hotel, always use the chain, or the extra bolt on the inside. Do you do that?
+
+Follow for Case one hundred and forty-eight.
+
+### Sources
+
+Named in the video: Wired via Schneier on Security, BleepingComputer and The Register, March 2024
+
+- <https://www.schneier.com/blog/archives/2024/03/security-vulnerability-in-safloks-rfid-based-keycard-locks.html>
+- <https://www.theregister.com/2024/03/22/tap_and_go_straight_to/>
+
+## Case 148: They Guessed Thousands Of Bank Cards In One Weekend
+
+File: `148-guessed-thousands-bank-cards-weekend.mp4`
+
+### Voice-over
+
+It's the middle of the night, and your phone buzzes. It's your bank. Something's wrong with your card.
+
+November, 2016, Tesco Bank, in Britain. Somebody's paying with the cards of thousands of customers. In Brazil. But nobody had lost a card. So how? Did they steal the numbers? Or did they guess them? Hm?
+
+Guessed. A computer probably worked out the numbers. And that was easier than it should've been, because the bank had given out cards with numbers in a row. In 48 hours, more than two million pounds were gone. The customers got it back. And the bank got a fine of 16 million. So turn on alerts for your card. Who would you call at two in the morning?
+
+Follow for Case one hundred and forty-nine.
+
+### Sources
+
+Named in the video: UK Financial Conduct Authority and The Register, 2018
+
+- <https://www.fca.org.uk/news/press-releases/fca-fines-tesco-bank-failures-2016-cyber-attack>
+- <https://www.theregister.com/2018/10/01/fca_fines_tesco_bank_164m_for_2016_security_breach/>
+
+## Case 149: No PlayStation For 23 Days
+
+File: `149-no-playstation-23-days.mp4`
+
+### Voice-over
+
+Imagine seventy-seven million people come home, they turn on their PlayStation. And nobody can play online. Not for an hour. Not for a day. For twenty-three days.
+
+This is Hacked: Small Business Edition. Case one hundred and forty-nine.
+
+It's April, 2011. It's almost Easter, a lot of kids are off school. And Sony turns off the PlayStation Network. Just like that. And at first, they don't really say why. They only say it's being fixed. So people wait. One day. Two days. Five days. And after about a week, it comes out. Somebody broke in. And he could get to the names, the addresses, the birthdays, the passwords. Of about seventy-seven million accounts.
+
+And now everybody's furious. Not only about the hack. What made people even more angry? Was it the price? Or was it the silence? What would make you angry?
+
+It was the silence. One week, and nobody had told them, hey, change your password. So in Tokyo, the bosses of Sony step in front of the cameras. And they bow. Really low, for a long time. In Japan, that's a very big apology. And when it finally came back, there were free games to say sorry. And a lot of people who were kids back then still remember those free games better than the hack.
+
+But one thing's still true today. If you use the same password for your games and for your email, one hack is enough, and they have both. So give your email its own password. Do you remember those twenty-three days? What did you do without it?
+
+Next time, somebody hacks one of the biggest banks in America. And then, she just posts it online. Follow for Case one hundred and fifty.
+
+### Sources
+
+Named in the video: Al Jazeera, Fox News and Wikipedia, 2011
+
+- <https://www.aljazeera.com/amp/economy/2011/5/15/sony-resuming-playstation-network>
+- <https://www.foxnews.com/world/sony-execs-apologize-for-network-security-breach.print>
+
+## Case 150: She Hacked A Giant Bank And Posted It Online
+
+File: `150-hacked-giant-bank-posted-online.mp4`
+
+### Voice-over
+
+She gets into one of the biggest banks in America. And she takes the data of more than a hundred million people.
+
+It's the summer of 2019. The bank's called Capital One. And for months, it doesn't notice a thing. So who tells them? The FBI? Or a stranger, with an email? What do you think?
+
+A stranger. He writes, hello, I think some of your data is on this website. And it was. On a public page, next to her own resume. With her full name. She'd even talked about it in a chat. A judge gave her five years of probation. And the bank paid hundreds of millions. And a lot of those people had only ever applied for a card. So where did you leave your data, and forget about it?
+
+Follow for Case one hundred and fifty-one.
+
+### Sources
+
+Named in the video: FBI complaint via KrebsOnSecurity, Slate and Gizmodo, 2019 to 2022
+
+- <https://krebsonsecurity.com/2019/07/capital-one-data-theft-impacts-106m-people/>
+- <https://slate.com/technology/2019/07/capital-one-hacker-caught.html>
+- <https://gizmodo.com/capital-one-hacker-paige-thompson-sentenced-probation-1849618543>
+
+## Case 151: The Water Hacker Who Maybe Never Existed
+
+File: `151-water-hacker-maybe-never-existed.mp4`
+
+### Voice-over
+
+A man's sitting at his computer in a water plant. And the mouse starts moving. And somebody's turning up a chemical, to more than a hundred times too much.
+
+Florida, February, 2021. He turns it right back. Nobody gets hurt. But the whole world hears it. A hacker wanted to poison a city. So the FBI starts looking. And who did it? Spies from another country? Or maybe nobody? Think.
+
+Maybe nobody. Two years later, the FBI says it couldn't confirm that there was any hack from outside. And the man who used to run the city says, it was probably an employee, who pressed the wrong button. So the first news is often wrong. Even mine could be. That's why the sources are right here. Did you hear about this one?
+
+Follow for Case one hundred and fifty-two.
+
+### Sources
+
+Named in the video: NPR, CyberScoop and WTSP, 2021 and 2023
+
+- <https://cyberscoop.com/water-oldsmar-incident-cyberattack/>
+- <https://www.wtsp.com/article/news/local/pinellascounty/oldsmar-water-plant-hack-2021-caused-by-employee/67-c03a64da-2adc-4051-ae46-7544475926a9>
+
+## Case 152: Hackers Took Down The Donuts
+
+File: `152-hackers-took-down-donuts.mp4`
+
+### Voice-over
+
+Hackers have attacked hospitals, banks, whole countries. But this time, they've gone too far. This time, it's the donuts.
+
+It's the end of November, 2024, one day after Thanksgiving. Krispy Kreme finds somebody in its computers. And you can't order online anymore. So what do a few weeks without online donuts cost? A hundred thousand dollars? Or eleven million? Guess.
+
+Eleven million dollars. The shops stayed open the whole time. It was only the internet part. And later it came out, that the data of more than a hundred and sixty thousand people was exposed. Mostly people who work there. And did you notice when it happened? Hackers love holidays. So, which food would hurt you the most?
+
+Follow for Case one hundred and fifty-three.
+
+### Sources
+
+Named in the video: SecurityWeek, Infosecurity Magazine and Bitdefender, 2024 and 2025
+
+- <https://www.infosecurity-magazine.com/news/krispy-kreme-data-breach-financial>
+- <https://www.restaurantbusinessonline.com/technology/krispy-kreme-reminder-restaurants-digital-risk>
+
+## Case 153: 111 Payments In 17 Minutes
+
+File: `153-111-payments-17-minutes.mp4`
+
+### Voice-over
+
+How much can you do in seventeen minutes? Drink a coffee? Take a shower? These thieves made a hundred and eleven payments.
+
+It's a Saturday in December, 2026, near Mumbai. Money's leaving Jio Payments Bank. Every few seconds, another payment. So how did they get in? Through the bank? Or through another company, that works for the bank? What's your guess?
+
+Through another company. At least that's what the bank told the police. It handles the payments for the bank's agents. About thirty-six million rupees were gone. Police have frozen some of it. When I made this, nobody had been arrested. So even if your bank's really careful, somebody else may have a key. Do you check your account on weekends?
+
+Follow for Case one hundred and fifty-four.
+
+### Sources
+
+Named in the video: Free Press Journal, Elets BFSI and TMC Insight, December 2026
+
+- <https://www.freepressjournal.in/mumbai/navi-mumbai-cyber-fraud-hackers-allegedly-siphon-off-363-crore-from-jio-payments-bank-through-111-transactions-in-17-minutes>
+- <https://bfsi.eletsonline.com/jio-payments-bank-cyber-fraud/>
+
+## Case 154: His Coffee Machine Asked For Ransom
+
+File: `154-coffee-machine-asked-ransom.mp4`
+
+### Voice-over
+
+You just want a coffee. But the machine's beeping, it's spitting hot water, and on the little screen it says, I want money.
+
+In 2020, a security researcher asks himself, can you kidnap a coffee machine? A smart one, with wifi. So he tries it on his own. How long does he need? A year? Or a week? What do you think?
+
+One week. The grinder's running, the hot plate's on, the water's coming out. And it doesn't stop. And there's only one way to win against it. You pull the plug. He never attacked anybody, he just wanted to show it. So before you buy the next smart thing, ask yourself. Does it really need wifi?
+
+Follow for Case one hundred and fifty-five.
+
+### Sources
+
+Named in the video: Gizmodo, Schneier on Security and ITPro, September 2020
+
+- <https://gizmodo.com/this-hacked-coffee-maker-demands-ransom-and-demonstrate-1845191662>
+- <https://www.itpro.com/security/357310/security-researcher-hacks-coffee-maker-to-show-iot-devices-vulnerabilities>
