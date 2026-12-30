@@ -129,6 +129,40 @@ F={
 "bhuj1":("Prag Mahal, Bhuj, Kachchh, Gujarat - panoramio.jpg",3872,"Raman Patel","CC BY 3.0"),
 "bhuj2":("2018-07-18 kutch mud work.jpg",3000,"b sarangi","CC0"),
 "bat":("Kashmir willow Cricket Bat.jpg",2352,"Arv94","CC BY-SA 4.0"),
+"tulip1":("Keukenhof tulips - 17591061520.jpg",5184,"Willem van Valk","CC BY 2.0"),
+"tulip2":("Tulips and tree at Keukenhof gardens.jpg",3012,"Elena.laps","CC BY-SA 4.0"),
+"tulip3":("Keukenhof tulips (27109856821).jpg",3088,"Kent Wang","CC BY-SA 2.0"),
+"mazar2":("Mazar-e sharif - Steve Evans.jpg",965,"Steve Evans","CC BY 2.0"),
+"buz":("Men playing Buzkashi.jpg",4217,"Sir Percy Sykes","Public domain"),
+"holi1":("Holi colours.jpg",2048,"Nikolas Becker","CC BY-SA 3.0"),
+"croc1":("Mugger crocodile (Crocodylus palustris).jpg",5100,"Charles J. Sharp","CC BY-SA 4.0"),
+"croc2":("070 Mugger crocodile in Ranthambore National Park Photo by Giles Laurent.jpg",6409,"Giles Laurent","CC BY-SA 4.0"),
+"chain1":("Rusty Iron Chain - Kolkata 2011-04-01 0186.JPG",3264,"Biswarup Ganguly","CC BY-SA 3.0"),
+"chain2":("Chains (14833828988).jpg",6000,"XoMEoX","CC BY 2.0"),
+"mirror1":("Golden mirror (France).jpg",3312,"Tangopaso","Public domain"),
+"horn1":("Vintage Atwater Kent Loudspeaker, Model L (4645 L), Made In USA, Circa 1924 (32974433720).jpg",1508,"Joe Haupt","CC BY-SA 2.0"),
+"horn2":("Vintage Magnavox Horn Speaker, Made In USA, Circa 1920s (34558859652).jpg",2210,"Joe Haupt","CC BY-SA 2.0"),
+"cloud1":("View above the clouds at sunset from a Bristol-Glasgow flight near Hyssington.jpg",5765,"Matt Buck","CC BY-SA 2.0"),
+"cloud2":("View from above Johannisberg, storm clouds and sunset.jpg",3756,"Gerda Arendt","CC0"),
+"seats1":("Columbia City Cinema main hall.jpg",2592,"Joe Mabel","CC BY-SA 3.0"),
+"tabla1":("Tabla, musical instrument..JPG",4928,"Naveed.yzi","CC BY-SA 4.0"),
+"buff2":("Buffalo's best friend crow.jpg",1636,"Akshay Vijay Nachankar","CC BY-SA 4.0"),
+"regal1":("Regal Cinema, Mumbai (25389).jpg",3000,"DesiBoy101","CC BY 4.0"),
+"regal2":("Regal Cinema, Mumbai (48416).jpg",4000,"DesiBoy101","CC BY 4.0"),
+"char1":("Charminar Hyderabad 1.jpg",2174,"DidierTais","CC BY-SA 3.0"),
+"char2":("Charminar-Pride of Hyderabad.jpg",3344,"Gopikrishna Narla","CC BY-SA 3.0"),
+"pahal1":("Pahalgam Valley.jpg",6745,"KennyOMG","CC BY-SA 3.0"),
+"pahal2":("Betaab Valley,Pahalgam,Kashmir,India.jpg",4000,"Jyoti Chiring","CC0"),
+"pahal3":("Trek through Kashmir Valley, Pahalgam 2.jpg",4863,"Slyronit","CC BY-SA 4.0"),
+"guitar1":("00 Walden Acoustic Guitar D310e 01.jpg",3000,"Elmschrat","CC BY-SA 4.0"),
+"guitar2":("00 Walden Acoustic Guitar D310e body.jpg",3000,"Elmschrat","CC BY-SA 4.0"),
+"tent1":("Circus Ronaldo door Dirk Annemans.jpg",5994,"Dirk Annemans","CC BY-SA 4.0"),
+"samosa":("Samosa 4.jpg",3024,"Gaurav Dhwaj Khadka","CC BY-SA 4.0"),
+"samosa2":("Samosa 13.jpg",16320,"Vis M","CC BY-SA 4.0"),
+"marine1":("Mumbai 03-2016 46 evening at Marine Drive.jpg",5386,"A.Savin","FAL"),
+"marine2":("Marine Lines Mumbai 2021.jpg",7919,"Dr Vikramjit Kakati","CC BY-SA 4.0"),
+"coal":("Coal Mine.jpg",4928,"TripodStories- AB","CC BY-SA 4.0"),
+"vinyl":("Marantz turntable, closeup on headshell.jpg",3295,"Paul Joseph","CC BY 2.0"),
 }
 if __name__=="__main__":
     for k,(n,w,by,l) in F.items():
@@ -145,7 +179,7 @@ if __name__=="__main__":
                 if e.code!=429: break
                 time.sleep(int(e.headers.get("Retry-After") or 15)+2)
         time.sleep(4)
-    ks=[k for k in list(F)[106:] if os.path.exists(f"lib/{k}.jpg")]
+    ks=[k for k in list(F)[145:] if os.path.exists(f"lib/{k}.jpg")]
     S=Image.new("RGB",(8*240,4*330))
     from PIL import ImageDraw
     for i,k in enumerate(ks):
