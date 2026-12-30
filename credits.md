@@ -936,3 +936,18 @@
 - Columbia City Cinema main hall by Joe Mabel (CC BY-SA 3.0)
 - Vintage Crosley Wood Table Radio, Model Number Unknown, 5 Vacuum Tubes (13252033284) by Joe Haupt (CC BY-SA 2.0)
 - Fountain pen writing (literacy) by Petar Milošević (CC BY-SA 4.0)
+
+## 64-khuda-gawah-afghanistan.mp4
+
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Great Himalaya view from Kufri, Shimla by Sharan.robinson (CC BY-SA 4.0)
+- Chains (14833828988) by XoMEoX (CC BY 2.0)
+- Railway Track India by Dr. Chinchu C. (CC BY-SA 4.0)
+- Rusty Iron Chain - Kolkata 2011-04-01 0186 by Biswarup Ganguly (CC BY-SA 3.0)
+- Numerical Keys on a Vintage Typewriter by Mathieu Landretti (CC BY-SA 4.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Mazar-e sharif - Steve Evans by Steve Evans (CC BY 2.0)
+- Men playing Buzkashi by Sir Percy Sykes (Public domain)
+- Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
