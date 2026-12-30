@@ -1731,3 +1731,20 @@
 - Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
 - Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
 - Trek through Kashmir Valley, Pahalgam 2 by Slyronit (CC BY-SA 4.0)
+
+## 114-chupke-chupke-suit-headmaster.mp4
+
+- Detail succes vintage sewing machine by Uberprutser (CC BY-SA 3.0)
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Model of a Double-Decker bus of Mumbai 02 by Pratishkhedekar (CC BY-SA 4.0)
+- Succes vintage sewing machine by Uberprutser (CC BY-SA 3.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Vintage Atwater Kent Loudspeaker, Model L (4645 L), Made In USA, Circa 1924 (32974433720) by Joe Haupt (CC BY-SA 2.0)
+- Vintage Imperial Typewriter The Good Companion Close Up by Bhullargraphic (CC BY-SA 4.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Golden mirror (France) by Tangopaso (Public domain)
+- Vintage Magnavox Horn Speaker, Made In USA, Circa 1920s (34558859652) by Joe Haupt (CC BY-SA 2.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- Fountain pen writing (literacy) by Petar Milošević (CC BY-SA 4.0)
