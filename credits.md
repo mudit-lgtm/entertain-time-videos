@@ -1644,3 +1644,19 @@
 - Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
 - Marine Drive in Mumbai 23 by Pinakpani (CC BY-SA 4.0)
 - Great Himalaya view from Kufri, Shimla by Sharan.robinson (CC BY-SA 4.0)
+
+## 109-dilip-kumar-sitar-kohinoor.mp4
+
+- Sarangi (North India. before 1972), Tambura (Jaipur, India. before 1975), Harmonium (Varanasi, India. 19th C.), Tabla (pair of drums. North India. before 1963) - MIM Brussels (2018-05-26 10.41.36 by Miguel Discart @Flickr 31384771057) by Miguel Discart (CC BY-SA 2.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Entrance of an old haveli, Farrukhnagar by Ekabhishek (CC BY-SA 3.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Closeup Quarter Repeater by Jjcasalo (CC BY-SA 3.0)
+- Tabla, musical instrument. by Naveed.yzi (CC BY-SA 4.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- International Labour Day Edit-a-Thon - vintage microphone - WUOM radio station by Fourandsixty (CC BY-SA 4.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
