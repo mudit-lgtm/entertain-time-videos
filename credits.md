@@ -863,3 +863,14 @@
 - Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
 - Snow at Gulmarg, Kashmir by Ask6626 (CC BY-SA 4.0)
 - Snow-Kufri hills by Jeyasree S.B (CC BY-SA 4.0)
+
+## 59-shammi-kapoor-dal-lake.mp4
+
+- A traditional Kashmiri shikara. Dal Lake in Srinagar, Jammu and Kashmir, India by Jyoti Chiring (CC0)
+- Empty shikara on Dal Lake, Srinagar, India 2013-08-23 (flickr 9967093983) by Fulvio Spada (CC BY-SA 2.0)
+- His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Dal Lake, Srinagar, Jammu and Kashmir by Dashrathgoyal85 (CC BY-SA 4.0)
+- Evening View of Dal Lake by Akankshasharma584 (CC BY-SA 4.0)
+- Snow-Kufri hills by Jeyasree S.B (CC BY-SA 4.0)
+- An evening at Dal lake srinagar by Amritsliet (CC BY-SA 4.0)
