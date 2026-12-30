@@ -1013,3 +1013,20 @@
 - Detail succes vintage sewing machine by Uberprutser (CC BY-SA 3.0)
 - Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
 - The long balcony suited for an evening walk of the nawabs after a tiring day , imambara by Amritamitraghosh (CC BY-SA 3.0)
+
+## 69-mister-india-amitabh-awaaz.mp4
+
+- Vintage Astatic Silver Eagle Microphone (14763565067) by Joe Haupt (CC BY-SA 2.0)
+- Vintage Atwater Kent Loudspeaker, Model L (4645 L), Made In USA, Circa 1924 (32974433720) by Joe Haupt (CC BY-SA 2.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Vintage Crosley Wood Table Radio, Model Number Unknown, 5 Vacuum Tubes (13252033284) by Joe Haupt (CC BY-SA 2.0)
+- Vintage Magnavox Horn Speaker, Made In USA, Circa 1920s (34558859652) by Joe Haupt (CC BY-SA 2.0)
+- Vintage Imperial Typewriter The Good Companion Close Up by Bhullargraphic (CC BY-SA 4.0)
+- Golden mirror (France) by Tangopaso (Public domain)
+- Milk tea and a glass of water by Gaurav Dhwaj Khadka (CC BY-SA 4.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- First banknote of independent India, one rupee, 1949 by Government of India (Public domain)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Bush TV62 television set, UK, 1956 by electromechanic812291 (CC BY 2.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- Closeup Quarter Repeater by Jjcasalo (CC BY-SA 3.0)
