@@ -967,3 +967,18 @@
 - Harmonium A instrument of India by Ishaan Gupta555505 (CC BY-SA 4.0)
 - Vintage Astatic Silver Eagle Microphone (14763565067) by Joe Haupt (CC BY-SA 2.0)
 - Vintage Philco Wood Table Radio, Model 40-120, 6 Tubes, Made In USA, Circa 1940 (14721227298) by Joe Haupt (CC BY-SA 2.0)
+
+## 66-rang-barse-kisne-likha.mp4
+
+- Holi colours by Nikolas Becker (CC BY-SA 3.0)
+- Vintage Philco Wood Table Radio, Model 40-120, 6 Tubes, Made In USA, Circa 1940 (14721227298) by Joe Haupt (CC BY-SA 2.0)
+- Fountain pen writing (literacy) by Petar Milošević (CC BY-SA 4.0)
+- Vintage Imperial Typewriter The Good Companion Close Up by Bhullargraphic (CC BY-SA 4.0)
+- First banknote of independent India, one rupee, 1949 by Government of India (Public domain)
+- Vintage Astatic Silver Eagle Microphone (14763565067) by Joe Haupt (CC BY-SA 2.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Farming India (202929337) by Ramkumar Radhakrishnan (CC0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- International Labour Day Edit-a-Thon - vintage microphone - WUOM radio station by Fourandsixty (CC BY-SA 4.0)
+- Closeup Quarter Repeater by Jjcasalo (CC BY-SA 3.0)
+- Harmonium A instrument of India by Ishaan Gupta555505 (CC BY-SA 4.0)
