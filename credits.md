@@ -1447,3 +1447,18 @@
 - His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
 - Marine Lines Mumbai 2021 by Dr Vikramjit Kakati (CC BY-SA 4.0)
 - Vintage Crosley Wood Table Radio, Model Number Unknown, 5 Vacuum Tubes (13252033284) by Joe Haupt (CC BY-SA 2.0)
+
+## 97-bol-radha-bol-telegram.mp4
+
+- Vintage Imperial Typewriter The Good Companion Close Up by Bhullargraphic (CC BY-SA 4.0)
+- International Labour Day Edit-a-Thon - vintage microphone - WUOM radio station by Fourandsixty (CC BY-SA 4.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- Mumbai 03-2016 46 evening at Marine Drive by A.Savin (FAL)
+- Fountain pen writing (literacy) by Petar Milošević (CC BY-SA 4.0)
+- First banknote of independent India, one rupee, 1949 by Government of India (Public domain)
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+- His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
+- Regal Cinema, Mumbai (25389) by DesiBoy101 (CC BY 4.0)
+- Numerical Keys on a Vintage Typewriter by Mathieu Landretti (CC BY-SA 4.0)
