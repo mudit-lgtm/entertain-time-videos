@@ -6151,3 +6151,212 @@ Named in the video: DefiLlama, Shattered and Coin Reporter, December 2026
 
 - <https://shattered.io/crypto-christmas-hacks-13-projects-8-million-losses-defillama-record-dec-28/>
 - <https://coinreporter.io/2026/12/crypto-record-christmas-hacking-spree-13-projects-8-million/>
+
+## Case 234: She Asked For $100. They Sent Her $10 Million.
+
+File: `234-asked-100-sent-10-million.mp4`
+
+### Voice-over
+
+You ask for a hundred dollars back. And the company sends you ten and a half million.
+
+It's Melbourne, Australia, 2021. At Crypto dot com, somebody types the account number into the wrong box. The box for the money. So how long before they noticed? Seven minutes? Or seven months? Come on, guess.
+
+Seven months. And by then, there was a house. A big one. And a judge said, sell it, and give the money back. So if a fortune lands in your account, don't spend it. Tell the bank. Would you?
+
+Follow for Case two hundred and thirty-five.
+
+### Sources
+
+Named in the video: Supreme Court of Victoria via The Register and Fortune, 2022
+
+- <https://www.theregister.com/2022/08/31/crypto_dotcom_australia_refund/>
+- <https://fortune.com/2022/08/31/crypto-com-accidentally-transferred-10-million-to-thevamanogari-manivel/>
+
+## Case 235: The Trains Knew Who Was Repairing Them
+
+File: `235-trains-knew-repairing.mp4`
+
+### Voice-over
+
+They repair a train. Everything's perfect. And it won't start.
+
+It's Poland, 2022. One train after another dies in the same workshop. So the workshop does something crazy. They call hackers. And what do they find in the train's computer? A virus? Or a map? What do you think?
+
+A map. With the addresses of other people's workshops. If the train stood there for more than ten days, it locked itself. They checked thirty trains. 24 had some kind of lock. The company that built them says, that wasn't us. So who really owns a machine, if it decides who can fix it?
+
+Follow for Case two hundred and thirty-six.
+
+### Sources
+
+Named in the video: The Register, Gizmodo and Kaspersky, 2023
+
+- <https://www.theregister.com/2023/12/08/polish_trains_geofenced_allegation/>
+- <https://www.kaspersky.com/blog/train-hack-37c3-talk/50321/>
+- <https://gizmodo.com/how-a-group-of-train-hackers-exposed-a-right-to-repair-1851128745>
+
+## Case 236: He Robbed A Bank With One Phone Call
+
+File: `236-robbed-bank-phone-call.mp4`
+
+### Voice-over
+
+No gun, no mask. He robs a bank with a telephone. And he gets ten million dollars.
+
+Los Angeles, 1978. He works on the bank's computers. And to send money, you need a secret code, that changes every day. So how does he get it? Did he hack it? Or did he just read it? Think.
+
+He just read it. The staff used to write it down. He walked in, remembered it, walked out, and called. Then he bought eight million dollars in diamonds. And he told his own lawyer. And the lawyer called the FBI. So, is your password on a little note?
+
+Follow for Case two hundred and thirty-seven.
+
+### Sources
+
+Named in the video: Case of Security Pacific National Bank, 1978, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Stanley_Mark_Rifkin>
+
+## Case 237: One Wrong Command Deleted Toy Story 2
+
+File: `237-wrong-command-deleted-toy-story.mp4`
+
+### Voice-over
+
+Somebody cleans up a computer. And a whole movie disappears. While people are watching.
+
+California, 1998. They're making Toy Story 2. And somebody types a delete command, in the wrong place. And parts of the movie just vanish, one by one. They pull the plug. But about 90 percent is gone. And the backups hadn't worked for a month. So who saved the movie? The FBI? Or a new mom? Guess.
+
+A new mom. She'd been working from home, with her baby. And she had a copy on her computer. So when did you last test your backup?
+
+Follow for Case two hundred and thirty-eight.
+
+### Sources
+
+Named in the video: Pixar's account, 1998, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Toy_Story_2>
+
+## Case 238: They Faked A Whole Cricket League On A Farm
+
+File: `238-faked-whole-cricket-league-farm.mp4`
+
+### Voice-over
+
+The players are fake. The umpire's fake. The crowd's a sound from the internet. And the bets are real.
+
+It's Gujarat, India, 2022. Some guys rent a field, put up lamps, and buy the shirts of famous teams. And they stream it on YouTube. So who's playing? Real cricketers? Or farm workers? Take a look.
+
+Farm workers. About five dollars a game. And far away in Russia, people were betting on it. And the umpire got orders by walkie-talkie: now, hit a big one. They made it to the quarterfinals. Then came the police. Would you have noticed?
+
+Follow for Case two hundred and thirty-nine.
+
+### Sources
+
+Named in the video: SBS News, The National and CBS Sports, July 2022
+
+- <https://www.sbs.com.au/news/article/indian-police-break-up-fake-cricket-league-duping-russian-gamblers/90r30zv2p>
+- <https://www.thenationalnews.com/world/2022/07/11/indian-conmen-hire-labourers-to-play-sham-ipl-matches-for-russian-betters>
+- <https://www.cbssports.com/general/news/fake-indian-cricket-league-tricks-russian-bettors-for-thousands-of-dollars>
+
+## Case 239: It Took Over The Internet In 10 Minutes
+
+File: `239-took-over-internet-10-minutes.mp4`
+
+### Voice-over
+
+You go and get a coffee, and when you come back, the internet's broken. All over the world.
+
+It's January, 2003. A tiny little program jumps from computer to computer. No email, no click. Nobody has to do anything. It hit seventy-five thousand machines. And most of them, how fast? In ten minutes? Or ten days? Quick.
+
+Ten minutes. And routers crashed all around the world. And you know what's crazy? The fix had been there for six months. People just hadn't installed it. So how many updates are waiting on your phone?
+
+Follow for Case two hundred and forty.
+
+### Sources
+
+Named in the video: SQL Slammer worm, January 2003, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/SQL_Slammer>
+
+## Case 240: A Bank Sent $900 Million By Accident
+
+File: `240-bank-sent-900-million-accident.mp4`
+
+### Voice-over
+
+A bank sends out nine hundred million dollars. By accident.
+
+New York, 2020. Citibank wants to pay a little interest, for a makeup company. Under eight million. Three people check it, and they all say, looks good. And the next day, the bank says, sorry, can we have that back? And what do they say? Sure? Or finders, keepers? What would you say?
+
+Some said, no. About five hundred million, they kept. And a judge said, that's fine. And then, two years later, a higher court said, no, give it back. So look twice, before you press the button. What's your worst click?
+
+Follow for Case two hundred and forty-one.
+
+### Sources
+
+Named in the video: NPR Planet Money, American Banker and Insurance Journal, 2020 to 2022
+
+- <https://www.npr.org/transcripts/1019909860>
+- <https://www.americanbanker.com/articles/citigroup-wins-appeal-in-500-million-revlon-transfer-case>
+- <https://www.insurancejournal.com/news/national/2022/09/12/684628.htm>
+
+## Case 241: You Bought Music. It Hacked Your Computer.
+
+File: `241-bought-music-hacked-computer.mp4`
+
+### Voice-over
+
+You buy a CD. You paid for it. You put it in your computer. And it hides something in there.
+
+America, 2005. The music company doesn't want you to copy the songs. So the CD puts a secret program on your computer. And it hides. So how many of these CDs were out there? Two million? Or twenty-two? Guess.
+
+Twenty-two million. And real hackers used the hole, to hide their own stuff in there. So the company sent out a cleaner, and that opened up even more holes. It ended up in court. And do you still have CDs at home?
+
+Follow for Case two hundred and forty-two.
+
+### Sources
+
+Named in the video: Sony BMG copy protection scandal, 2005, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Sony_BMG_copy_protection_rootkit_scandal>
+
+## Case 243: He Watched TV Until He Could Beat It
+
+File: `243-watched-tv-until-could-beat.mp4`
+
+### Voice-over
+
+It's a TV show, all luck. And this guy can't lose. The host's starting to sweat.
+
+It starts in Ohio, 1984. He sits in front of his TV, and watches the same show, again and again. The lights jump around, and you have to hit the button at the right time. And he sees something. They're not random. So how many patterns are there? Five? Or five thousand? Guess.
+
+Five. That's all. So he learned them by heart, and he went on the show. And he won $110,237. The network said, he's cheating. But he'd only paid attention. So they had to pay him. Fair, or not?
+
+Follow for Case two hundred and forty-four.
+
+### Sources
+
+Named in the video: Press Your Luck, CBS, 1984, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Press_Your_Luck_scandal>
+
+## Case 244: They Built A Fake Toll Booth On A Highway
+
+File: `244-built-fake-toll-booth-highway.mp4`
+
+### Voice-over
+
+You're driving down the highway, you pay the toll, and you drive on. And the toll booth's fake.
+
+It's Gujarat, India, 2023. Right next to the real toll, there's an old factory. And police say, some people opened a road right through it. And why did nobody complain? Did they charge double? Or half? Think like a driver.
+
+Half. Everybody was happy. A cheap road, no questions. And reports say, it went on for up to a year and a half. Then five people got a visit from the police. So if something's strangely cheap, ask why. Would you have paid?
+
+Follow for Case two hundred and forty-five.
+
+### Sources
+
+Named in the video: Deccan Herald, ETV Bharat and WION, December 2023
+
+- <https://www.deccanherald.com/india/gujarat/gujarat-police-book-five-for-running-fake-toll-plaza-2797038>
+- <https://www.etvbharat.com/english/state/gujarat/five-booked-for-setting-up-bogus-toll-plazas-on-national-highway-in-gujarats-morbi/na20231204210425897897494>
+- <https://www.wionews.com/trending/india-fake-toll-plaza-operating-for-18-months-in-gujarat-dupes-government-of-millions-in-taxes-667679>
