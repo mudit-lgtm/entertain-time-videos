@@ -1368,3 +1368,18 @@
 - Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
 - His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
 - Vintage Crosley Wood Table Radio, Model Number Unknown, 5 Vacuum Tubes (13252033284) by Joe Haupt (CC BY-SA 2.0)
+
+## 92-mere-angne-mein-jaya.mp4
+
+- His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
+- Columbia City Cinema main hall by Joe Mabel (CC BY-SA 3.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Holi colours by Nikolas Becker (CC BY-SA 3.0)
+- Farming India (202929337) by Ramkumar Radhakrishnan (CC0)
+- Marantz turntable, closeup on headshell by Paul Joseph (CC BY 2.0)
+- Gold Jhumka, Dogra Culture, Jammu by SpeakingArch (CC BY-SA 4.0)
+- Vintage Astatic Silver Eagle Microphone (14763565067) by Joe Haupt (CC BY-SA 2.0)
+- International Labour Day Edit-a-Thon - vintage microphone - WUOM radio station by Fourandsixty (CC BY-SA 4.0)
+- Vintage Crosley Wood Table Radio, Model Number Unknown, 5 Vacuum Tubes (13252033284) by Joe Haupt (CC BY-SA 2.0)
