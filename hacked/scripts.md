@@ -6631,3 +6631,205 @@ Follow for Case two hundred and fifty-eight.
 Named in the video: 2021 Facebook outage, via Wikipedia and The New York Times
 
 - <https://en.wikipedia.org/wiki/2021_Facebook_outage>
+
+## Case 242: He Sold The Eiffel Tower. Twice.
+
+File: `242-sold-eiffel-tower-twice.mp4`
+
+### Voice-over
+
+The Eiffel Tower's for sale. As scrap metal. And somebody buys it.
+
+Paris, 1925. A man in a nice suit invites the scrap dealers. He's got official paper, all fake. The tower's too expensive, he says. But shh, it's a secret. And one of them really pays. So when he finds out, does he call the police? Or does he keep quiet? What would you do?
+
+He keeps quiet. Because it's just so embarrassing. And that's why the con man comes back. And tries to sell it again. So if you got scammed, tell somebody. That's how it stops. Would you?
+
+Follow for Case two hundred and forty-three.
+
+### Sources
+
+Named in the video: Victor Lustig, 1925, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Victor_Lustig>
+
+## Case 258: He Tried To Buy A Fighter Jet With Pepsi Points
+
+File: `258-tried-buy-fighter-jet-pepsi.mp4`
+
+### Voice-over
+
+Pepsi makes a TV ad. Collect points, get a T-shirt. Get sunglasses. Get a fighter jet. And one guy says, okay.
+
+America, 1996. Nobody can drink that much Pepsi. But he reads the rules. And you can also buy the points. For ten cents. So he sends them a check, for about $700,000. And the jet's worth more than thirty million. And it goes to court. So what does the judge say? Give him the jet? Or, come on, it was a joke? You're the judge.
+
+It was a joke. No jet. And Pepsi changed the ad. A hundred times more points, and two little words: just kidding. So who was right?
+
+Follow for Case two hundred and fifty-nine.
+
+### Sources
+
+Named in the video: Leonard v. Pepsico, New York, 1999, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Leonard_v._Pepsico,_Inc.>
+
+## Case 259: The Teddy Bear Leaked 2 Million Voice Messages
+
+File: `259-teddy-bear-leaked-2-million.mp4`
+
+### Voice-over
+
+A child hugs her teddy bear, and tells it a secret. And the teddy bear tells everybody.
+
+It's February, 2017. It's a sweet idea. Mom's at work, or grandma's far away. They send a message, and the bear says it. And the child can talk back. So where are all these messages? In a safe? Or out in the open, on the internet? I hope you're sitting down.
+
+Out in the open. More than two million voice messages. And no lock on the door. And hackers found it, and asked for a ransom. So if a toy wants to go on the internet, ask why. Is there one in your house?
+
+Follow for Case two hundred and sixty.
+
+### Sources
+
+Named in the video: CloudPets breach, 2017, via Wikipedia and Have I Been Pwned
+
+- <https://en.wikipedia.org/wiki/CloudPets>
+- <https://www.troyhunt.com/data-from-connected-cloudpets-teddy-bears-leaked-and-ransomed-exposing-kids-voice-messages/>
+
+## Case 260: This Company Lost $440 Million In 45 Minutes
+
+File: `260-company-lost-440-million-45.mp4`
+
+### Voice-over
+
+They're losing ten million dollars. Every minute. And nobody knows how to stop it.
+
+New York, 2012. It's a trading company, with eight computers. Somebody installs the new software. On seven. And he forgets number eight. And then the market opens. So what does number eight do? Does it stop? Or does it start buying everything? Oh boy.
+
+Everything. An old, dead program wakes up. Four million trades, in forty-five minutes. They lost 440 million. And a few months later, the company was sold. So in your company, who checks number eight?
+
+Follow for Case two hundred and sixty-one.
+
+### Sources
+
+Named in the video: Knight Capital Group, August 2012, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Knight_Capital_Group>
+
+## Case 261: London's Best Restaurant Was His Garden Shed
+
+File: `261-londons-best-restaurant-garden-shed.mp4`
+
+### Voice-over
+
+The best restaurant in London is fully booked. And it doesn't exist. It's a shed, in a guy's garden.
+
+London, 2017. He used to write fake restaurant reviews, for money. And one day he thinks, what if the whole restaurant's fake? So he takes beautiful photos of the food. And what is it really? Real food? Or shaving foam? Mmm, delicious.
+
+Shaving foam. And dishwasher tablets. And his friends write the reviews. And it goes to number one, in all of London. And then he really opens, for one night. With one-pound ready meals. And some people wanted to come back. So do you still trust five stars?
+
+Follow for Case two hundred and sixty-two.
+
+### Sources
+
+Named in the video: The Shed at Dulwich, Vice, 2017, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/The_Shed_at_Dulwich>
+
+## Case 262: He Shook Wall Street From His Parents' House
+
+File: `262-shook-wall-street-parents-house.mp4`
+
+### Voice-over
+
+Wall Street's falling, and nobody knows why. A trillion dollars, gone, in minutes. And then it comes back.
+
+It's May, 2010. They look for years. The big banks? The robots? And then the police knock on a door, near London. So where was he working? In a big bank? Or at his parents' house? Guess.
+
+At his parents' house. One guy, one computer. He placed huge orders, that he never wanted, and pulled them back, to fool the robots. Prosecutors say, he was only one part of the crash. He'd made more than forty million. And he got one year, at home. So, a villain, or a genius?
+
+Follow for Case two hundred and sixty-three.
+
+### Sources
+
+Named in the video: US prosecutors on the 2010 Flash Crash, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/2010_flash_crash>
+
+## Case 263: A Copy Shop Worker Exposed A $100 Million Cheat
+
+File: `263-copy-shop-worker-exposed-100.mp4`
+
+### Voice-over
+
+A woman walks into a copy shop. She wants seven hundred and eighty pages scanned. And they're Ferrari's secrets.
+
+England, 2007. Her husband's a top engineer in Formula One. But not at Ferrari. At McLaren. And the guy behind the counter looks at the pages. So what does he do? Just copy them? Or call Italy? What would you do?
+
+He contacts Italy. Ferrari had no idea. And McLaren got a fine of 100 million dollars. The biggest ever, in sports. All those cameras, all those lawyers. And the little guy at the copy shop saw it. Would you have looked?
+
+Follow for Case two hundred and sixty-four.
+
+### Sources
+
+Named in the video: 2007 Formula One espionage case, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/2007_Formula_One_espionage_controversy>
+
+## Case 264: He Sold A Bank An Airport That Didn't Exist
+
+File: `264-sold-bank-airport-didnt-exist.mp4`
+
+### Voice-over
+
+He sells an airport to a bank. For two hundred and forty-two million dollars. And there's no airport.
+
+It's the nineties. A banker in Brazil gets an offer, from Nigeria. They're building a brand-new airport in the capital, they say. You can be part of it. And there's something in it for you, too. So he starts sending the bank's money. For how long? One payment? Or three years? Guess.
+
+Three years. And nobody ever flew over to look. It was one of the biggest bank frauds in history. So before you buy it, go there, and look. What's the biggest thing you've bought without seeing it?
+
+Follow for Case two hundred and sixty-five.
+
+### Sources
+
+Named in the video: Banco Noroeste fraud, 1995 to 1998, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Emmanuel_Nwude>
+
+## Case 265: A Movie Scared The President Into Action
+
+File: `265-movie-scared-president-into-action.mp4`
+
+### Voice-over
+
+A kid hacks into the army's computer, and almost starts a war. It's just a movie. And then the president watches it.
+
+Washington, 1983. It's called WarGames. And President Reagan can't stop thinking about it. And he asks his generals: could that really happen? And they go and check. And a week later, they come back. So what do they say? No way? Or, yes? Hold your breath.
+
+Yes. Technically, it's possible. And that's how America got its first presidential order on computer security. Because of a movie, with a kid and a phone. So which movie scared you, because it could be true?
+
+Follow for Case two hundred and sixty-six.
+
+### Sources
+
+Named in the video: WarGames and President Reagan, 1983, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/WarGames>
+
+## Case 266: The Crypto Queen Took $4 Billion And Vanished
+
+File: `266-crypto-queen-took-4-billion.mp4`
+
+### Voice-over
+
+She calls herself a queen. People give her four billion dollars. And then, she's gone.
+
+It starts in Sofia, Bulgaria. This coin's going to be bigger than Bitcoin, they say. And the price only goes up. And you make more, if you bring your friends. So what was behind the coin? A slow blockchain? Or none at all? Think about it.
+
+None. Just a database. They could type in any price they wanted. And in 2017, there's a secret warrant for her arrest. And she disappears. Her partner got twenty years. So if you only get rich by bringing friends, run. Did anybody ever offer you something like that?
+
+Follow for Case two hundred and sixty-seven.
+
+### Sources
+
+Named in the video: US prosecutors on OneCoin, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/OneCoin>
+- <https://en.wikipedia.org/wiki/Ruja_Ignatova>
