@@ -1610,3 +1610,19 @@
 - Clear empty glass bottle by Santeri Viinamäki (CC BY-SA 4.0)
 - Columbia City Cinema main hall by Joe Mabel (CC BY-SA 3.0)
 - His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
+
+## 107-lata-1983-world-cup.mp4
+
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- First banknote of independent India, one rupee, 1949 by Government of India (Public domain)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- Mohur of Shah Jahan (r. 1628-1658) LACMA M.77.55.12 (2 of 2) by LACMA (Public domain)
+- International Labour Day Edit-a-Thon - vintage microphone - WUOM radio station by Fourandsixty (CC BY-SA 4.0)
+- Vintage Philco Wood Table Radio, Model 40-120, 6 Tubes, Made In USA, Circa 1940 (14721227298) by Joe Haupt (CC BY-SA 2.0)
+- Vintage Astatic Silver Eagle Microphone (14763565067) by Joe Haupt (CC BY-SA 2.0)
+- Harmonium A instrument of India by Ishaan Gupta555505 (CC BY-SA 4.0)
+- Columbia City Cinema main hall by Joe Mabel (CC BY-SA 3.0)
+- Closeup Quarter Repeater by Jjcasalo (CC BY-SA 3.0)
+- Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
+- His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
