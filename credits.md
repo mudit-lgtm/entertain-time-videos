@@ -836,3 +836,16 @@
 - Closeup Quarter Repeater by Jjcasalo (CC BY-SA 3.0)
 - Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
 - Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+
+## 57-qutub-minar-dil-ka-bhanwar.mp4
+
+- Qutub Minar in Delhi 03-2016 by A.Savin (FAL)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
+- Qutb Minar with Neem Tree by Shikhers (CC BY-SA 4.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- India Gate illuminated at night, New Delhi 1 by Sanjib Chaudhary (CC BY-SA 4.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Art work on the wall of Qutb Minar Complex by Syed Sajidul Islam (CC BY-SA 4.0)
+- Fountain pen writing (literacy) by Petar Milošević (CC BY-SA 4.0)
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
