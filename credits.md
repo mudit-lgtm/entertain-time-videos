@@ -1832,3 +1832,21 @@
 - His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
 - 00 Walden Acoustic Guitar D310e body by Elmschrat (CC BY-SA 4.0)
 - Marantz turntable, closeup on headshell by Paul Joseph (CC BY 2.0)
+
+## 120-helen-burma-se-paidal.mp4
+
+- Railway Track India by Dr. Chinchu C. (CC BY-SA 4.0)
+- Great Himalaya view from Kufri, Shimla by Sharan.robinson (CC BY-SA 4.0)
+- The Intricate Mirror-Work of Sheesh Mahal (Lahore Fort) by Ahmarnadeem (CC BY-SA 3.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- Closeup of raging flames in a large bonfire. - Flickr - shixart1985 by Nenad Stojkovic (CC BY 2.0)
+- Snow-Kufri hills by Jeyasree S.B (CC BY-SA 4.0)
+- Train 2KP near Puruliya, India, 1987 (15224521942) by Wolfgang Gschnitzer (CC BY 2.0)
+- First banknote of independent India, one rupee, 1949 by Government of India (Public domain)
+- Fountain pen writing (literacy) by Petar Milošević (CC BY-SA 4.0)
+- Bells hanging on a tree at Tilinga Mandir, Tinisukia by Hiranmoy Boruah (CC BY-SA 3.0)
+- Howrah Bridge Evening by Pradip paswan (CC0)
+- His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Columbia City Cinema main hall by Joe Mabel (CC BY-SA 3.0)
+- Silver Dogri Jhumka with glass, possibly late 19th-early 20th century, Bilaspur by SpeakingArch (CC BY-SA 4.0)
