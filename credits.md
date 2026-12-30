@@ -1528,3 +1528,20 @@
 - Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
 - Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
 - Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
+
+## 102-jeetendra-heroine-ka-double.mp4
+
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Silver Dogri Jhumka with glass, possibly late 19th-early 20th century, Bilaspur by SpeakingArch (CC BY-SA 4.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Vintage Magnavox Horn Speaker, Made In USA, Circa 1920s (34558859652) by Joe Haupt (CC BY-SA 2.0)
+- Bullock ploughing sowing groundnut blackeyed peas Raichur Karnataka India.jp by Nanditha Gogate, WELL Labs (CC BY-SA 4.0)
+- Gold Jhumka, Dogra Culture, Jammu by SpeakingArch (CC BY-SA 4.0)
+- Succes vintage sewing machine by Uberprutser (CC BY-SA 3.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- Vintage Imperial Typewriter The Good Companion Close Up by Bhullargraphic (CC BY-SA 4.0)
+- Regal Cinema, Mumbai (25389) by DesiBoy101 (CC BY 4.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
