@@ -1495,3 +1495,18 @@
 - Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
 - Columbia City Cinema main hall by Joe Mabel (CC BY-SA 3.0)
 - Gold Jhumka, Dogra Culture, Jammu by SpeakingArch (CC BY-SA 4.0)
+
+## 100-madhubala-asli-zanjeer.mp4
+
+- Rusty Iron Chain - Kolkata 2011-04-01 0186 by Biswarup Ganguly (CC BY-SA 3.0)
+- Chains (14833828988) by XoMEoX (CC BY 2.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Mirror-work in Sheesh Mahal (Lahore Fort)  by MJBrohi (CC BY-SA 3.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Shaheed Island, Andamans, Night, Candle light in the dark by Vyacheslav Argenberg (CC BY 4.0)
+- Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
+- Entrance of an old haveli, Farrukhnagar by Ekabhishek (CC BY-SA 3.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- Gold Jhumka, Dogra Culture, Jammu by SpeakingArch (CC BY-SA 4.0)
