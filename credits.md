@@ -982,3 +982,20 @@
 - International Labour Day Edit-a-Thon - vintage microphone - WUOM radio station by Fourandsixty (CC BY-SA 4.0)
 - Closeup Quarter Repeater by Jjcasalo (CC BY-SA 3.0)
 - Harmonium A instrument of India by Ishaan Gupta555505 (CC BY-SA 4.0)
+
+## 67-rekha-khoon-bhari-maang.mp4
+
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Bush TV62 television set, UK, 1956 by electromechanic812291 (CC BY 2.0)
+- Vintage Imperial Typewriter The Good Companion Close Up by Bhullargraphic (CC BY-SA 4.0)
+- Mirror-work in Sheesh Mahal (Lahore Fort)  by MJBrohi (CC BY-SA 3.0)
+- Fountain pen writing (literacy) by Petar Milošević (CC BY-SA 4.0)
+- Mugger crocodile (Crocodylus palustris) by Charles J. Sharp (CC BY-SA 4.0)
+- The Intricate Mirror-Work of Sheesh Mahal (Lahore Fort) by Ahmarnadeem (CC BY-SA 3.0)
+- Brush-makeup-make-up-brushes (24244266921) by www.Pixel.la Free Stock Photos (CC0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- 070 Mugger crocodile in Ranthambore National Park Photo by Giles Laurent by Giles Laurent (CC BY-SA 4.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- Gold Jhumka, Dogra Culture, Jammu by SpeakingArch (CC BY-SA 4.0)
+- Columbia City Cinema main hall by Joe Mabel (CC BY-SA 3.0)
+- Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
