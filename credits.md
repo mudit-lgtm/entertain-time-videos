@@ -1337,3 +1337,18 @@
 - Mohur of Shah Jahan (r. 1628-1658) LACMA M.77.55.12 (2 of 2) by LACMA (Public domain)
 - Mumbai 03-2016 46 evening at Marine Drive by A.Savin (FAL)
 - Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+
+## 90-amitabh-koyla-khadan.mp4
+
+- Coal Mine by TripodStories- AB (CC BY-SA 4.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- Howrah Bridge Evening by Pradip paswan (CC0)
+- Vintage Imperial Typewriter The Good Companion Close Up by Bhullargraphic (CC BY-SA 4.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Mumbai 03-2016 46 evening at Marine Drive by A.Savin (FAL)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Bullock ploughing sowing groundnut blackeyed peas Raichur Karnataka India.jp by Nanditha Gogate, WELL Labs (CC BY-SA 4.0)
+- Fountain pen writing (literacy) by Petar Milošević (CC BY-SA 4.0)
+- Closeup of raging flames in a large bonfire. - Flickr - shixart1985 by Nenad Stojkovic (CC BY 2.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
