@@ -6833,3 +6833,204 @@ Named in the video: US prosecutors on OneCoin, via Wikipedia
 
 - <https://en.wikipedia.org/wiki/OneCoin>
 - <https://en.wikipedia.org/wiki/Ruja_Ignatova>
+
+## Case 267: The First Ransomware Came In The Mail
+
+File: `267-first-ransomware-came-mail.mp4`
+
+### Voice-over
+
+The first ransomware ever didn't come by email. It came in an envelope. With a stamp.
+
+It's 1989. People get a floppy disk in the mail. It's about health. They put it in, it works, everything's fine. So they forget about it. But the disk's counting. Every time you turn on your computer. So when does it strike? After nine times? Or ninety? Tick, tock.
+
+Ninety. And then your files are locked. And you should send a hundred and eighty-nine dollars, to a post office box in Panama. And who did they arrest? A scientist, from Harvard. But he was never put on trial. So would you plug in a free USB stick today?
+
+Follow for Case two hundred and sixty-eight.
+
+### Sources
+
+Named in the video: AIDS Info Disk trojan, 1989, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/AIDS_(Trojan_horse)>
+
+## Case 268: He Mixed Up Two Numbers. It Cost $347 Million.
+
+File: `268-mixed-up-two-numbers-cost.mp4`
+
+### Voice-over
+
+He only mixes up two numbers. And it costs three hundred and forty-seven million dollars.
+
+Tokyo, 2005. A trader wants to sell one share, for six hundred and ten thousand yen. So what does he type? Six hundred and ten thousand shares, for one yen? Or one share, for one yen? Oh no.
+
+Six hundred and ten thousand shares, for one yen. Each. Less than a penny. And they press cancel, and cancel. And the exchange's computer says, no. And three bosses of the exchange had to go. So, what's your most expensive typo?
+
+Follow for Case two hundred and sixty-nine.
+
+### Sources
+
+Named in the video: Tokyo Stock Exchange and Mizuho, December 2005, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Tokyo_Stock_Exchange>
+- <https://en.wikipedia.org/wiki/Fat-finger_error>
+
+## Case 269: A Wall Of Lava Lamps Protects The Internet
+
+File: `269-wall-lava-lamps-protects-internet.mp4`
+
+### Voice-over
+
+A part of the internet is protected by lava lamps. I'm not joking.
+
+They're in an office lobby in San Francisco. And here's the problem. To make a secret code, you need something random. And computers are terrible at random. They always follow a rule. And a hacker can guess a rule. So what are the lamps for? To relax? Or to make the codes? Look at the bubbles.
+
+To make codes. A camera films the wall. And the bubbles never look the same twice. And out of that comes a number, that nobody can guess. And if somebody walks in front? Even better. So how random is your password? Is it your dog?
+
+Follow for Case two hundred and seventy.
+
+### Sources
+
+Named in the video: Cloudflare and Lavarand, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Lavarand>
+
+## Case 270: He "Sold" The Taj Mahal
+
+File: `270-sold-taj-mahal.mp4`
+
+### Voice-over
+
+He sells the Taj Mahal. And then he sells the parliament. And they say, he did it more than once.
+
+It's India, in the last century. They called him Natwarlal. And his weapon was a pen. He could copy almost any signature, they say. And they caught him, many times. So did he stay in prison? Or did he walk out? What do you think?
+
+He walked out. Again and again. He was famous for his escapes. And how much of it's really true? Nobody knows exactly. Maybe that was his best trick. So before you pay, check who really owns it. What would you buy? The Taj Mahal, or the Eiffel Tower?
+
+Follow for Case two hundred and seventy-one.
+
+### Sources
+
+Named in the video: The legend of Natwarlal, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Natwarlal>
+
+## Case 271: The Car Knew When It Was Being Tested
+
+File: `271-car-knew-when-being-tested.mp4`
+
+### Voice-over
+
+The car knows, this is a test. So it behaves. And when the test's over, it stops.
+
+It's Volkswagen, from Germany. They sell a clean diesel. And in the lab, it really is clean. Perfect numbers. But out on the road, it's dirty. So what's the trick? Better fuel in the lab? Or a secret program? Think.
+
+A secret program. It turned the cleaning on, only during the test. And it was in 11 million cars. On the road, up to forty times more than allowed. So be honest. Do you behave better, when somebody's watching?
+
+Follow for Case two hundred and seventy-two.
+
+### Sources
+
+Named in the video: US Environmental Protection Agency, September 2015, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Volkswagen_emissions_scandal>
+
+## Case 272: He Bought Pudding And Flew For Free For Years
+
+File: `272-bought-pudding-flew-free-years.mp4`
+
+### Voice-over
+
+His whole house is full of pudding. And because of that, he can fly around the world. Many times.
+
+California, 1999. He's in the supermarket, and he sees an offer. Send in the labels, get free miles. And he stops, and does the math. The miles are worth more than the pudding. So is it a mistake? Or a gold mine? Run to the shelf.
+
+A gold mine. He buys thousands of cups. And he gets 1,253,000 miles. And the airline had to accept it. So when did you last do the math on a special offer?
+
+Follow for Case two hundred and seventy-three.
+
+### Sources
+
+Named in the video: David Phillips and Healthy Choice, 1999, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/David_Phillips_(entrepreneur)>
+
+## Case 273: He Moved The Whole Market With Worthless Paper
+
+File: `273-moved-whole-market-worthless-paper.mp4`
+
+### Voice-over
+
+He takes a worthless piece of paper to a bank. And they give him millions. And he does it again, and again.
+
+It's Bombay, 1992. He's the star of the stock market. Whatever he buys, goes up. He drives the best car in town. But whose money was it? His own? Or the banks' money? What do you say?
+
+The banks' money. With bank receipts, that had nothing behind them. And then a journalist starts asking questions. And it all falls down. And after that, India got new rules. So if somebody's always winning, do you ask how?
+
+Follow for Case two hundred and seventy-four.
+
+### Sources
+
+Named in the video: 1992 Indian securities scam, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/1992_Indian_stock_market_scam>
+
+## Case 274: They Fooled An Army With Balloon Tanks
+
+File: `274-fooled-army-balloon-tanks.mp4`
+
+### Voice-over
+
+There's a whole army, over there. Hundreds of tanks. And they're all balloons.
+
+It's Europe, 1944. Eleven hundred American soldiers. And their weapon's a big show. They blow up rubber tanks, and put them in a field. But a tank's loud. So what do they do about that? Nothing? Or giant loudspeakers? Listen.
+
+Giant loudspeakers. Playing the sound of tanks, all night long. And fake radio messages, too. They did it more than twenty times. And for fifty years, they weren't allowed to talk about it. So how much in your feed is just a balloon?
+
+Follow for Case two hundred and seventy-five.
+
+### Sources
+
+Named in the video: The Ghost Army, 1944 to 1945, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Ghost_Army>
+
+## Case 275: The Airline Blamed Its Own Robot. And Lost.
+
+File: `275-airline-blamed-own-robot-lost.mp4`
+
+### Voice-over
+
+The airline's robot makes you a promise. And the airline says, that wasn't us. That was the robot.
+
+It's Vancouver, Canada. A man has to fly to a funeral. And he asks the chatbot about the special price. Buy the ticket now, it says, and get the money back later. So was that true? Or did the robot just make it up? Guess.
+
+It made it up. And the airline says, no money. The robot's responsible for itself. And the tribunal said, no. It's your website, it's your robot, you pay. So always take a screenshot. Would you trust a robot with your money?
+
+Follow for Case two hundred and seventy-six.
+
+### Sources
+
+Named in the video: Moffatt v. Air Canada, February 2024, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Moffatt_v._Air_Canada>
+
+## Case 276: 38 Minutes To Live. And It Was A Mistake.
+
+File: `276-38-minutes-live-mistake.mp4`
+
+### Voice-over
+
+You're on vacation, on the beach. And your phone says, a missile's coming. This is not a drill.
+
+Hawaii, 2018. It's Saturday morning. People run. They call their kids. They say goodbye. So who was it? Hackers? Or somebody at work, during a drill? What do you think?
+
+Somebody at work. It was a drill, and the real alarm went out. And do you know how long it took them to say, sorry, false alarm? 38 minutes. So if you had thirty-eight minutes, who would you call?
+
+Follow for Case two hundred and seventy-seven.
+
+### Sources
+
+Named in the video: 2018 Hawaii false missile alert, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/2018_Hawaii_false_missile_alert>
