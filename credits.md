@@ -1199,3 +1199,17 @@
 - Vintage Imperial Typewriter The Good Companion Close Up by Bhullargraphic (CC BY-SA 4.0)
 - Regal Cinema, Mumbai (25389) by DesiBoy101 (CC BY 4.0)
 - Vintage Crosley Wood Table Radio, Model Number Unknown, 5 Vacuum Tubes (13252033284) by Joe Haupt (CC BY-SA 2.0)
+
+## 81-kbc-amitabh-london.mp4
+
+- Bush TV62 television set, UK, 1956 by electromechanic812291 (CC BY 2.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- First banknote of independent India, one rupee, 1949 by Government of India (Public domain)
+- Vintage Rank-Arena television set (Model C1210) (25065374823) by Matthew Paul Argall (CC BY 2.0)
+- Heritage Bungalow in Bandra. by Rudolph.A.Furtado (CC0)
+- Closeup Quarter Repeater by Jjcasalo (CC BY-SA 3.0)
+- Fountain pen writing (literacy) by Petar Milošević (CC BY-SA 4.0)
+- Marine Drive Sea View, Mumbai by Saishna96 (CC BY-SA 4.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Mumbai 03-2016 46 evening at Marine Drive by A.Savin (FAL)
+- Vintage Imperial Typewriter The Good Companion Close Up by Bhullargraphic (CC BY-SA 4.0)
