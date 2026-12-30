@@ -49,4 +49,14 @@ P={k:v.split() for k,v in {
 48:"can stage bells2 candle1 hall bells diya mohur1 bus:.8 redford neg candle2 proj1",
 49:"spoon hmv:.7 harm radio1 glass fire1 bottle comb rains rain chai2 spoon instr",
 50:"howrah kreml kreml2 can proj1 redford mic3 kreml howrah pen hall sunset kreml2",
-51:"stage can neg pen rain fire1 cst redford type jhumka3 proj1 hall sunset tv1"}.items()}
+51:"stage can neg pen rain fire1 cst redford type jhumka3 proj1 hall sunset tv1",
+52:"fire1 plough:.5 farm fire2 fire3 fire1 candle1 camera fire2 candle2 diya jhumka1:.9 fire3 proj1",
+53:"udai2 can proj1 udai1 stage neg pen jhumka2 redford sunset udai2 mic2 haveli:.35 hmv:.7",
+54:"radio1 can radio2 candle1 pen hmv:.7 proj1 neg phone1 mic1 mic3 mic2 watch redford harm",
+55:"rama1 rama3 rama2 rama1 can rama3 plough:.5 camera hmv:.7 diya redford rama1 rama2 stage",
+56:"toy1 stage himal toy2 toy3 can pen camera watch toy1 redford toy3 proj1 toy2",
+57:"qutb2 can hmv:.7 qutb1 proj1 qutb2 igate camera qutb3 pen redford qutb1 qutb2",
+58:"gul1 hmv:.7 can neg redford proj1 instr gul3 hall gul3 gul2 gul1 kufri gul3",
+59:"shik2 shik1:.85 hmv:.7 can shik2 shik3 shik2 shik1:.85 shik3 dal1 kufri dal2 shik2",
+60:"tonga2 can camera tonga bus:.8 neg tonga2 redford proj1 hall mohur1 stage can tonga chai",
+61:"farm plough:.5 camera type phone1 neg redford bhuj1 bhuj2 bhuj2 farm mic1 can plough:.5 proj1"}.items()}

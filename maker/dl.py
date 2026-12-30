@@ -107,6 +107,28 @@ F={
 "bottle2":("Clear empty glass bottle.jpg",3648,"Santeri Viinamäki","CC BY-SA 4.0"),
 "track":("Railway Track India.jpg",1536,"Dr. Chinchu C.","CC BY-SA 4.0"),
 "imam3":("The long balcony suited for an evening walk of the nawabs after a tiring day , imambara.JPG",2304,"Amritamitraghosh","CC BY-SA 3.0"),
+"rama1":("Ramadevara Betta Hill (1), Karnataka.png",3024,"Srishti Sethi","CC BY-SA 4.0"),
+"rama2":("Ramadevara Betta Hill (2), Karnataka.png",3024,"Srishti Sethi","CC BY-SA 4.0"),
+"rama3":("Ramanagara .jpg",2430,"KshitizBathwal","CC BY-SA 4.0"),
+"toy1":("Darjeeling Himalayan Railway,toy train (8).jpg",3326,"Syed Sajidul Islam","CC BY-SA 4.0"),
+"toy2":("Darjeeling Himalayan Railway,toy train (9).jpg",2989,"Syed Sajidul Islam","CC BY-SA 4.0"),
+"toy3":("Darjeeling Himalayan Railway,toy train (2).jpg",5922,"Syed Sajidul Islam","CC BY-SA 4.0"),
+"qutb1":("Qutb Minar with Neem Tree.jpg",3000,"Shikhers","CC BY-SA 4.0"),
+"qutb2":("Qutub Minar in Delhi 03-2016.jpg",2755,"A.Savin","FAL"),
+"qutb3":("Art work on the wall of Qutb Minar Complex.jpg",5454,"Syed Sajidul Islam","CC BY-SA 4.0"),
+"udai1":("Taj Lake Palace Udaipur from City Palace.jpg",5556,"Navneet Sharma","CC BY-SA 4.0"),
+"udai2":("Lake Pichola at sunset, Udaipur, Rajasthan, India.jpg",7953,"UnpetitproleX","CC BY-SA 4.0"),
+"gul1":("Snow Clad Hut in Gulmarg, Jammu & Kashmir.jpg",4928,"Zahoor Bhat","CC BY-SA 4.0"),
+"gul2":("Snow at Gulmarg, Kashmir.jpg",4080,"Ask6626","CC BY-SA 4.0"),
+"gul3":("Hotel Highlands Park Gulmarg.jpg",757,"SR Sajid Rauf","CC BY-SA 4.0"),
+"shik1":("Empty shikara on Dal Lake, Srinagar, India 2013-08-23 (flickr 9967093983).jpg",5021,"Fulvio Spada","CC BY-SA 2.0"),
+"shik2":("A traditional Kashmiri shikara. Dal Lake in Srinagar, Jammu and Kashmir, India.jpg",4000,"Jyoti Chiring","CC0"),
+"shik3":("Dal Lake, Srinagar, Jammu and Kashmir.jpg",5184,"Dashrathgoyal85","CC BY-SA 4.0"),
+"tonga":("Tanga (carriage).jpg",5152,"Shariful iea","CC BY-SA 4.0"),
+"tonga2":("Kashmiri Tonga in the Age of Modern Cars.jpg",1784,"Aqass","CC0"),
+"bhuj1":("Prag Mahal, Bhuj, Kachchh, Gujarat - panoramio.jpg",3872,"Raman Patel","CC BY 3.0"),
+"bhuj2":("2018-07-18 kutch mud work.jpg",3000,"b sarangi","CC0"),
+"bat":("Kashmir willow Cricket Bat.jpg",2352,"Arv94","CC BY-SA 4.0"),
 }
 if __name__=="__main__":
     for k,(n,w,by,l) in F.items():
@@ -123,7 +145,7 @@ if __name__=="__main__":
                 if e.code!=429: break
                 time.sleep(int(e.headers.get("Retry-After") or 15)+2)
         time.sleep(4)
-    ks=[k for k in list(F)[93:] if os.path.exists(f"lib/{k}.jpg")]
+    ks=[k for k in list(F)[106:] if os.path.exists(f"lib/{k}.jpg")]
     S=Image.new("RGB",(8*240,4*330))
     from PIL import ImageDraw
     for i,k in enumerate(ks):

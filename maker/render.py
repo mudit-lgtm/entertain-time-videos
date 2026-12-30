@@ -100,10 +100,15 @@ def textlayer(lines,small,pal,photo):
         w=dr.textlength(small,font=sf);yy=y+lh*len(lines)+66
         dr.rounded_rectangle((W/2-w/2-34,yy-48,W/2+w/2+34,yy+48),24,fill=l+(255,));dr.text((W/2,yy+4),small,font=sf,fill=d+(255,),anchor="mm")
     return np.asarray(im)
+REAL={"rama":"असली जगह: रामनगर, कर्नाटक","toy":"असली टॉय ट्रेन: दार्जिलिंग","qutb":"असली जगह: क़ुतुब मीनार, दिल्ली","udai":"असली जगह: उदयपुर","gul3":"असली होटल: हाईलैंड्स पार्क, गुलमर्ग","gul":"असली जगह: गुलमर्ग","shik":"असली जगह: डल झील, श्रीनगर","dal":"असली जगह: डल झील, श्रीनगर","bhuj1":"असली जगह: भुज, गुजरात"}
+def real(k): return REAL.get(k) or REAL.get(k.rstrip("0123456789"))
 def credit(l,p):
     if not p: return l
     _,_,by,lic=LIB[p.split(":")[0]];im=Image.fromarray(l.copy());dr=ImageDraw.Draw(im)
-    dr.text((W/2,1120),f"प्रतीकात्मक फ़ोटो: {by} / Wikimedia Commons ({lic})",font=font("Baloo2",28,500),fill=(255,255,255,190),anchor="mm",stroke_width=2,stroke_fill=(0,0,0,150));return np.asarray(im)
+    rl=real(p.split(":")[0])
+    if rl:
+        lf=font("Baloo2",42,700);w=dr.textlength(rl,font=lf);dr.rounded_rectangle((W/2-w/2-24,1022,W/2+w/2+24,1088),18,fill=(0,0,0,165));dr.text((W/2,1057),rl,font=lf,fill=(255,255,255,255),anchor="mm")
+    dr.text((W/2,1120),f"{'फ़ोटो' if rl else 'प्रतीकात्मक फ़ोटो'}: {by} / Wikimedia Commons ({lic})",font=font("Baloo2",28,500),fill=(255,255,255,190),anchor="mm",stroke_width=2,stroke_fill=(0,0,0,150));return np.asarray(im)
 def caps(ws):
     g=[];cur=[]
     for w in ws:
