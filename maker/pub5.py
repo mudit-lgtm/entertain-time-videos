@@ -45,6 +45,23 @@ M={
 102:("Jeetendra Pehle Heroine ke Double Bane! | वी. शांताराम","छोटा काम कोई नहीं होता।","#shorts #jeetendra #motivation","jeetendra,v shantaram,sandhya,sehra,bollywood struggle story"),
 103:("Dharmendra ne Raat Bhar Phone Kiya! | आनंद, राजेश खन्ना","मेरी आनंद कहां है? धरम जी का मज़ेदार क़िस्सा।","#shorts #dharmendra #rajeshkhanna","dharmendra,anand 1971,rajesh khanna,hrishikesh mukherjee,funny bollywood story"),
 104:("Ek Film me 9 Role! | संजीव कुमार और दिलीप कुमार","दिलीप साहब ने कहा, इसे संजीव कुमार से कराइए।","#shorts #sanjeevkumar #dilipkumar","sanjeev kumar,dilip kumar,naya din nai raat,jaya bachchan,nine roles"),
+105:("Hero Sach me Rickshaw Kheenchne Laga! | बलराज साहनी","नंगे पैर, तपती सड़क, और एक अमर फ़िल्म।","#shorts #balrajsahni #oldbollywood","balraj sahni,do bigha zamin,bimal roy,kolkata,classic hindi film"),
+106:("Bus Conductor Bana Comedy King! | जॉनी वॉकर, गुरु दत्त","पर्दे का शराबी, जिसने कभी शराब नहीं छुई।","#shorts #johnnywalker #gurudutt","johnny walker,guru dutt,balraj sahni,baazi 1951,comedy"),
+107:("Lata ji ne Team India ke liye Muft Gaaya! | 1983 वर्ल्ड कप","जब बोर्ड के पास इनाम के पैसे नहीं थे।","#shorts #latamangeshkar #worldcup1983","lata mangeshkar,1983 world cup,kapil dev,bcci,cricket"),
+108:("Cigarette ki Panni par Likha Gaya Geet! | ऐ मेरे वतन के लोगों","कवि प्रदीप, लता जी और एक अमर गीत।","#shorts #latamangeshkar #patriotic","ae mere watan ke logon,kavi pradeep,lata mangeshkar,desh bhakti,c ramchandra"),
+109:("Ek Gaane ke liye Mahino Sitar Seekha! | दिलीप कुमार","कोहिनूर के एक गाने के पीछे की मेहनत।","#shorts #dilipkumar #mohammedrafi","dilip kumar,kohinoor 1960,sitar,naushad,mohammed rafi"),
+110:("Manna Dey Gaana Chhodkar Bhaag Rahe The! | भीमसेन जोशी","डर के आगे ही जीत होती है।","#shorts #mannadey #bhimsenjoshi","manna dey,bhimsen joshi,basant bahar,ketaki gulab juhi,shankar jaikishan"),
+111:("Dulha Darzi Nahi, Sangeetkar Tha! | नौशाद की शादी","अपनी ही शादी में अपना ही गाना, और दूल्हा चुप।","#shorts #naushad #oldsongs","naushad,rattan 1944,wedding story,mughal e azam,old songs"),
+112:("Sahab se Kaho Rupa Aayi Hai! | ज़ीनत अमान, राज कपूर","रोल मांगा नहीं, बनकर दिखा दिया।","#shorts #zeenataman #rajkapoor","zeenat aman,raj kapoor,satyam shivam sundaram,rupa,casting story"),
+113:("Paris se Aaya Pyar ka Telegram! | ऋषि कपूर और नीतू सिंह","दोस्ती, दूरी और एक टेलीग्राम।","#shorts #rishikapoor #neetukapoor","rishi kapoor,neetu kapoor,love story,kashmir,telegram"),
+114:("Dharmendra aur Amitabh ko Daant Padi! | असरानी का सूट","चुपके चुपके के सेट का मज़ेदार क़िस्सा।","#shorts #dharmendra #amitabhbachchan","dharmendra,amitabh bachchan,asrani,hrishikesh mukherjee,chupke chupke"),
+115:("Amitabh ki Pehli Kamai: Sirf 300 Rupaye! | भुवन शोम","चेहरे की नहीं, आवाज़ की कमाई।","#shorts #amitabhbachchan #motivation","amitabh bachchan,bhuvan shome,mrinal sen,first salary,struggle story"),
+116:("Amitabh ko Radio par Kaam Nahi Mila! | अमीन सयानी","एक दरवाज़ा बंद हुआ, तो आसमान खुल गया।","#shorts #amitabhbachchan #ameensayani","amitabh bachchan,ameen sayani,binaca geetmala,all india radio,struggle story"),
+117:("103 Bukhar me Baarish ka Dance! | श्रीदेवी, चालबाज़","पर्दे पर मस्ती, और बदन में बुख़ार।","#shorts #sridevi #sarojkhan","sridevi,chaalbaaz,saroj khan,rain song,pankaj parashar"),
+118:("Madhuri Chhupkar Apni Film Dekhne Gayi! | एक दो तीन, तेज़ाब","और सिर पर सिक्के बरसने लगे।","#shorts #madhuridixit #sarojkhan","madhuri dixit,ek do teen,tezaab,saroj khan,90s bollywood"),
+119:("Pita ne Bete ki Dhun Le Li! | आर डी बर्मन और एस डी बर्मन","थिएटर में बैठे पंचम दा चौंक गए।","#shorts #rdburman #sdburman","rd burman,sd burman,funtoosh,pancham da,dev anand"),
+120:("Burma se Paidal Aayi, Bani Dance Queen! | हेलन की कहानी","जंगल, भूख, जंग, और फिर एक गाना।","#shorts #helen #oldbollywood","helen,mera naam chin chin chu,howrah bridge,burma,struggle story"),
+121:("Kishore se Saavdhaan! Ghar ke Bahar Board | किशोर कुमार","मस्ती के पीछे एक अकेला इंसान।","#shorts #kishorekumar #kishoreda","kishore kumar,beware of kishore,funny story,old singer,khandwa"),
 }
 def sh(*a): subprocess.run(a,cwd=R,check=True)
 def go(a,b):
