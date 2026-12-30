@@ -1695,3 +1695,21 @@
 - Mirror-work in Sheesh Mahal (Lahore Fort)  by MJBrohi (CC BY-SA 3.0)
 - The long balcony suited for an evening walk of the nawabs after a tiring day , imambara by Amritamitraghosh (CC BY-SA 3.0)
 - Vintage Magnavox Horn Speaker, Made In USA, Circa 1920s (34558859652) by Joe Haupt (CC BY-SA 2.0)
+
+## 112-zeenat-rupa-aayi-hai.mp4
+
+- Entrance of an old haveli, Farrukhnagar by Ekabhishek (CC BY-SA 3.0)
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+- Brush-makeup-make-up-brushes (24244266921) by www.Pixel.la Free Stock Photos (CC0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Farming India (202929337) by Ramkumar Radhakrishnan (CC0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- Mirror-work in Sheesh Mahal (Lahore Fort)  by MJBrohi (CC BY-SA 3.0)
+- Silver Dogri Jhumka with glass, possibly late 19th-early 20th century, Bilaspur by SpeakingArch (CC BY-SA 4.0)
+- Blush - A selection of makeup brushes by Kandance (CC BY-SA 2.0 TW)
+- Golden mirror (France) by Tangopaso (Public domain)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- Mohur of Shah Jahan (r. 1628-1658) LACMA M.77.55.12 (2 of 2) by LACMA (Public domain)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- Columbia City Cinema main hall by Joe Mabel (CC BY-SA 3.0)
