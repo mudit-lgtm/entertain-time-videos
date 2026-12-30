@@ -904,3 +904,19 @@
 - International Labour Day Edit-a-Thon - vintage microphone - WUOM radio station by Fourandsixty (CC BY-SA 4.0)
 - 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
 - Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+
+## 62-amitabh-aaina-scene.mp4
+
+- Golden mirror (France) by Tangopaso (Public domain)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Scissors and comb placed on a wooden surface in a grooming area in a salon during the day by Shixart1985 (CC BY 2.0)
+- Closeup Quarter Repeater by Jjcasalo (CC BY-SA 3.0)
+- Dornbirn-Glass bottles-01ASD by Asurnipal (CC BY-SA 4.0)
+- Shaheed Island, Andamans, Night, Candle light in the dark by Vyacheslav Argenberg (CC BY 4.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- Vintage Imperial Typewriter The Good Companion Close Up by Bhullargraphic (CC BY-SA 4.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
