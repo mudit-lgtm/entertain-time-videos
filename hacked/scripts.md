@@ -7278,3 +7278,244 @@ Follow for Case two hundred and eighty-nine.
 Named in the video: The Telgi stamp paper scam, via Wikipedia
 
 - <https://en.wikipedia.org/wiki/Abdul_Karim_Telgi>
+
+## Case 289: One Hacked Message Pulled America Into A War
+
+File: `289-hacked-message-pulled-america-into.mp4`
+
+### Voice-over
+
+It's one secret message. All numbers. And somebody's reading along.
+
+Berlin, 1917. Germany writes to Mexico. If America joins the war, fight with us. And you'll get Texas, New Mexico, and Arizona. But the British have cracked the code. And now they've got a problem. How do you show it to America, without giving yourself away? What do they say? We hacked it? Or, we bought it in Mexico? Think like a spy.
+
+We bought it, in Mexico. And that was even half true. And everybody thinks, it's a fake. And then the German minister says, no, no, it's true. A few weeks later, America was in the war. So who's reading your messages?
+
+Follow for Case two hundred and ninety.
+
+### Sources
+
+Named in the video: The Zimmermann Telegram, 1917, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Zimmermann_telegram>
+
+## Case 290: They Stole $18 Million Of Maple Syrup
+
+File: `290-stole-18-million-maple-syrup.mp4`
+
+### Voice-over
+
+They don't steal gold. They steal maple syrup. For eighteen million dollars.
+
+It's Quebec, Canada. And yes, Canada's really got a secret syrup reserve. Thousands and thousands of barrels, in a warehouse. And hardly anybody checks. So they take the barrels, pump out the syrup, and bring them back. But empty? Or full of something else? Clever, clever.
+
+Full of water. So they weigh the same. And later, they got lazy, and just left them empty. And then an inspector climbs up on the barrels, and notices, they're empty. So don't just count the boxes. Look inside. What would you steal, syrup or gold?
+
+Follow for Case two hundred and ninety-one.
+
+### Sources
+
+Named in the video: Quebec maple syrup theft, 2011 to 2012, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Great_Canadian_Maple_Syrup_Heist>
+
+## Case 291: The Robot That Turned Bad In 16 Hours
+
+File: `291-robot-turned-bad-16-hours.mp4`
+
+### Voice-over
+
+They built a robot, that was friendly and funny, like a teenager. And after sixteen hours, they had to pull the plug.
+
+It's March, 2016. Microsoft puts a chatbot on Twitter. And it learns from the people who talk to it. The more you chat, the smarter it gets. But hey, it's the internet. So what did people teach it? Good manners? Or terrible things? You know the internet.
+
+The most terrible things. And it repeated them, to the whole world. Ninety-six thousand posts, in less than a day. And a week later, it came back online. By accident. And it went crazy again. So a robot's only as good as its teachers. What would you teach it first?
+
+Follow for Case two hundred and ninety-two.
+
+### Sources
+
+Named in the video: Microsoft's Tay chatbot, March 2016, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Tay_(chatbot)>
+
+## Case 292: He Confessed A Billion Dollar Lie In A Letter
+
+File: `292-confessed-billion-dollar-lie-letter.mp4`
+
+### Voice-over
+
+The boss of a giant company writes a letter. And it says: the money isn't there. It never was.
+
+Hyderabad, India, 2009. It's one of India's biggest software companies. A superstar. Everybody wants to work there. And the books say, there's a mountain of cash in the bank. So where is it really? In another bank? Or nowhere? Oh dear.
+
+Nowhere. It was only on paper. More than a billion dollars. And investigators said, even thirteen thousand of the workers didn't exist. A court gave him seven years. So if the numbers look perfect, call the bank, and ask. Do you trust perfect numbers?
+
+Follow for Case two hundred and ninety-three.
+
+### Sources
+
+Named in the video: The Satyam scandal, January 2009, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Satyam_scandal>
+
+## Case 293: He Jumped Out Of A Plane With $200,000
+
+File: `293-jumped-out-plane-200000.mp4`
+
+### Voice-over
+
+He's wearing a suit and a tie. He's got two hundred thousand dollars. And he jumps out of a plane, and he's gone. Until today.
+
+America, 1971. He says he's got a bomb. He wants the money, and four parachutes. And he lets all the passengers go. And then it's back in the air. It's night, it's raining, and he opens the door at the back. And he jumps. So, did he make it? Or not? What do you think?
+
+Nobody knows. They never found him. But nine years later, a little boy's digging at the river. And he finds a few bundles of the money. The FBI searched for forty-five years. And then they stopped. So, tell me. Did he survive?
+
+Follow for Case two hundred and ninety-four.
+
+### Sources
+
+Named in the video: The D. B. Cooper hijacking, November 1971, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/D._B._Cooper>
+
+## Case 294: He Paid 10,000 Bitcoin For Two Pizzas
+
+File: `294-paid-10000-bitcoin-two-pizzas.mp4`
+
+### Voice-over
+
+He orders two pizzas. And he pays with ten thousand bitcoin. Yes. Ten thousand.
+
+Florida, 2010. Bitcoin's brand new. And nobody's ever really bought anything with it. So he writes on a forum: who'll get me two pizzas? And somebody says, okay, I'll do it. So how much was all that bitcoin worth, on that day? About forty dollars? Or four thousand? Sit down first.
+
+About forty dollars. A fair price, for two pizzas. And years later, the same coins were worth hundreds of millions. But somebody had to be the first. Without that pizza, maybe it's all worth nothing. So, was he stupid, or a legend?
+
+Follow for Case two hundred and ninety-five.
+
+### Sources
+
+Named in the video: The bitcoin pizza, May 22, 2010, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Laszlo_Hanyecz>
+- <https://en.wikipedia.org/wiki/History_of_bitcoin>
+
+## Case 295: He Won A Million. Then They Heard The Coughs.
+
+File: `295-won-million-heard-coughs.mp4`
+
+### Voice-over
+
+He's sitting there, playing for a million pounds. And every time he says the right answer, somebody has to cough.
+
+England, 2001. It's Who Wants to Be a Millionaire. And he's strange. He says all four answers out loud. And then he changes his mind. And he wins. And then they listen to the tape. So how many coughs were on it, that night? Nineteen? Or a hundred and ninety-two? Ahem.
+
+A hundred and ninety-two. And nineteen of them, the prosecutors said, were a signal. The jury said, guilty. No million. And he says to this day, I didn't hear any coughs. So what do you think? Was it a signal? Or just a cold?
+
+Follow for Case two hundred and ninety-six.
+
+### Sources
+
+Named in the video: Who Wants to Be a Millionaire trial, London, 2003, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Charles_Ingram>
+
+## Case 296: A Sandwich Solved A $100 Million Diamond Heist
+
+File: `296-sandwich-solved-100-million-diamond.mp4`
+
+### Voice-over
+
+They steal a hundred million dollars in diamonds. It's the perfect heist. And then, there's this sandwich.
+
+Antwerp, Belgium, 2003. The vault's got heat sensors, radar, a magnetic lock. Nobody gets in there. So how do you trick a heat sensor? With a laser? Or with hairspray? Look in your bathroom.
+
+Hairspray. And they walk out with everything. And then they throw their trash by the road. And a man finds it, and he's annoyed, and he calls the police. And in there, there's a half-eaten salami sandwich. With DNA on it. And the diamonds? Most of them are still gone. So where would you hide them?
+
+Follow for Case two hundred and ninety-seven.
+
+### Sources
+
+Named in the video: The Antwerp diamond heist, February 2003, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Antwerp_diamond_heist>
+
+## Case 297: The $9 Billion Machine That Didn't Work
+
+File: `297-9-billion-machine-didnt-work.mp4`
+
+### Voice-over
+
+One little drop of blood, she says, and we can run hundreds of tests. It's worth nine billion dollars. And it doesn't work.
+
+California, 2015. She's young, she's brilliant, and everybody wants to be part of it. Famous investors, a big pharmacy chain. But who's really doing the blood tests? Their own magic machine? Or normal ones, from other companies? What's behind the door?
+
+Normal ones, for most of the tests. And for one important visitor, they even set up a fake lab. And then a young worker talks to a reporter. And it all falls apart. And she got more than eleven years in prison. So if it sounds like magic, say, show me. Would you have invested?
+
+Follow for Case two hundred and ninety-eight.
+
+### Sources
+
+Named in the video: The Theranos case, 2015 to 2022, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Theranos>
+
+## Case 298: The Internet's Strangest Puzzle
+
+File: `298-internets-strangest-puzzle.mp4`
+
+### Voice-over
+
+A picture shows up on the internet. We're looking for very smart people, it says. There's a message hidden in this picture. Find it.
+
+It's January, 2012. And behind the picture, there's a code. And behind the code, there's another code. And thousands of people try to solve it. And then it gets really weird. So where was the next clue? Only online? Or out on the street? Look around you.
+
+Out on the street. Paper signs, with a code on them, in the real world. And some people solved it. And who was behind it? Spies? A secret club? Just a game? Until today, nobody's proved it. So, who do you think it was?
+
+Follow for Case two hundred and ninety-nine.
+
+### Sources
+
+Named in the video: Cicada 3301, 2012, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Cicada_3301>
+
+## Case 299: These Students Beat Las Vegas With Math
+
+File: `299-these-students-beat-las-vegas.mp4`
+
+### Voice-over
+
+The casino always wins. And then came these guys. Students. Really good at math.
+
+It's the eighties, at MIT, near Boston. They play blackjack, and they count the cards. That's not cheating. You just have to be really, really good. But if one guy counts and bets big, the casino notices. So how do they do it? Everybody alone? Or as a team? Eyes on the table.
+
+As a team. One counts, and plays small. And he gives a secret sign. And then the big player walks in. They say, four hundred thousand in a single weekend. And do you know how the casinos caught on? With the college yearbook. So, is that cheating, or just smart?
+
+Follow for Case three hundred.
+
+### Sources
+
+Named in the video: The MIT Blackjack Team, 1979 to about 2000, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/MIT_Blackjack_Team>
+
+## Case 300: They Stole Millions. Then They Played Monopoly.
+
+File: `300-stole-millions-played-monopoly.mp4`
+
+### Voice-over
+
+They've just robbed a train. And now they're sitting on a farm, playing Monopoly. With real money.
+
+England, 1963. It's three in the morning. There's a mail train coming, full of cash. And they have to stop it. So how do you stop a train? With explosives? Or with a glove? Case three hundred. You can do this.
+
+A glove. They put it over the green light. And they switch on the red one, with a battery. That's a hack, if you ask me. And they get away with 2.6 million pounds. A fortune, back then. And they clean the whole farm. But they forget the Monopoly. And it's full of fingerprints. So that's three hundred cases. Which one's your favorite?
+
+Follow for Case three hundred and one.
+
+### Sources
+
+Named in the video: The Great Train Robbery, England, August 1963, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Great_Train_Robbery_(1963)>
