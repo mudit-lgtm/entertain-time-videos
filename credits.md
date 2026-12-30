@@ -1030,3 +1030,17 @@
 - Bush TV62 television set, UK, 1956 by electromechanic812291 (CC BY 2.0)
 - Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
 - Closeup Quarter Repeater by Jjcasalo (CC BY-SA 3.0)
+
+## 70-hawa-hawai-raaz.mp4
+
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- First banknote of independent India, one rupee, 1949 by Government of India (Public domain)
+- Fountain pen writing (literacy) by Petar Milošević (CC BY-SA 4.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- Vintage Imperial Typewriter The Good Companion Close Up by Bhullargraphic (CC BY-SA 4.0)
+- International Labour Day Edit-a-Thon - vintage microphone - WUOM radio station by Fourandsixty (CC BY-SA 4.0)
+- Vintage Astatic Silver Eagle Microphone (14763565067) by Joe Haupt (CC BY-SA 2.0)
+- Harmonium A instrument of India by Ishaan Gupta555505 (CC BY-SA 4.0)
+- His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
+- Bharatnatym Ghungharu (1) by Suyash Dwivedi (CC BY-SA 4.0)
+- Vintage Crosley Wood Table Radio, Model Number Unknown, 5 Vacuum Tubes (13252033284) by Joe Haupt (CC BY-SA 2.0)
