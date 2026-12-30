@@ -1089,3 +1089,19 @@
 - Entrance of an old haveli, Farrukhnagar by Ekabhishek (CC BY-SA 3.0)
 - Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
 - Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+
+## 74-agneepath-awaaz-badli.mp4
+
+- Columbia City Cinema main hall by Joe Mabel (CC BY-SA 3.0)
+- Vintage Astatic Silver Eagle Microphone (14763565067) by Joe Haupt (CC BY-SA 2.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- International Labour Day Edit-a-Thon - vintage microphone - WUOM radio station by Fourandsixty (CC BY-SA 4.0)
+- Vintage Atwater Kent Loudspeaker, Model L (4645 L), Made In USA, Circa 1924 (32974433720) by Joe Haupt (CC BY-SA 2.0)
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+- Vintage Magnavox Horn Speaker, Made In USA, Circa 1920s (34558859652) by Joe Haupt (CC BY-SA 2.0)
+- International Labour Day Edit-a-Thon - vintage microphone - KDKA radio station by Fourandsixty (CC BY-SA 4.0)
+- His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
+- 35mm negative film (6498618909) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- Fountain pen writing (literacy) by Petar Milošević (CC BY-SA 4.0)
