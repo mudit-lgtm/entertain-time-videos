@@ -1213,3 +1213,20 @@
 - Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
 - Mumbai 03-2016 46 evening at Marine Drive by A.Savin (FAL)
 - Vintage Imperial Typewriter The Good Companion Close Up by Bhullargraphic (CC BY-SA 4.0)
+
+## 82-rekha-hindi-nahi-aati-thi.mp4
+
+- Numerical Keys on a Vintage Typewriter by Mathieu Landretti (CC BY-SA 4.0)
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+- Mumbai 03-2016 46 evening at Marine Drive by A.Savin (FAL)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Vintage Imperial Typewriter The Good Companion Close Up by Bhullargraphic (CC BY-SA 4.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Fountain pen writing (literacy) by Petar Milošević (CC BY-SA 4.0)
+- Brush-makeup-make-up-brushes (24244266921) by www.Pixel.la Free Stock Photos (CC0)
+- Mirror-work in Sheesh Mahal (Lahore Fort)  by MJBrohi (CC BY-SA 3.0)
+- Regal Cinema, Mumbai (25389) by DesiBoy101 (CC BY 4.0)
+- Columbia City Cinema main hall by Joe Mabel (CC BY-SA 3.0)
+- Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
