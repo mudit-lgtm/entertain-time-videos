@@ -1713,3 +1713,21 @@
 - Mohur of Shah Jahan (r. 1628-1658) LACMA M.77.55.12 (2 of 2) by LACMA (Public domain)
 - Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
 - Columbia City Cinema main hall by Joe Mabel (CC BY-SA 3.0)
+
+## 113-rishi-neetu-telegram-kashmir.mp4
+
+- View above the clouds at sunset from a Bristol-Glasgow flight near Hyssington by Matt Buck (CC BY-SA 2.0)
+- Pahalgam Valley by KennyOMG (CC BY-SA 3.0)
+- Vintage Imperial Typewriter The Good Companion Close Up by Bhullargraphic (CC BY-SA 4.0)
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+- Hand holding a cutting glass of Indian masala chai at a roadside tea stall in India by Dev Jadiya (CC BY-SA 4.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Numerical Keys on a Vintage Typewriter by Mathieu Landretti (CC BY-SA 4.0)
+- First banknote of independent India, one rupee, 1949 by Government of India (Public domain)
+- Betaab Valley,Pahalgam,Kashmir,India by Jyoti Chiring (CC0)
+- Evening View of Dal Lake by Akankshasharma584 (CC BY-SA 4.0)
+- Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- Trek through Kashmir Valley, Pahalgam 2 by Slyronit (CC BY-SA 4.0)
