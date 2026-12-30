@@ -1478,3 +1478,20 @@
 - A Candle in the Dark by Leoadec (CC BY-SA 3.0)
 - Closeup Quarter Repeater by Jjcasalo (CC BY-SA 3.0)
 - Chains (14833828988) by XoMEoX (CC BY 2.0)
+
+## 99-nutan-premiere-par-rok.mp4
+
+- Regal Cinema, Mumbai (25389) by DesiBoy101 (CC BY 4.0)
+- Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
+- The Intricate Mirror-Work of Sheesh Mahal (Lahore Fort) by Ahmarnadeem (CC BY-SA 3.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+- Regal Cinema, Mumbai (48416) by DesiBoy101 (CC BY 4.0)
+- Closeup Quarter Repeater by Jjcasalo (CC BY-SA 3.0)
+- First banknote of independent India, one rupee, 1949 by Government of India (Public domain)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Columbia City Cinema main hall by Joe Mabel (CC BY-SA 3.0)
+- Gold Jhumka, Dogra Culture, Jammu by SpeakingArch (CC BY-SA 4.0)
