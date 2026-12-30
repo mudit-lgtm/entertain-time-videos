@@ -1678,3 +1678,20 @@
 - His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
 - Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
 - Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+
+## 111-naushad-shaadi-darzi.mp4
+
+- Vintage Atwater Kent Loudspeaker, Model L (4645 L), Made In USA, Circa 1924 (32974433720) by Joe Haupt (CC BY-SA 2.0)
+- Golden mirror (France) by Tangopaso (Public domain)
+- Succes vintage sewing machine by Uberprutser (CC BY-SA 3.0)
+- Harmonium A instrument of India by Ishaan Gupta555505 (CC BY-SA 4.0)
+- Vintage Philco Wood Table Radio, Model 40-120, 6 Tubes, Made In USA, Circa 1940 (14721227298) by Joe Haupt (CC BY-SA 2.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Detail succes vintage sewing machine by Uberprutser (CC BY-SA 3.0)
+- Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
+- Marantz turntable, closeup on headshell by Paul Joseph (CC BY 2.0)
+- First banknote of independent India, one rupee, 1949 by Government of India (Public domain)
+- Closeup Quarter Repeater by Jjcasalo (CC BY-SA 3.0)
+- Mirror-work in Sheesh Mahal (Lahore Fort)  by MJBrohi (CC BY-SA 3.0)
+- The long balcony suited for an evening walk of the nawabs after a tiring day , imambara by Amritamitraghosh (CC BY-SA 3.0)
+- Vintage Magnavox Horn Speaker, Made In USA, Circa 1920s (34558859652) by Joe Haupt (CC BY-SA 2.0)
