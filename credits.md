@@ -874,3 +874,18 @@
 - Evening View of Dal Lake by Akankshasharma584 (CC BY-SA 4.0)
 - Snow-Kufri hills by Jeyasree S.B (CC BY-SA 4.0)
 - An evening at Dal lake srinagar by Amritsliet (CC BY-SA 4.0)
+
+## 60-naya-daur-qabr-khod-degi.mp4
+
+- Kashmiri Tonga in the Age of Modern Cars by Aqass (CC0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Tanga (carriage) by Shariful iea (CC BY-SA 4.0)
+- Model of a Double-Decker bus of Mumbai 02 by Pratishkhedekar (CC BY-SA 4.0)
+- 35mm negative film (6498618909) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
+- Mohur of Shah Jahan (r. 1628-1658) LACMA M.77.55.12 (2 of 2) by LACMA (Public domain)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Hand holding a cutting glass of Indian masala chai at a roadside tea stall in India by Dev Jadiya (CC BY-SA 4.0)
