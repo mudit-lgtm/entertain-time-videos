@@ -6360,3 +6360,274 @@ Named in the video: Deccan Herald, ETV Bharat and WION, December 2023
 - <https://www.deccanherald.com/india/gujarat/gujarat-police-book-five-for-running-fake-toll-plaza-2797038>
 - <https://www.etvbharat.com/english/state/gujarat/five-booked-for-setting-up-bogus-toll-plazas-on-national-highway-in-gujarats-morbi/na20231204210425897897494>
 - <https://www.wionews.com/trending/india-fake-toll-plaza-operating-for-18-months-in-gujarat-dupes-government-of-millions-in-taxes-667679>
+
+## Case 245: The FBI Invited Him To A Fake Job Interview
+
+File: `245-fbi-invited-him-fake-job.mp4`
+
+### Voice-over
+
+He steals a video game that isn't even out yet. And the company says, hey, do you want a job?
+
+He's in Germany, 2003. He's a huge fan of Half-Life. He just wants to see the new one. So he walks around in the company's network. And then the game ends up on the internet. And he writes to the boss: sorry. And the boss says, come to America, for an interview. So was it a real job? Or a trap? Would you fly?
+
+A trap. The FBI was waiting for him. But he never got on the plane. The German police picked him up first. And he got two years on probation. So, would you hire him?
+
+Follow for Case two hundred and forty-six.
+
+### Sources
+
+Named in the video: Half-Life 2 leak, 2003, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Half-Life_2>
+
+## Case 246: "I Accidentally Killed It." $162 Million Gone.
+
+File: `246-i-accidentally-killed-162-million.mp4`
+
+### Voice-over
+
+Somebody writes on the internet: I accidentally killed it. And he means a hundred and sixty-two million dollars.
+
+It's November, 2017. A London company makes digital safes for crypto. And almost six hundred of these safes all use the same lock. And a stranger plays around, and suddenly, he owns the lock. So what does he do? Did he sell it? Or delete it? Oh no.
+
+He deleted it. And all the safes are shut. Nobody got the money. It's still there. You can look at it. You just can't touch it. So what's the worst thing you've ever deleted?
+
+Follow for Case two hundred and forty-seven.
+
+### Sources
+
+Named in the video: Parity Technologies, Cointelegraph and Business Insider, November 2017
+
+- <https://cointelegraph.com/news/accidentally-killed-it-parity-grapples-with-280-mln-locked-eth>
+- <https://www.businessinsider.in/the-amount-of-ether-frozen-in-digital-wallets-is-worth-162-million-which-is-less-than-initially-feared/articleshow/61635962.cms>
+
+## Case 247: This Virus Was Named After A Soda
+
+File: `247-virus-named-after-soda.mp4`
+
+### Voice-over
+
+One of the worst computer worms ever is named after a soda. And here's why.
+
+It's July, 2001. Two guys at a security company are up late, and they find something new. It's spreading from server to server. And it needs a name. So what do they call it? The hacker's name? Or whatever they're drinking? Cheers.
+
+What they're drinking. Mountain Dew, Code Red. And a few days later, on one single day, it was on 359,000 machines. So what would your virus be called? What are you drinking right now?
+
+Follow for Case two hundred and forty-eight.
+
+### Sources
+
+Named in the video: Code Red worm, July 2001, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Code_Red_(computer_worm)>
+
+## Case 248: Nobody Really Won The McDonald's Game
+
+File: `248-nobody-really-won-mcdonalds-game.mp4`
+
+### Voice-over
+
+You eat a burger, you peel off the little sticker, and you hope for a million dollars. And you never had a chance. Because for years, almost everybody who won big, knew the same man. They called him Uncle Jerry.
+
+This is Hacked: Small Business Edition. Case two hundred and forty-eight.
+
+It's Georgia, in America, in the nineties. McDonald's has the Monopoly game. Millions of stickers, on fries and on cups. And just a few of them are worth a fortune. So somebody has to watch over the winning pieces. An honest man, of course. So who was stealing them? A burger cook? Or the ex-cop who was guarding them? What do you think?
+
+The guard. He was in charge of security. And one day, he gets a package by mistake. The special seals for the envelopes. Now he can open them, and close them again, and nobody can tell. First, he gives the pieces to his family, and to friends. And then he meets a man from the mob. And they find new winners, and split the money. More than 24 million dollars. And one time, a children's hospital opens a letter. No name. And there's a winning piece in it, for one million dollars. That was him, too.
+
+Then somebody tips off the FBI. More than fifty people were charged. And he went to prison for three years. So what do you learn from that, for your business? Never let one person have the key, and the list, and the seal. Not even the nice one. And somebody has to watch the guard. And now tell me, did you ever win? And what was it, fries?
+
+Next time, a man has twenty-seven spies. And not one of them exists. Follow for Case two hundred and forty-nine.
+
+### Sources
+
+Named in the video: FBI Operation Final Answer, 2001, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/McDonald%27s_Monopoly>
+
+## Case 249: He Had 27 Spies. None Of Them Existed.
+
+File: `249-had-27-spies-none-existed.mp4`
+
+### Voice-over
+
+He's got twenty-seven spies. The Germans pay all of them. And he invented every single one.
+
+It's the Second World War, and he's sitting in Lisbon. He tells the Germans, I'm in London. But he's never been there. He's got a tourist guide, and a train timetable. And he makes it all up. And then the British find out. So do they arrest him? Or hire him? What do you think?
+
+They hire him. And he helps to fool the Germans about D-Day. And in the end, he got a medal from both sides. From the British, and from the Germans. So how many of your online friends are real? Are you sure?
+
+Follow for Case two hundred and fifty.
+
+### Sources
+
+Named in the video: Juan Pujol Garcia, agent Garbo, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Juan_Pujol_Garc%C3%ADa>
+
+## Case 250: One Missing Sign Gave Away $90 Million
+
+File: `250-missing-sign-away-90-million.mp4`
+
+### Voice-over
+
+One tiny character is wrong in the code. And ninety million dollars go out to strangers.
+
+San Francisco, 2021. It's a crypto company, Compound. They make an update, and somebody forgets one little sign. And the system starts handing out money. And they can't stop it. So the founder writes to everybody. Does he say please? Or does he threaten them? What do you say?
+
+Both. Please send it back, and keep ten percent. And if not, I'll report you to the tax office. And people got really angry. One of them wrote, I was just about to return it, and now I'll keep it. And the founder took it back. So be nice, when you want something back. Would you have returned it?
+
+Follow for Case two hundred and fifty-one.
+
+### Sources
+
+Named in the video: CNBC, The Register and Fortune, October 2021
+
+- <https://www.cnbc.com/2021/10/01/defi-protocol-compound-mistakenly-gives-away-millions-to-users.html>
+- <https://www.theregister.com/2021/10/01/compound_crypto_bug/>
+- <https://fortune.com/2021/10/01/crypto-compound-defi-doxxed-irs>
+
+## Case 251: A Video Game Had A Real Pandemic
+
+File: `251-video-game-had-real-pandemic.mp4`
+
+### Voice-over
+
+You log into your favorite game. And the whole city's full of bones. Everybody's sick.
+
+It's September, 2005. In World of Warcraft, there's a new boss. And he makes you sick. But only in his cave, that's the plan. But then it gets out. So who carried it into the city? A hacker? Or somebody's pets? Hmm.
+
+Pets. They caught it in the cave, and brought it home. And then the city was sick. Some people helped. Some ran away. And some spread it, on purpose. And real scientists studied it, to understand real pandemics. In the end, the company had to restart the world. So who would you be? The helper, or the one who runs?
+
+Follow for Case two hundred and fifty-two.
+
+### Sources
+
+Named in the video: World of Warcraft, September 2005, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Corrupted_Blood_incident>
+
+## Case 252: He Was The Richest Man On Earth For A Moment
+
+File: `252-richest-man-earth-moment.mp4`
+
+### Voice-over
+
+You open your PayPal. And you've got ninety-two quadrillion dollars. That's not even a real number.
+
+It's Pennsylvania, 2013. He usually sells a few old things online. And now he's a million times richer than the richest man on earth. So how long does he get to be rich? A moment? Or two years? Enjoy it.
+
+A moment. He logs out, he logs in, and it's back to zero. PayPal said sorry, and offered some money to a charity. So, ninety-two quadrillion dollars. What would you buy first?
+
+Follow for Case two hundred and fifty-three.
+
+### Sources
+
+Named in the video: CNN, NPR and ABC News, July 2013
+
+- <https://www.npr.org/transcripts/203207413>
+- <https://abcnews.go.com/blogs/business/2013/07/paypal-apologizes-for-costly-mistake/>
+
+## Case 253: A School Joke Became One Of The First Viruses
+
+File: `253-school-joke-became-first-viruses.mp4`
+
+### Voice-over
+
+He's fifteen, and he wants to play a joke on his friends. And it became one of the first computer viruses in the wild.
+
+America, 1982. Everybody swaps games, on floppy disks. But his friends don't trust him anymore, because he always messes with their games. So does he stop? Or does he hide the joke, so that it copies itself? He's fifteen.
+
+He hides it, of course. It sits in the computer, and it jumps onto every disk you put in. From friend to friend. He didn't want any money. He just wanted a laugh. So what's the worst prank you've ever played at school?
+
+Follow for Case two hundred and fifty-four.
+
+### Sources
+
+Named in the video: Elk Cloner, 1982, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Elk_Cloner>
+
+## Case 254: He Borrowed $1 Billion For 13 Seconds
+
+File: `254-borrowed-1-billion-13-seconds.mp4`
+
+### Voice-over
+
+He borrows a billion dollars. For less than thirteen seconds. And that's enough to rob a bank.
+
+It's April, 2022. There's a crypto project, Beanstalk. And there, everybody can vote. And whoever's got more coins, has more votes. So he borrows a mountain of money, and he's got the majority. And what does he vote for? Lower fees? Or, give me everything? Democracy.
+
+Give me everything. And the computer says, okay, approved. Then he pays back the loan, in the same moment. The project lost 182 million dollars. And he kept about eighty. So was that theft? Or just a vote?
+
+Follow for Case two hundred and fifty-five.
+
+### Sources
+
+Named in the video: The Register, CoinDesk and The Verge, April 2022
+
+- <https://www.theregister.com/2022/04/18/beanstalk_loses_182m_flash_loan/>
+- <https://www.bleepingcomputer.com/news/security/beanstalk-defi-platform-loses-182-million-in-flash-loan-attack/>
+
+## Case 255: They Stole His Car Through The Headlight
+
+File: `255-stole-car-through-headlight.mp4`
+
+### Voice-over
+
+They don't break a window. They don't have a key. They steal the car, through the headlight.
+
+It's London, 2022. A guy finds his headlight pulled out. Must be vandals, he thinks. And a few days later, the car's gone. But they picked the wrong guy. So what does he do for a living? Is he a lawyer? Or does he hack cars? Bad luck for them.
+
+He hacks cars. That's his job. So he starts to dig. And he finds the tool. It looks like a little music speaker. You plug it in behind the headlight, press play, and the doors open. So if your headlight's suddenly loose, take it seriously. Where do you park at night?
+
+Follow for Case two hundred and fifty-six.
+
+### Sources
+
+Named in the video: The Register, SecurityWeek and The Drive, 2022 to 2023
+
+- <https://www.theregister.com/2023/04/06/can_injection_attack_car_theft>
+- <https://www.securityweek.com/thieves-use-can-injection-hack-to-steal-cars/>
+- <https://www.thedrive.com/news/shadetree-hackers-are-stealing-cars-by-injecting-code-into-headlight-wiring>
+
+## Case 256: A Retired Couple Beat The Lottery With Math
+
+File: `256-retired-couple-beat-lottery-math.mp4`
+
+### Voice-over
+
+They're retired, from a small town. And they beat the lottery. Not with luck. With math.
+
+It's Michigan, 2003. He looks at a flyer for a new lottery. And he reads the small print. And he sees, on some days, the tickets are worth more than they cost. So he tells his wife, and they buy thousands of them. And how much did they win in total? Two point six million? Or twenty-six million? Do the math.
+
+Twenty-six million. And with friends and family, almost eight million of that was profit. And it was completely legal. No tricks, no hacking. They just read what everybody else threw away. So when did you last read the small print?
+
+Follow for Case two hundred and fifty-seven.
+
+### Sources
+
+Named in the video: Jerry and Marge Selbee, 2003 to 2012, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Jerry_and_Marge_Selbee>
+
+## Case 257: The Day Facebook Disappeared
+
+File: `257-day-facebook-disappeared.mp4`
+
+### Voice-over
+
+Facebook's gone. Instagram's gone. WhatsApp's gone. For billions of people, at the same moment.
+
+It's October, 2021. And everybody thinks, it's hackers. But look. It's like somebody took down every road sign that leads to Facebook. The building's still there. You just can't find it. So who was it? Hackers? Or Facebook itself? What do you say?
+
+Facebook itself. One mistake, during maintenance. And reports say, some workers couldn't get into the building to fix it. Because the badges were on the same network. It took more than six hours. So write down one phone number, on paper. Whose would it be?
+
+Follow for Case two hundred and fifty-eight.
+
+### Sources
+
+Named in the video: 2021 Facebook outage, via Wikipedia and The New York Times
+
+- <https://en.wikipedia.org/wiki/2021_Facebook_outage>
