@@ -1431,3 +1431,19 @@
 - Marantz turntable, closeup on headshell by Paul Joseph (CC BY 2.0)
 - Marine Lines Mumbai 2021 by Dr Vikramjit Kakati (CC BY-SA 4.0)
 - Vintage Crosley Wood Table Radio, Model Number Unknown, 5 Vacuum Tubes (13252033284) by Joe Haupt (CC BY-SA 2.0)
+
+## 96-karz-flop-se-itihaas.mp4
+
+- Marantz turntable, closeup on headshell by Paul Joseph (CC BY 2.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Vintage Astatic Silver Eagle Microphone (14763565067) by Joe Haupt (CC BY-SA 2.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Vintage Philco Wood Table Radio, Model 40-120, 6 Tubes, Made In USA, Circa 1940 (14721227298) by Joe Haupt (CC BY-SA 2.0)
+- Regal Cinema, Mumbai (48416) by DesiBoy101 (CC BY 4.0)
+- Columbia City Cinema main hall by Joe Mabel (CC BY-SA 3.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
+- Marine Lines Mumbai 2021 by Dr Vikramjit Kakati (CC BY-SA 4.0)
+- Vintage Crosley Wood Table Radio, Model Number Unknown, 5 Vacuum Tubes (13252033284) by Joe Haupt (CC BY-SA 2.0)
