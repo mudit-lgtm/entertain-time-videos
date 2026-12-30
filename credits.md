@@ -920,3 +920,19 @@
 - Vintage Imperial Typewriter The Good Companion Close Up by Bhullargraphic (CC BY-SA 4.0)
 - A Candle in the Dark by Leoadec (CC BY-SA 3.0)
 - Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+
+## 63-char-awazen-ek-gaana.mp4
+
+- Vintage Astatic Silver Eagle Microphone (14763565067) by Joe Haupt (CC BY-SA 2.0)
+- International Labour Day Edit-a-Thon - vintage microphone - WUOM radio station by Fourandsixty (CC BY-SA 4.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Harmonium A instrument of India by Ishaan Gupta555505 (CC BY-SA 4.0)
+- International Labour Day Edit-a-Thon - vintage microphone - KDKA radio station by Fourandsixty (CC BY-SA 4.0)
+- Vintage Philco Wood Table Radio, Model 40-120, 6 Tubes, Made In USA, Circa 1940 (14721227298) by Joe Haupt (CC BY-SA 2.0)
+- His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
+- Sarangi (North India. before 1972), Tambura (Jaipur, India. before 1975), Harmonium (Varanasi, India. 19th C.), Tabla (pair of drums. North India. before 1963) - MIM Brussels (2018-05-26 10.41.36 by Miguel Discart @Flickr 31384771057) by Miguel Discart (CC BY-SA 2.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- 35mm negative film (6498618909) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Columbia City Cinema main hall by Joe Mabel (CC BY-SA 3.0)
+- Vintage Crosley Wood Table Radio, Model Number Unknown, 5 Vacuum Tubes (13252033284) by Joe Haupt (CC BY-SA 2.0)
+- Fountain pen writing (literacy) by Petar Milošević (CC BY-SA 4.0)
