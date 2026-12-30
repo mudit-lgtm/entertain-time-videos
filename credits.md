@@ -849,3 +849,17 @@
 - Art work on the wall of Qutb Minar Complex by Syed Sajidul Islam (CC BY-SA 4.0)
 - Fountain pen writing (literacy) by Petar Milošević (CC BY-SA 4.0)
 - Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+
+## 58-bobby-hut-gulmarg-ka-kamra.mp4
+
+- Snow Clad Hut in Gulmarg, Jammu & Kashmir by Zahoor Bhat (CC BY-SA 4.0)
+- His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- 35mm negative film (6498618909) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- Sarangi (North India. before 1972), Tambura (Jaipur, India. before 1975), Harmonium (Varanasi, India. 19th C.), Tabla (pair of drums. North India. before 1963) - MIM Brussels (2018-05-26 10.41.36 by Miguel Discart @Flickr 31384771057) by Miguel Discart (CC BY-SA 2.0)
+- Hotel Highlands Park Gulmarg by SR Sajid Rauf (CC BY-SA 4.0)
+- Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
+- Snow at Gulmarg, Kashmir by Ask6626 (CC BY-SA 4.0)
+- Snow-Kufri hills by Jeyasree S.B (CC BY-SA 4.0)
