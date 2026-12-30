@@ -5887,3 +5887,267 @@ Named in the video: Fox 7 Austin, KXAN and Ars Technica, January 2022
 - <https://www.fox7austin.com/news/fraudulent-qr-code-stickers-found-on-29-austin-public-parking-meters>
 - <https://route-fifty.com/cybersecurity/2022/01/cities-texas-hit-qr-code-phishing-scam/360554>
 - <https://www.bitdefender.com/en-us/blog/hotforsecurity/us-police-parking-meters-phishing-qr-codes>
+
+## Case 222: They Hacked The Fridges And The Food Went Bad
+
+File: `222-hacked-fridges-food-went-bad.mp4`
+
+### Voice-over
+
+You go to the supermarket, and the ice cream's soup. The fish is warm. And it's not just your store. It's up to seven hundred stores. In one night. Because somebody had told the fridges, it's time to defrost.
+
+This is Hacked: Small Business Edition. Case two hundred and twenty-two.
+
+It's October, 2026, in France. It's the middle of the night, and nobody's in the stores. And the fridges get warmer, and warmer. Some of them go up to fifty degrees. That's a hundred and twenty in America. And no alarm goes off. In the morning, the staff opens the door. And they throw away everything. Tons of food.
+
+So how do you hack a fridge? These big ones are on the internet, so that somebody can check them from far away. And they have a password. And on many of them, what was it? A long, secret code? Or today's date? I wish I was kidding.
+
+Today's date. If you had a calendar, you had the key. And experts had warned about it a year before. There was even an update. And three weeks later, they came back. More countries. And even three blood banks in France. But there, people noticed in time. And who was it? France says, Iran. And one security expert says, honestly, it could be kids. It was that easy.
+
+So what can you do, if you have a store, or a restaurant? Everything that's on the internet, the fridge, the heating, the camera. Look at the password that it came with. And change it. Today. And if your own fridge died tonight, what would you eat first?
+
+Next time, one text message uncovers a bank robbery. Through fifty-seven banks. Follow for Case two hundred and twenty-three.
+
+### Sources
+
+Named in the video: French press reports, Claroty and CISA, October and November 2026
+
+- <https://en.wikipedia.org/wiki/2026_European_refrigerator_hacks>
+
+## Case 223: One Text Message Exposed A Robbery At 57 Banks
+
+File: `223-text-message-exposed-robbery-57.mp4`
+
+### Voice-over
+
+You get a text. Your company just sent money. And you say, no, we didn't.
+
+Pune, India, December, 2026. It's the Bank of Maharashtra. And in four days, about ten million dollars had walked out. Police follow the money. So how many accounts did it go to first? Five? Or five hundred? Take a guess.
+
+More than five hundred. In fifty-seven banks. And one account along the way belonged to a rickshaw driver. He'd lent out his account, for a small fee. And more than half was gone, in cash. So never lend anybody your bank account. Because then the police come to you. Would you have noticed that text?
+
+Follow for Case two hundred and twenty-four.
+
+### Sources
+
+Named in the video: Brut India, The420 and NewsX, December 2026
+
+- <https://www.brut.media/in/articles/india/society/how-an-sms-alert-exposed-a-rs-92-54-crore-cyber-fraud-at-bank-of-maharashtra>
+- <https://the420.in/pune-police-uncover-25-layer-money-trail-across-57-banks-in-rs-92-54-crore-bank-of-maharashtra-fraud>
+- <https://www.newsx.com/india/bank-of-maharashtra-cyberattack-how-an-auto-rickshaw-drivers-account-became-a-key-link-in-rs-9254-crore-fraud-301079/>
+
+## Case 224: The GTA 6 Hacker Got 7 Years And Went Home
+
+File: `224-gta-6-hacker-7-years.mp4`
+
+### Voice-over
+
+The judge says, seven years in prison. And on the same day, he walks out the door.
+
+London, November, 2026. He's the guy who leaked GTA 6. From a hotel room, with a little Fire Stick on the TV. And four days before, the game had finally come out. So why can he go home? Did the court make a mistake? Or had he already done his time? What do you think?
+
+He'd already done it. He'd been locked up for years, a lot of that in a hospital. And the judge told him, you're very talented. Don't let this happen again. And for five years, no Telegram and no Discord. So, would you give him a job?
+
+Follow for Case two hundred and twenty-five.
+
+### Sources
+
+Named in the video: ITV News and D/REZZED, November 2026
+
+- <https://www.itv.com/news/meridian/2026-11-23/hacker-who-leaked-clips-of-gta-6-jailed-for-seven-years>
+- <https://drezzednews.com/gta-6-hacker-arion-kurtaj-gets-7/>
+
+## Case 225: There Was A Spy Inside The Box
+
+File: `225-spy-inside-box.mp4`
+
+### Voice-over
+
+You buy a little safe for your crypto. It's new, it's in the box. And there's a spy inside.
+
+October, 2026. People all over Southeast Asia look at their wallets. And they're empty. They'd bought a real brand, Ledger. Many of them from the same reseller. So what was the spy? A bad app? Or a hidden chip? Think.
+
+A hidden chip. It read the secret words from the screen, and sent them away, over the phone network. Analysts say, at least 86 million dollars. Ledger didn't confirm a number. So buy a safe directly from the people who make it. Would you have opened it up and looked?
+
+Follow for Case two hundred and twenty-six.
+
+### Sources
+
+Named in the video: BleepingComputer and Bitquery, October 2026
+
+- <https://www.bleepingcomputer.com/news/security/ledger-confirms-hardware-wallet-spy-implant-behind-crypto-thefts/>
+- <https://www.signalstack.news/blog/ledger-hardware-wallet-spy-chip-implant-what-ledger-says/>
+
+## Case 226: KitKat Got Robbed Twice In One Year
+
+File: `226-kitkat-robbed-twice-year.mp4`
+
+### Voice-over
+
+KitKat got robbed twice. In one year. The first time, it was chocolate. The second time, it was people.
+
+In March, somebody steals a whole truck in Europe. With four hundred and thirteen thousand KitKats. And the company says, well, at least you've got good taste. And in December come the hackers. They say they've got files about employees, and they want money. So how much? Eight million dollars? Or eighty? Have a break, and guess.
+
+Eighty million. Fortune says, that's more than any company is known to have paid. The owner, Nestlé, confirmed the hack. And the deadline was the day after Christmas. So which one's worse, the chocolate or the files?
+
+Follow for Case two hundred and twenty-seven.
+
+### Sources
+
+Named in the video: CBS News, Bitdefender and Fortune, March to December 2026
+
+- <https://www.cbsnews.com/news/nestle-kitkat-shipment-heist-stolen-europe/>
+- <https://www.bitdefender.com/en-us/blog/hotforsecurity/nestle-data-breach-hackers-80-million-ransom>
+- <https://finance.yahoo.com/technology/ai/articles/nestl-second-kitkat-heist-hackers-201952346.html>
+
+## Case 227: Your Boss Calls. It Costs $129 Million.
+
+File: `227-boss-calls-costs-129-million.mp4`
+
+### Voice-over
+
+Your phone rings, and it's your boss. You know that voice. He says, I need you for something, and it's a secret. And you feel a little bit proud. But your boss never called you.
+
+This is Hacked: Small Business Edition. Case two hundred and twenty-seven.
+
+It's November, 2026, in New York. Prosecutors charge three men. And they say it went on for almost two years, all over the world. Always with the same trick. First, a computer copies the voice of the boss. It calls somebody in accounting. We're buying a company, it says, and nobody can know. Our lawyer will call you.
+
+And then somebody really calls. Is it a real lawyer? Or a second fake? What do you think?
+
+A second fake. With the name of a real lawyer, from a real law firm. And now it all makes sense. And the money goes out. Prosecutors say, at least 129 million dollars. A bank in Rhode Island, two point seven million. Hospitals, almost eight. And a company that makes pet food, more than five. And one of them used the name Rocky Balboa. They were arrested in Spain and in Britain. And they're innocent, until a court decides.
+
+So here's what you need at work. Agree on one word. Only you and your boss know it. And if there's money and a secret, you ask for the word. No word, no money. And if he gets angry, hang up, and call him back. A good boss will thank you. So what would your word be?
+
+Next time, somebody turns on a printer at night. And it prints Christmas. Follow for Case two hundred and twenty-eight.
+
+### Sources
+
+Named in the video: US Attorney for the Southern District of New York, November 2026
+
+- <https://www.justice.gov/usao-sdny/pr/three-foreign-nationals-arrested-and-charged-scheme-use-super-intelligence-defraud>
+- <https://dailysecurityreview.com/cyber-security/doj-indicts-three-over-ai-deepfake-ceo-scams-costing-129m/>
+
+## Case 228: A Stranger Kept Printing Christmas In His House
+
+File: `228-stranger-kept-printing-christmas-house.mp4`
+
+### Voice-over
+
+Your printer turns on by itself. And it prints something, that you never asked for. A little bit of Christmas.
+
+December, 2026. Somebody on Reddit has a new 3D printer. And twice in three days, a job gets canceled, and Christmas decorations start. So he changes the password. He resets the whole machine. And does that fix it? Or does the stranger come back? Ho, ho, ho.
+
+It came back. Then they blocked its connection to a server far away. And it was quiet. At least for eight hours. And was it a hacker, or a neighbor, or just a bug? Nobody knows yet. So ask yourself, does this thing really need the internet? What would you do with a haunted printer?
+
+Follow for Case two hundred and twenty-nine.
+
+### Sources
+
+Named in the video: Tom's Hardware, December 2026
+
+- <https://www.tomshardware.com/3d-printing/redditor-says-a-stranger-keeps-hijacking-their-3d-printer-creality-k2-combo-factory-reset-fails-to-stop-rogue-christmas-prints-blocking-alibaba-cloud-buys-eight-quiet-hours>
+
+## Case 229: Dead People Started Asking For Money
+
+File: `229-dead-people-started-asking-money.mp4`
+
+### Voice-over
+
+A lot of people are filling out a form for money. And there's one problem. Some of them are dead.
+
+America, December, 2026. You lost your job, you go to the website for unemployment. And it's offline. Hackers are attacking the system, state after state. So how many states did it hit? Three? Or seventeen? Guess.
+
+At least seventeen. In six days. And reports say, AI helped. How, nobody knows yet. And in some accounts, somebody had changed the bank details. So your money goes to him. So if you get money from the state, log in. Check your email and your bank number. When did you last look?
+
+Follow for Case two hundred and thirty.
+
+### Sources
+
+Named in the video: Associated Press, Malwarebytes and Nextgov, December 2026
+
+- <https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states>
+- <https://www.nextgov.com/cybersecurity/2026/12/state-unemployment-websites-hit-ai-driven-cyberattacks/417703/>
+
+## Case 230: Hackers Locked Up Their Christmas Money
+
+File: `230-hackers-locked-up-christmas-money.mp4`
+
+### Voice-over
+
+You saved up all year, for the big Christmas shopping. You go to the store. And your money's locked.
+
+Australia, December, 2026. The biggest supermarket is Woolworths. And millions of people save their points there, for Christmas. Then come the hackers. And the store turns off its own system. So how many customers were in the database? One million? Or fourteen million? Quick.
+
+Fourteen million. That's about half of Australia. After a few days, they could use their Christmas money again. And the store gave out extra points. And people were still angry. Points are money, so give them a good password. How many points do you have?
+
+Follow for Case two hundred and thirty-one.
+
+### Sources
+
+Named in the video: iTWire and The Nightly, December 2026
+
+- <https://en.wikipedia.org/wiki/2026_Woolworths_cyber_attacks>
+- <https://itwire.com/business-it-news/security/woolworths-has-issued-a-new-statement-as-rewards-dollars-return-to-the-checkout-and-the-app-stays-dark>
+- <https://thenightly.com.au/australia/woolworths-everyday-rewards-promotion-bid-for-shoppers-return-falls-flat-as-points-offer-sprayed-online-c-23337695>
+
+## Case 231: The Banker On The Video Call Wore A Fake Face
+
+File: `231-banker-video-call-wore-fake.mp4`
+
+### Voice-over
+
+Your bank calls, with video. You can see him, he's friendly, he's wearing a shirt. And that's not his face.
+
+Kyiv, Ukraine, December, 2026. Police search a call center. And prosecutors say, these people were calling bank customers in Poland. With a digital mask. So how did they get the money? Did they hack the accounts? Or did the customers send it themselves? What do you say?
+
+Themselves. Your money's in danger, he says. Move it, quick, to this account. And that account was theirs. They even had a script for every call. Four people are suspects now. So remember, no real bank asks you to move your money to be safe. Would you trust a video call?
+
+Follow for Case two hundred and thirty-two.
+
+### Sources
+
+Named in the video: Ukrainian prosecutors via Interfax-Ukraine and Tech Times, December 2026
+
+- <https://www.techtimes.co.uk/ukraine-ai-face-swapping-polish-bank-fraud-1811554>
+
+## Case 232: Hackers Got 273 Million DoorDash Emails
+
+File: `232-hackers-273-million-doordash-emails.mp4`
+
+### Voice-over
+
+Somebody knows your name, your phone number, and your front door. Because one night, you were hungry.
+
+December, 2026. DoorDash says, hackers got in. They used AI tools. And then a website that collects leaks counts the emails. So how many are there? Twenty-seven million? Or two hundred and seventy-three million? Ding dong.
+
+Two hundred and seventy-three million. With names, numbers, and addresses. DoorDash says, no passwords, and no credit cards. So if you get a text, there's a problem with your order, don't tap on it. Open the app. What's your last order?
+
+Follow for Case two hundred and thirty-three.
+
+### Sources
+
+Named in the video: Have I Been Pwned, Security Affairs and Tom's Guide, December 2026
+
+- <https://ppc.land/doordash-breach-exposed-273-9m-email-addresses-have-i-been-pwned-says/>
+- <https://www.tomsguide.com/computing/online-security/doordash-suffers-massive-data-breach-in-ai-powered-cyberattack-273-million-users-exposed>
+
+## Case 233: The Worst Christmas Ever For Crypto
+
+File: `233-worst-christmas-ever-crypto.mp4`
+
+### Voice-over
+
+Three days of Christmas. And thirteen break-ins. While everybody was eating.
+
+It's December, 2026. Crypto companies are at home with their families. And hackers are at work. It's the busiest Christmas for crypto hacks on record. In the biggest one, four million dollars were taken, right out of people's wallets. With what? A stolen password? Or an old permission? Think back.
+
+An old permission. One day, you click on allow. And you forget about it. But the button doesn't forget. Some of the money came back. So clean up. Which old apps can still get into your accounts? Go and look. How many did you find?
+
+Follow for Case two hundred and thirty-four.
+
+### Sources
+
+Named in the video: DefiLlama, Shattered and Coin Reporter, December 2026
+
+- <https://shattered.io/crypto-christmas-hacks-13-projects-8-million-losses-defillama-record-dec-28/>
+- <https://coinreporter.io/2026/12/crypto-record-christmas-hacking-spree-13-projects-8-million/>
