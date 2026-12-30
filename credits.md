@@ -999,3 +999,17 @@
 - Gold Jhumka, Dogra Culture, Jammu by SpeakingArch (CC BY-SA 4.0)
 - Columbia City Cinema main hall by Joe Mabel (CC BY-SA 3.0)
 - Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
+
+## 68-shahenshah-lohe-ki-baanh.mp4
+
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Rusty Iron Chain - Kolkata 2011-04-01 0186 by Biswarup Ganguly (CC BY-SA 3.0)
+- Chains (14833828988) by XoMEoX (CC BY 2.0)
+- Closeup Quarter Repeater by Jjcasalo (CC BY-SA 3.0)
+- 35mm negative film (6498618909) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Succes vintage sewing machine by Uberprutser (CC BY-SA 3.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Detail succes vintage sewing machine by Uberprutser (CC BY-SA 3.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- The long balcony suited for an evening walk of the nawabs after a tiring day , imambara by Amritamitraghosh (CC BY-SA 3.0)
