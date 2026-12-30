@@ -1058,3 +1058,19 @@
 - First banknote of independent India, one rupee, 1949 by Government of India (Public domain)
 - His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
 - Vintage Philco Wood Table Radio, Model 40-120, 6 Tubes, Made In USA, Circa 1940 (14721227298) by Joe Haupt (CC BY-SA 2.0)
+
+## 72-kaagaz-ke-phool-roshni.mp4
+
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- Golden mirror (France) by Tangopaso (Public domain)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Parvo 0678 by Runner1616 (CC BY-SA 4.0)
+- Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Parvo 0673 by Runner1616 (CC BY-SA 4.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- Shaheed Island, Andamans, Night, Candle light in the dark by Vyacheslav Argenberg (CC BY 4.0)
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+- 35mm negative film (6498618909) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
