@@ -1166,3 +1166,19 @@
 - Regal Cinema, Mumbai (25389) by DesiBoy101 (CC BY 4.0)
 - 35mm negative film (6498618909) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
 - His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
+
+## 79-satte-pe-satta-hema-raaz.mp4
+
+- Succes vintage sewing machine by Uberprutser (CC BY-SA 3.0)
+- Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Vintage Imperial Typewriter The Good Companion Close Up by Bhullargraphic (CC BY-SA 4.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Pahalgam Valley by KennyOMG (CC BY-SA 3.0)
+- Detail succes vintage sewing machine by Uberprutser (CC BY-SA 3.0)
+- Betaab Valley,Pahalgam,Kashmir,India by Jyoti Chiring (CC0)
+- International Labour Day Edit-a-Thon - vintage microphone - KDKA radio station by Fourandsixty (CC BY-SA 4.0)
+- Harmonium A instrument of India by Ishaan Gupta555505 (CC BY-SA 4.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- Bush TV62 television set, UK, 1956 by electromechanic812291 (CC BY 2.0)
