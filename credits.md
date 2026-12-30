@@ -1134,3 +1134,18 @@
 - Regal Cinema, Mumbai (25389) by DesiBoy101 (CC BY 4.0)
 - Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
 - Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+
+## 77-waheeda-aur-bhains.mp4
+
+- Buffalo's best friend crow by Akshay Vijay Nachankar (CC BY-SA 4.0)
+- Train 2KP near Puruliya, India, 1987 (15224521942) by Wolfgang Gschnitzer (CC BY 2.0)
+- Charminar Hyderabad 1 by DidierTais (CC BY-SA 3.0)
+- 1965 Chevrolet Impala (11364158913) by Riley (CC BY 2.0)
+- Closeup Quarter Repeater by Jjcasalo (CC BY-SA 3.0)
+- Charminar-Pride of Hyderabad by Gopikrishna Narla (CC BY-SA 3.0)
+- International Labour Day Edit-a-Thon - vintage microphone - WUOM radio station by Fourandsixty (CC BY-SA 4.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+- Mumbai 03-2016 46 evening at Marine Drive by A.Savin (FAL)
+- Regal Cinema, Mumbai (25389) by DesiBoy101 (CC BY 4.0)
+- His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
