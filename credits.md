@@ -1074,3 +1074,18 @@
 - Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
 - 35mm negative film (6498618909) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
 - His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
+
+## 73-awaara-9-minute-sapna.mp4
+
+- View above the clouds at sunset from a Bristol-Glasgow flight near Hyssington by Matt Buck (CC BY-SA 2.0)
+- Closeup Quarter Repeater by Jjcasalo (CC BY-SA 3.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Parvo 0673 by Runner1616 (CC BY-SA 4.0)
+- View from above Johannisberg, storm clouds and sunset by Gerda Arendt (CC0)
+- Closeup of raging flames in a large bonfire. - Flickr - shixart1985 by Nenad Stojkovic (CC BY 2.0)
+- 35mm negative film (6498618909) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Mohur of Shah Jahan (r. 1628-1658) LACMA M.77.55.12 (2 of 2) by LACMA (Public domain)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+- Entrance of an old haveli, Farrukhnagar by Ekabhishek (CC BY-SA 3.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
