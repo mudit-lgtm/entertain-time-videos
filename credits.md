@@ -761,3 +761,17 @@
 - Old Cinema Hall - panoramio by Indrapal Jangid (CC BY-SA 3.0)
 - Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
 - Bush TV62 television set, UK, 1956 by electromechanic812291 (CC BY 2.0)
+
+## 52-mother-india-ki-asli-aag.mp4
+
+- Closeup of raging flames in a large bonfire. - Flickr - shixart1985 by Nenad Stojkovic (CC BY 2.0)
+- Bullock ploughing sowing groundnut blackeyed peas Raichur Karnataka India.jp by Nanditha Gogate, WELL Labs (CC BY-SA 4.0)
+- Farming India (202929337) by Ramkumar Radhakrishnan (CC0)
+- Rare view of flame by Waleedtariq711 (CC BY-SA 4.0)
+- Agni Utsav The Sacred Bonfire of Satpuda Holi by Kshitij Sarode (CC BY-SA 4.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Shaheed Island, Andamans, Night, Candle light in the dark by Vyacheslav Argenberg (CC BY 4.0)
+- Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
+- Gold Jhumka, dogra culture, Jammu by SpeakingArch (CC BY-SA 4.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
