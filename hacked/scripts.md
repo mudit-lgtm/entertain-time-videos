@@ -7034,3 +7034,247 @@ Follow for Case two hundred and seventy-seven.
 Named in the video: 2018 Hawaii false missile alert, via Wikipedia
 
 - <https://en.wikipedia.org/wiki/2018_Hawaii_false_missile_alert>
+
+## Case 277: A Hacker Robbed Google On Christmas
+
+File: `277-hacker-robbed-google-christmas.mp4`
+
+### Voice-over
+
+It's Christmas, everybody's opening presents. And somebody's inside Google, copying the code of its AI.
+
+It's December, 2026. Google says, the thief copied code from two of its AI models. Gemini 4 Hydrogen, and Gemini 4 Carbon. So how do you get into Google? With a super virus? Or with one worker's login? You know this one.
+
+One worker's login. A weak spot, around a single employee account. And it opened a test system. And your data? Google says, no sign that anybody touched it. And who did it? Nobody knows yet. So turn on two-step login, today. If it can happen to Google, who's safe?
+
+Follow for Case two hundred and seventy-eight.
+
+### Sources
+
+Named in the video: Google security statement, December 29, 2026
+
+- <https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/>
+- <https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/>
+- <https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code>
+
+## Case 278: He Sold A Country That Didn't Exist
+
+File: `278-sold-country-didnt-exist.mp4`
+
+### Voice-over
+
+He doesn't sell a house. He sells a country. And people pack their bags, and get on the ship.
+
+London, 1822. He calls himself a prince. He's got land for sale, his own money, even a guidebook. Rich soil, friendly people, a beautiful capital. And about two hundred and fifty people sail across the ocean. So what do they find? A small town? Or just jungle? Oh, those poor people.
+
+Just jungle. No city, no harbor, nothing. And most of them never came home. And him? He tried it again, in France. And a court there found him not guilty. So before you buy land, look at the map. Would you have believed a prince?
+
+Follow for Case two hundred and seventy-nine.
+
+### Sources
+
+Named in the video: Gregor MacGregor and Poyais, 1822, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Gregor_MacGregor>
+
+## Case 279: He Did Nothing. And Saved The World.
+
+File: `279-nothing-saved-world.mp4`
+
+### Voice-over
+
+The computer says, missiles are coming. Five of them. And one man has to decide, right now, if it's true.
+
+It's near Moscow, 1983. It's the middle of the night, and the sirens go off. First one missile. Then four more. And he looks at the number. Five. And something's wrong. So what bothers him? Too many? Or too few? Think like a general.
+
+Too few. If you start a war like that, you don't send five. You send hundreds. So he says, false alarm. And he was right. It was just sunlight, on the clouds. So when the computer says one thing, and your gut says another. Who do you listen to?
+
+Follow for Case two hundred and eighty.
+
+### Sources
+
+Named in the video: 1983 Soviet nuclear false alarm, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/1983_Soviet_nuclear_false_alarm_incident>
+
+## Case 280: One Man Broke A 233 Year Old Bank
+
+File: `280-man-broke-233-year-old.mp4`
+
+### Voice-over
+
+This bank survived Napoleon, and two world wars. And then came one guy, with one secret account.
+
+Singapore, 1995. He's a star trader. And it starts really small. Somebody on his team makes a mistake. And he hides it. In an account, that nobody looks at. And then he loses some more. So what does he do? Does he stop? Or does he bet even more? You know what's coming.
+
+He bets more. And more. Until one point four billion dollars are gone. And he runs, and he leaves a note. I'm sorry. The bank was dead, in days. So the first mistake was small. If you mess up, tell somebody on day one. Would you?
+
+Follow for Case two hundred and eighty-one.
+
+### Sources
+
+Named in the video: The collapse of Barings Bank, 1995, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Nick_Leeson>
+- <https://en.wikipedia.org/wiki/Barings_Bank>
+
+## Case 281: Everybody Opened This Tennis Photo
+
+File: `281-everybody-opened-tennis-photo.mp4`
+
+### Voice-over
+
+You get an email. Here's a photo of a famous tennis star. And fingers all over the world go, click.
+
+It's the Netherlands, 2001. But it isn't a photo. It's a program. And it sends itself, to everybody in your address book. So how long did it take him to make it? Months? Or a few hours? Come on, guess.
+
+A few hours. He was twenty, and he just used a kit, from the internet. He got a hundred and fifty hours of community service. And you know what the mayor said? Come and see me, about a job. So look at the whole file name, before you click. Would you have opened it?
+
+Follow for Case two hundred and eighty-two.
+
+### Sources
+
+Named in the video: The Anna Kournikova worm, February 2001, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Anna_Kournikova_(computer_virus)>
+
+## Case 282: They Rented The Restaurant Under The Bank
+
+File: `282-rented-restaurant-under-bank.mp4`
+
+### Voice-over
+
+They don't come through the door. They come through the floor. And they take eighty kilos of gold.
+
+Kerala, India, 2007. There's a restaurant, right under a bank. And some guys rent it. We're renovating, they say. And they put newspaper on the windows. And that weekend, the bank's closed. And they cut a hole in the ceiling. So where did they get the idea? From a book? Or a movie? Popcorn ready?
+
+A movie. A Bollywood hit, about bank robbers. And how did the police find them? One secret phone number. And they got back most of the gold. So, do you know who's renting downstairs?
+
+Follow for Case two hundred and eighty-three.
+
+### Sources
+
+Named in the video: Chelembra bank robbery, December 2007, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Chelembra_bank_robbery>
+
+## Case 283: NASA Lost A Spaceship Because Of A Math Mistake
+
+File: `283-nasa-lost-spaceship-because-math.mp4`
+
+### Voice-over
+
+They fly all the way to Mars. For three hundred and twenty-seven million dollars. And they miss, because of a school mistake.
+
+America, 1999. The spaceship flies for more than nine months. And it goes behind Mars. And it never comes back out. So what happened? Did it hit a rock? Or did two teams use different units? Remember school?
+
+Different units. One team used pounds. And NASA thought, that's metric. And the worst part? At least two people had noticed. But they hadn't filled in the right form. So if somebody says, this looks wrong, listen, even without a form. Did you ever mix up something like that?
+
+Follow for Case two hundred and eighty-four.
+
+### Sources
+
+Named in the video: Mars Climate Orbiter, September 1999, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Mars_Climate_Orbiter>
+
+## Case 284: His Fake Money Was Real
+
+File: `284-fake-money-real.mp4`
+
+### Voice-over
+
+His fake money's perfect. No bank can see a difference. Because it's real.
+
+Portugal, 1925. He doesn't print anything himself. He writes a letter. We're the Bank of Portugal, and we need more money. But shh, it's secret. And who does he send it to? Some criminal? Or the company, that prints the real money? Oh, that's bold.
+
+The real printer. In London. And they print two hundred thousand notes for him. And then he opened his own bank. And how did they catch him? Two notes, with the same number. So if the letter says, it's secret, don't tell anybody, then call and ask. Would you have printed it?
+
+Follow for Case two hundred and eighty-five.
+
+### Sources
+
+Named in the video: The Portuguese banknote crisis, 1925, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Alves_dos_Reis>
+- <https://en.wikipedia.org/wiki/Portuguese_Bank_Note_Crisis>
+
+## Case 285: The Newspaper Said Bat People Live On The Moon
+
+File: `285-newspaper-said-bat-people-live.mp4`
+
+### Voice-over
+
+There are people on the moon. And they've got wings, like bats. It's in the newspaper, so it must be true.
+
+New York, 1835. A famous astronomer has a new, giant telescope, they write. And he's seen unicorns, and beavers that walk on two legs. And people want more. Every day, a new story. So when did the paper admit it? The next day? Or weeks later? Guess.
+
+Weeks later. And they never really said sorry. And the astronomer was real. He was far away, in South Africa, and he had no idea. So before you share it, ask, who said it first? What's the craziest fake news you ever believed?
+
+Follow for Case two hundred and eighty-six.
+
+### Sources
+
+Named in the video: The Great Moon Hoax, New York, 1835, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Great_Moon_Hoax>
+
+## Case 286: The Casino Inspector Was The Cheater
+
+File: `286-casino-inspector-cheater.mp4`
+
+### Voice-over
+
+His job's to catch cheaters in the casino. And he's the cheater.
+
+It's Nevada, in the nineties. He's a programmer, and he checks the software in the slot machines. So nobody can manipulate them. Except him. So how does he make the machine pay? With a secret button? Or with a certain order of coins? Listen to the coins.
+
+The order of coins. Put them in just right, and it pays. And then he gets greedy. A friend of his wins really big, in another city. And the casino says, wait a minute. Who are you? He got seven years. So who checks the checker?
+
+Follow for Case two hundred and eighty-seven.
+
+### Sources
+
+Named in the video: Nevada Gaming Control Board case, 1990s, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Ronald_Dale_Harris>
+
+## Case 287: They Won With A Trash Can
+
+File: `287-won-trash-can.mp4`
+
+### Voice-over
+
+Their secret weapon's a camera, and a trash can. And they win the World Series.
+
+Houston, 2017. In baseball, the catcher gives the pitcher secret signs. What's he going to throw? And a camera sees everything. But how do you tell the batter, in a second? By phone? Or somebody bangs on a trash can? Bang, bang.
+
+Somebody bangs on the trash can. No bang means, here comes a fast one. And two years later, one of their own players talks. The fine was 5 million. But they kept the title. So is that fair? Would you take it away from them?
+
+Follow for Case two hundred and eighty-eight.
+
+### Sources
+
+Named in the video: Major League Baseball investigation, January 2020, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Houston_Astros_sign_stealing_scandal>
+
+## Case 288: The Fruit Seller Who Faked Billions
+
+File: `288-fruit-seller-faked-billions.mp4`
+
+### Voice-over
+
+He doesn't print money. That's too risky. He prints boring paper. And it brings in billions.
+
+It starts in the south of India. As a boy, he sells fruit on trains. And later, he discovers stamp paper. In India, you need it for every contract, for every house. So he prints it himself. And three hundred agents sell it. And who buys it? Little shops? Or banks? Say it.
+
+Banks. And insurance companies. Because nobody looks at boring paper. It's estimated at more than 2 billion dollars. And he got thirty years in prison. So look at the boring stuff, too. When did you last really read a contract?
+
+Follow for Case two hundred and eighty-nine.
+
+### Sources
+
+Named in the video: The Telgi stamp paper scam, via Wikipedia
+
+- <https://en.wikipedia.org/wiki/Abdul_Karim_Telgi>
