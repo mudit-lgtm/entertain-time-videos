@@ -951,3 +951,19 @@
 - Men playing Buzkashi by Sir Percy Sykes (Public domain)
 - Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
 - Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
+
+## 65-dekha-ek-khwab-javed.mp4
+
+- Keukenhof tulips - 17591061520 by Willem van Valk (CC BY 2.0)
+- His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Tulips and tree at Keukenhof gardens by Elena.laps (CC BY-SA 4.0)
+- Keukenhof tulips (27109856821) by Kent Wang (CC BY-SA 2.0)
+- Fountain pen writing (literacy) by Petar Milošević (CC BY-SA 4.0)
+- Vintage Imperial Typewriter The Good Companion Close Up by Bhullargraphic (CC BY-SA 4.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- First banknote of independent India, one rupee, 1949 by Government of India (Public domain)
+- Closeup Quarter Repeater by Jjcasalo (CC BY-SA 3.0)
+- Harmonium A instrument of India by Ishaan Gupta555505 (CC BY-SA 4.0)
+- Vintage Astatic Silver Eagle Microphone (14763565067) by Joe Haupt (CC BY-SA 2.0)
+- Vintage Philco Wood Table Radio, Model 40-120, 6 Tubes, Made In USA, Circa 1940 (14721227298) by Joe Haupt (CC BY-SA 2.0)
