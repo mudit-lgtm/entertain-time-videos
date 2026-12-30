@@ -1294,3 +1294,16 @@
 - Vintage Philco Wood Table Radio, Model 40-120, 6 Tubes, Made In USA, Circa 1940 (14721227298) by Joe Haupt (CC BY-SA 2.0)
 - Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
 - His Master´s Voice (2186461778) by gaelx (CC BY-SA 2.0)
+
+## 87-do-interval-wali-film.mp4
+
+- Columbia City Cinema main hall by Joe Mabel (CC BY-SA 3.0)
+- Samosa 4 by Gaurav Dhwaj Khadka (CC BY-SA 4.0)
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Closeup Quarter Repeater by Jjcasalo (CC BY-SA 3.0)
+- Regal Cinema, Mumbai (25389) by DesiBoy101 (CC BY 4.0)
+- Circus Ronaldo door Dirk Annemans by Dirk Annemans (CC BY-SA 4.0)
+- Heritage Bungalow in Bandra. by Rudolph.A.Furtado (CC0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
