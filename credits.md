@@ -1262,3 +1262,19 @@
 - Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
 - Columbia City Cinema main hall by Joe Mabel (CC BY-SA 3.0)
 - Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+
+## 85-nargis-madhubala-pyaasa.mp4
+
+- Gold Jhumka, Dogra Culture, Jammu by SpeakingArch (CC BY-SA 4.0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+- 35mm negative film (6498618909) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- The Intricate Mirror-Work of Sheesh Mahal (Lahore Fort) by Ahmarnadeem (CC BY-SA 3.0)
+- A Candle in the Dark by Leoadec (CC BY-SA 3.0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- Closeup Quarter Repeater by Jjcasalo (CC BY-SA 3.0)
+- Fountain pen writing (literacy) by Petar Milošević (CC BY-SA 4.0)
+- Gold Jhumka, dogra culture, Jammu by SpeakingArch (CC BY-SA 4.0)
+- Sea Waves with Arabian Sunset by Momuspak (CC BY-SA 4.0)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
