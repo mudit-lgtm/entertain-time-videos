@@ -1323,3 +1323,17 @@
 - International Labour Day Edit-a-Thon - vintage microphone - WUOM radio station by Fourandsixty (CC BY-SA 4.0)
 - Mumbai 03-2016 46 evening at Marine Drive by A.Savin (FAL)
 - Vintage Crosley Wood Table Radio, Model Number Unknown, 5 Vacuum Tubes (13252033284) by Joe Haupt (CC BY-SA 2.0)
+
+## 89-chupke-chupke-jalsa.mp4
+
+- Redford Theatre auditorium 1 by Saul Vielmetti (CC BY-SA 4.0)
+- Heritage Bungalow in Bandra. by Rudolph.A.Furtado (CC0)
+- 35mm film can (6498615479) by DRs Kulturarvsprojekt (CC BY-SA 2.0)
+- Cinepresa reflex, con carica a molla, per pellicole 35mm - Museo scienza tecnologia Milano 05898 01 by Museo scienza tecnologia Milano (CC BY-SA 4.0)
+- Silhouettes on a dark stage (Unsplash) by Marc-Antoine Dépelteau (CC0)
+- Telefon BW 2012-02-18 13-44-32 by Berthold Werner (CC BY-SA 3.0)
+- Vintage Imperial Typewriter The Good Companion Close Up by Bhullargraphic (CC BY-SA 4.0)
+- Diya Pujan at Ganga Aarti at Dashashwamedh Ghat, Varanasi by Chetanbtc (CC BY-SA 4.0)
+- Mohur of Shah Jahan (r. 1628-1658) LACMA M.77.55.12 (2 of 2) by LACMA (Public domain)
+- Mumbai 03-2016 46 evening at Marine Drive by A.Savin (FAL)
+- Vintage cinema projector inside Runnymede Theatre, Toronto 2026 by Chicken4War (CC BY-SA 4.0)
